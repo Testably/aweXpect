@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
 using System.Linq;
-using System.Net;
 using System.Net.Http;
 using System.Net.Http.Headers;
 using System.Text;
@@ -223,18 +222,16 @@ partial class Build
 			}
 		});
 
-	/// <remarks>
-	///     The report is the history of <c>main</c> that the benchmark page shows, so a run that was started manually on
-	///     another branch must not append to it.
-	/// </remarks>
-	Target BenchmarkReport => _ => _
-		.After(BenchmarkDotNet)
-		.OnlyWhenDynamic(() => GitHubActions?.Ref == "refs/heads/main")
+	Target PublishBenchmarkReport => _ => _
+		.Description("Appends the results of the Benchmarks-* artifacts of the current workflow run to the data of " +
+		             $"each package on the '{BenchmarkBranch}' branch.")
+		.Requires(() => GithubToken)
 		.Executes(async () =>
 		{
 			PageBenchmarkReportGenerator.CommitInfo commitInfo = GetBenchmarkCommitInfo();
 			foreach ((string package, Project _project, string[] _measured) in BenchmarkProjects)
 			{
+				await $"Benchmarks-{package}".DownloadArtifactTo(ArtifactsDirectory, GithubToken);
 				AbsolutePath resultsDirectory = ArtifactsDirectory / "Benchmarks" / package / "results";
 				if (!resultsDirectory.DirectoryExists())
 				{
@@ -264,8 +261,7 @@ partial class Build
 
 	Target Benchmarks => _ => _
 		.DependsOn(BenchmarkDotNet)
-		.DependsOn(BenchmarkResult)
-		.DependsOn(BenchmarkReport);
+		.DependsOn(BenchmarkResult);
 
 	const string EmptyBenchmarkData = "window.BENCHMARK_DATA = {}";
 
@@ -386,22 +382,9 @@ partial class Build
 		// A new file is created without a sha.
 		string json = JsonSerializer.Serialize(content,
 			new JsonSerializerOptions { DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull, });
-		HttpResponseMessage response;
-		// The benchmark jobs of the packages update the branch in parallel, which GitHub rejects with a conflict
-		// when another job moved the branch in the meantime.
-		for (int attempt = 1;; attempt++)
-		{
-			response = await client.PutAsync(
-				$"https://api.github.com/repos/Testably/aweXpect/contents/{dataDirectory}/{filename}",
-				new StringContent(json, Encoding.UTF8, "application/json"));
-			if (response.StatusCode != HttpStatusCode.Conflict || attempt == 5)
-			{
-				break;
-			}
-
-			await Task.Delay(TimeSpan.FromSeconds(Random.Shared.Next(2, 10)));
-		}
-
+		HttpResponseMessage response = await client.PutAsync(
+			$"https://api.github.com/repos/Testably/aweXpect/contents/{dataDirectory}/{filename}",
+			new StringContent(json, Encoding.UTF8, "application/json"));
 		if (response.IsSuccessStatusCode)
 		{
 			Log.Information("Successfully updated the benchmark data...");
