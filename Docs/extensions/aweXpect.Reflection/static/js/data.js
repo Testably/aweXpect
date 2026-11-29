@@ -1854,6 +1854,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 28 18:06:29 2026 \u002B0100",
         "message": "test: move the benchmarks docs scaffold along with its page (#2276)"
+      },
+      {
+        "sha": "402559062b51bcf12581d602fe6519ba2f1cd3b0",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
+        "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
       }
     ],
     "labels": [
@@ -2165,7 +2171,8 @@ window.BENCHMARK_DATA = {
       "2a7c0359",
       "ee7a4769",
       "0edd81b9",
-      "ecafb28d"
+      "ecafb28d",
+      "40255906"
     ],
     "datasets": [
       {
@@ -2480,7 +2487,8 @@ window.BENCHMARK_DATA = {
           770.0738476435344,
           650.2384127934773,
           751.827643614549,
-          556.464292271932
+          556.464292271932,
+          536.303007193974
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2704,6 +2712,7 @@ window.BENCHMARK_DATA = {
           368,
           368,
           368,
+          544,
           544,
           544,
           544,
@@ -3123,7 +3132,8 @@ window.BENCHMARK_DATA = {
           938.9670823415121,
           857.5822130203247,
           888.5158681233723,
-          702.7675633430481
+          702.7675633430481,
+          666.7712248288668
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3135,6 +3145,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1248,
           1248,
           1248,
           1248,
@@ -5311,6 +5322,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 28 18:06:29 2026 \u002B0100",
         "message": "test: move the benchmarks docs scaffold along with its page (#2276)"
+      },
+      {
+        "sha": "402559062b51bcf12581d602fe6519ba2f1cd3b0",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
+        "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
       }
     ],
     "labels": [
@@ -5622,7 +5639,8 @@ window.BENCHMARK_DATA = {
       "2a7c0359",
       "ee7a4769",
       "0edd81b9",
-      "ecafb28d"
+      "ecafb28d",
+      "40255906"
     ],
     "datasets": [
       {
@@ -5937,7 +5955,8 @@ window.BENCHMARK_DATA = {
           105.08638279438019,
           91.9875595331192,
           101.36474227110544,
-          76.95346940415246
+          76.95346940415246,
+          85.31819478954587
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6084,6 +6103,7 @@ window.BENCHMARK_DATA = {
           296,
           296,
           296,
+          168,
           168,
           168,
           168,
@@ -6580,7 +6600,8 @@ window.BENCHMARK_DATA = {
           213.5857616265615,
           206.74673132896424,
           198.12439556121825,
-          167.82220005989075
+          167.82220005989075,
+          163.5983513868772
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -6592,6 +6613,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1032,
           1032,
           1032,
           1032,
@@ -8768,6 +8790,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 28 18:06:29 2026 \u002B0100",
         "message": "test: move the benchmarks docs scaffold along with its page (#2276)"
+      },
+      {
+        "sha": "402559062b51bcf12581d602fe6519ba2f1cd3b0",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
+        "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
       }
     ],
     "labels": [
@@ -9079,7 +9107,8 @@ window.BENCHMARK_DATA = {
       "2a7c0359",
       "ee7a4769",
       "0edd81b9",
-      "ecafb28d"
+      "ecafb28d",
+      "40255906"
     ],
     "datasets": [
       {
@@ -9394,7 +9423,8 @@ window.BENCHMARK_DATA = {
           1881.7043216705322,
           1704.2840708414712,
           1814.118459701538,
-          1430.7455674580165
+          1430.7455674580165,
+          1299.5152176448278
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -9589,6 +9619,7 @@ window.BENCHMARK_DATA = {
           1808,
           1808,
           1808,
+          1856,
           1856,
           1856,
           1856,
@@ -10037,7 +10068,8 @@ window.BENCHMARK_DATA = {
           1521.2832701365153,
           1366.101533481053,
           1524.4782670338948,
-          1129.4516849517822
+          1129.4516849517822,
+          1089.7591595282922
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -10354,6 +10386,7 @@ window.BENCHMARK_DATA = {
           1952,
           1953,
           1952,
+          1953,
           1953,
           1953,
           1953,
@@ -12165,6 +12198,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 28 18:06:29 2026 \u002B0100",
         "message": "test: move the benchmarks docs scaffold along with its page (#2276)"
+      },
+      {
+        "sha": "402559062b51bcf12581d602fe6519ba2f1cd3b0",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
+        "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
       }
     ],
     "labels": [
@@ -12466,7 +12505,8 @@ window.BENCHMARK_DATA = {
       "2a7c0359",
       "ee7a4769",
       "0edd81b9",
-      "ecafb28d"
+      "ecafb28d",
+      "40255906"
     ],
     "datasets": [
       {
@@ -12771,7 +12811,8 @@ window.BENCHMARK_DATA = {
           2891.203906719501,
           2576.0618347754844,
           2680.3232266562327,
-          2126.399556986491
+          2126.399556986491,
+          1961.074417622884
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -12956,6 +12997,7 @@ window.BENCHMARK_DATA = {
           3104,
           3104,
           3104,
+          3152,
           3152,
           3152,
           3152,
@@ -13394,7 +13436,8 @@ window.BENCHMARK_DATA = {
           3876.608521143595,
           3600.786769358317,
           3804.9526929855347,
-          2999.4490010579425
+          2999.4490010579425,
+          2955.250934055873
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -13704,7 +13747,8 @@ window.BENCHMARK_DATA = {
           3980,
           3981,
           3981,
-          3981
+          3981,
+          3980
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -15512,6 +15556,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 28 18:06:29 2026 \u002B0100",
         "message": "test: move the benchmarks docs scaffold along with its page (#2276)"
+      },
+      {
+        "sha": "402559062b51bcf12581d602fe6519ba2f1cd3b0",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
+        "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
       }
     ],
     "labels": [
@@ -15813,7 +15863,8 @@ window.BENCHMARK_DATA = {
       "2a7c0359",
       "ee7a4769",
       "0edd81b9",
-      "ecafb28d"
+      "ecafb28d",
+      "40255906"
     ],
     "datasets": [
       {
@@ -16118,7 +16169,8 @@ window.BENCHMARK_DATA = {
           394.5867390973227,
           330.1466324488322,
           397.66253350575766,
-          295.05206189836775
+          295.05206189836775,
+          279.30598376347467
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -16255,6 +16307,7 @@ window.BENCHMARK_DATA = {
           696,
           696,
           696,
+          568,
           568,
           568,
           568,
@@ -16741,7 +16794,8 @@ window.BENCHMARK_DATA = {
           2341.245023345947,
           2086.039089747838,
           2266.3762752826397,
-          1789.1058739980062
+          1789.1058739980062,
+          1709.938673564366
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -16753,6 +16807,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          3288,
           3288,
           3288,
           3288,
@@ -18859,6 +18914,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 28 18:06:29 2026 \u002B0100",
         "message": "test: move the benchmarks docs scaffold along with its page (#2276)"
+      },
+      {
+        "sha": "402559062b51bcf12581d602fe6519ba2f1cd3b0",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
+        "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
       }
     ],
     "labels": [
@@ -19160,7 +19221,8 @@ window.BENCHMARK_DATA = {
       "2a7c0359",
       "ee7a4769",
       "0edd81b9",
-      "ecafb28d"
+      "ecafb28d",
+      "40255906"
     ],
     "datasets": [
       {
@@ -19465,7 +19527,8 @@ window.BENCHMARK_DATA = {
           2864.8490772247314,
           2690.0978989234336,
           2694.7779432024277,
-          2249.660068511963
+          2249.660068511963,
+          2008.0388292948405
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -19746,6 +19809,7 @@ window.BENCHMARK_DATA = {
           2752,
           2752,
           2752,
+          2760,
           2760,
           2760,
           2760,
@@ -20088,7 +20152,8 @@ window.BENCHMARK_DATA = {
           283528.81635742186,
           292260.8798828125,
           279627.90309495194,
-          241570.97051532453
+          241570.97051532453,
+          240846.23528645834
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -20395,6 +20460,7 @@ window.BENCHMARK_DATA = {
           17528,
           17577,
           17528,
+          17577,
           17577,
           17577,
           17577,
