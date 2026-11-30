@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "JsonString": {
     "commits": [
       {
-        "sha": "ba5b91245cfffaccb54e33711fdbaeac396ff791",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 15:52:01 2026 \u002B0100",
-        "message": "refactor: move DoesNotHaveInner into the file of HasInner (#2226)"
-      },
-      {
         "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
-      "ba5b9124",
       "70cb5ecf",
       "81a76547",
       "d747c954",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1678.9768442007212,
           2129.4667589823407,
           1194.705858484904,
           2067.718897306002,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           1656.9376032511393,
           1202.480444090707,
           2106.7964235941567,
-          2296.3194801330565
+          2296.3194801330565,
+          1611.5739801951818
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          12699.825712076823,
           15921.975731985909,
           7830.5130747477215,
           15079.702687944684,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           10519.71647644043,
           7713.412222035726,
           15904.636411226713,
-          12779.637708391461
+          12779.637708391461,
+          10402.017919267926
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "ParsedJson": {
     "commits": [
       {
-        "sha": "ba5b91245cfffaccb54e33711fdbaeac396ff791",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 15:52:01 2026 \u002B0100",
-        "message": "refactor: move DoesNotHaveInner into the file of HasInner (#2226)"
-      },
-      {
         "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
-      "ba5b9124",
       "70cb5ecf",
       "81a76547",
       "d747c954",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1296.6597402890523,
           1736.3458400726317,
           985.4215455736432,
           1693.8548767089844,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           1299.6212160746256,
           968.423211642674,
           1731.7727762858074,
-          1376.5330790110997
+          1376.5330790110997,
+          1297.4908185005188
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          11683.72160574106,
           14504.837615966797,
           7176.986218261719,
           13925.927283653846,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           9427.71943605863,
           7449.03671875,
           14835.635608379658,
-          11760.781619732197
+          11760.781619732197,
+          9665.689396449498
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "JsonArrayElements": {
     "commits": [
       {
-        "sha": "ba5b91245cfffaccb54e33711fdbaeac396ff791",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 15:52:01 2026 \u002B0100",
-        "message": "refactor: move DoesNotHaveInner into the file of HasInner (#2226)"
-      },
-      {
         "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
-      "ba5b9124",
       "70cb5ecf",
       "81a76547",
       "d747c954",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          4067.095929827009,
           5084.559170859201,
           3059.9040516444616,
           5371.672003525954,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           4201.895569356283,
           3104.546445719401,
           5633.18796648298,
-          4205.734501765324
+          4205.734501765324,
+          4014.153744379679
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          35384.88063267299,
           42884.22910563151,
           21083.56871686663,
           46417.15956333705,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           28995.122861422024,
           19962.67964524489,
           48412.28853934152,
-          35692.785880533855
+          35692.785880533855,
+          29427.879612513952
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1761,7 +1761,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          61922,
           61932,
           61926,
           61926,
@@ -1810,7 +1809,8 @@ window.BENCHMARK_DATA = {
           61925,
           61925,
           61926,
-          61922
+          61922,
+          61926
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1825,12 +1825,6 @@ window.BENCHMARK_DATA = {
   },
   "JsonArrayInAnyOrder": {
     "commits": [
-      {
-        "sha": "ba5b91245cfffaccb54e33711fdbaeac396ff791",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 15:52:01 2026 \u002B0100",
-        "message": "refactor: move DoesNotHaveInner into the file of HasInner (#2226)"
-      },
       {
         "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
         "author": "Valentin Breu\u00DF",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
-      "ba5b9124",
       "70cb5ecf",
       "81a76547",
       "d747c954",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          8139.288603464763,
           10001.849886067708,
           5112.013611929758,
           9402.793264116559,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           7669.052086385092,
           5252.781181335449,
           9741.37247467041,
-          8482.933781941732
+          8482.933781941732,
+          7497.027118682861
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          250530.09671223958,
           276966.53942871094,
           144557.9087262835,
           287663.3603841146,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           203780.17626953125,
           140988.75967172475,
           309057.53649902344,
-          247950.5062825521
+          247950.5062825521,
+          202824.11516113282
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          521541,
           521573,
           521594,
           521594,
@@ -2418,7 +2417,8 @@ window.BENCHMARK_DATA = {
           521594,
           521594,
           521594,
-          521542
+          521542,
+          521594
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2433,12 +2433,6 @@ window.BENCHMARK_DATA = {
   },
   "JsonEquality": {
     "commits": [
-      {
-        "sha": "ba5b91245cfffaccb54e33711fdbaeac396ff791",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 15:52:01 2026 \u002B0100",
-        "message": "refactor: move DoesNotHaveInner into the file of HasInner (#2226)"
-      },
       {
         "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
         "author": "Valentin Breu\u00DF",
@@ -2732,10 +2726,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
-      "ba5b9124",
       "70cb5ecf",
       "81a76547",
       "d747c954",
@@ -2784,14 +2783,14 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2555.314218080961,
           3095.727145385742,
           1614.6909788676671,
           2832.7039728800455,
@@ -2840,7 +2839,8 @@ window.BENCHMARK_DATA = {
           2331.4152240753174,
           1647.3592332693247,
           3031.4260280315693,
-          2698.102757380559
+          2698.102757380559,
+          2455.907945760091
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2916,7 +2916,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1884.0670110995952,
           2166.556204477946,
           1080.9426122812124,
           1918.083806101481,
@@ -2965,7 +2964,8 @@ window.BENCHMARK_DATA = {
           1564.1452752431235,
           1123.8277300425939,
           2098.7130406697593,
-          1995.6813064575194
+          1995.6813064575194,
+          1592.5223397572836
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3042,12 +3042,6 @@ window.BENCHMARK_DATA = {
   "JsonProperty": {
     "commits": [
       {
-        "sha": "ba5b91245cfffaccb54e33711fdbaeac396ff791",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 15:52:01 2026 \u002B0100",
-        "message": "refactor: move DoesNotHaveInner into the file of HasInner (#2226)"
-      },
-      {
         "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
@@ -3340,10 +3334,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
-      "ba5b9124",
       "70cb5ecf",
       "81a76547",
       "d747c954",
@@ -3392,14 +3391,14 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2224.681781768799,
           2780.402418283316,
           1610.1062585390532,
           3159.3279291788735,
@@ -3448,7 +3447,8 @@ window.BENCHMARK_DATA = {
           2211.7894823891775,
           1583.9065562656947,
           2937.545076915196,
-          2682.0961339133128
+          2682.0961339133128,
+          2206.6977244059244
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3524,7 +3524,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          2015.2374945420486,
           2089.890196936471,
           934.055784372183,
           1724.9640992482502,
@@ -3573,7 +3572,8 @@ window.BENCHMARK_DATA = {
           1377.803852589925,
           969.4460404713949,
           1783.6779040018716,
-          1960.4399592081706
+          1960.4399592081706,
+          1355.8140625
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3650,12 +3650,6 @@ window.BENCHMARK_DATA = {
   "JsonNestedPropertyChain": {
     "commits": [
       {
-        "sha": "ba5b91245cfffaccb54e33711fdbaeac396ff791",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 15:52:01 2026 \u002B0100",
-        "message": "refactor: move DoesNotHaveInner into the file of HasInner (#2226)"
-      },
-      {
         "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
@@ -3948,10 +3942,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
-      "ba5b9124",
       "70cb5ecf",
       "81a76547",
       "d747c954",
@@ -4000,14 +3999,14 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1953.73911012922,
           2263.1687188829696,
           1282.1755132039389,
           2513.1958179473877,
@@ -4056,7 +4055,8 @@ window.BENCHMARK_DATA = {
           1809.7651023864746,
           1317.675398127238,
           2302.008769226074,
-          2049.0346712384903
+          2049.0346712384903,
+          1776.809876759847
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -4132,7 +4132,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1444.8753099441528,
           1386.409543355306,
           578.7751335302988,
           1143.6830198923747,
@@ -4181,7 +4180,8 @@ window.BENCHMARK_DATA = {
           915.172317759196,
           597.396592648824,
           1141.2527528490339,
-          1409.0695713043212
+          1409.0695713043212,
+          919.1855141321818
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4258,12 +4258,6 @@ window.BENCHMARK_DATA = {
   "JsonPropertyChain": {
     "commits": [
       {
-        "sha": "ba5b91245cfffaccb54e33711fdbaeac396ff791",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 15:52:01 2026 \u002B0100",
-        "message": "refactor: move DoesNotHaveInner into the file of HasInner (#2226)"
-      },
-      {
         "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
@@ -4556,10 +4550,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
-      "ba5b9124",
       "70cb5ecf",
       "81a76547",
       "d747c954",
@@ -4608,14 +4607,14 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2620.3591948289136,
           3218.003404744466,
           1709.7595183054607,
           3039.934378560384,
@@ -4664,7 +4663,8 @@ window.BENCHMARK_DATA = {
           2401.365825653076,
           1772.213969039917,
           3070.6111200968426,
-          2774.423232014974
+          2774.423232014974,
+          2381.1091018676757
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -4740,7 +4740,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1657.326003881601,
           1592.1906187693278,
           715.6154645511082,
           1282.1076056616646,
@@ -4789,7 +4788,8 @@ window.BENCHMARK_DATA = {
           1036.0912337984357,
           702.164829190572,
           1285.0918726239886,
-          1620.0089033671788
+          1620.0089033671788,
+          1045.5374906539917
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4866,12 +4866,6 @@ window.BENCHMARK_DATA = {
   "JsonStringCollection": {
     "commits": [
       {
-        "sha": "ba5b91245cfffaccb54e33711fdbaeac396ff791",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 15:52:01 2026 \u002B0100",
-        "message": "refactor: move DoesNotHaveInner into the file of HasInner (#2226)"
-      },
-      {
         "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
@@ -5164,10 +5158,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
-      "ba5b9124",
       "70cb5ecf",
       "81a76547",
       "d747c954",
@@ -5216,14 +5215,14 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          148814.38392052284,
           172212.32374790736,
           98897.11310221354,
           162377.23149762835,
@@ -5272,7 +5271,8 @@ window.BENCHMARK_DATA = {
           133832.35854867788,
           95743.02958461216,
           176540.13190569196,
-          163640.90848214287
+          163640.90848214287,
+          135538.41190011162
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -5348,7 +5348,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          174799.61997767858,
           199605.08736478366,
           114469.90081380209,
           199523.1771484375,
@@ -5397,7 +5396,8 @@ window.BENCHMARK_DATA = {
           155743.45193684896,
           113584.3947284405,
           197675.9944719587,
-          184399.3315241887
+          184399.3315241887,
+          153703.59748186384
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -5409,7 +5409,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          266882,
           266873,
           266936,
           266951,
@@ -5458,7 +5457,8 @@ window.BENCHMARK_DATA = {
           266950,
           266936,
           266951,
-          266883
+          266883,
+          266950
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -5473,12 +5473,6 @@ window.BENCHMARK_DATA = {
   },
   "JsonStringExpectations": {
     "commits": [
-      {
-        "sha": "ba5b91245cfffaccb54e33711fdbaeac396ff791",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 15:52:01 2026 \u002B0100",
-        "message": "refactor: move DoesNotHaveInner into the file of HasInner (#2226)"
-      },
       {
         "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
         "author": "Valentin Breu\u00DF",
@@ -5772,10 +5766,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
-      "ba5b9124",
       "70cb5ecf",
       "81a76547",
       "d747c954",
@@ -5824,14 +5823,14 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2088.4130126408168,
           2738.9827242533365,
           1562.0783044179282,
           2755.9718121846518,
@@ -5880,7 +5879,8 @@ window.BENCHMARK_DATA = {
           2133.0446853637695,
           1526.7559235890706,
           2721.536448923747,
-          2141.6844431559243
+          2141.6844431559243,
+          2099.953308359782
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -5956,7 +5956,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1869.5000382832118,
           2093.1862749735515,
           1052.74561475118,
           1797.8642159870692,
@@ -6005,7 +6004,8 @@ window.BENCHMARK_DATA = {
           1479.2200805119105,
           1153.8845072428385,
           1884.4489212036133,
-          1873.7414827982584
+          1873.7414827982584,
+          1428.1751712799073
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
