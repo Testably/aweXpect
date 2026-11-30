@@ -1866,6 +1866,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
@@ -2179,7 +2185,8 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
@@ -2496,7 +2503,8 @@ window.BENCHMARK_DATA = {
           751.827643614549,
           556.464292271932,
           536.303007193974,
-          748.6262807210286
+          748.6262807210286,
+          732.2891090393066
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2720,6 +2728,7 @@ window.BENCHMARK_DATA = {
           368,
           368,
           368,
+          544,
           544,
           544,
           544,
@@ -3143,7 +3152,8 @@ window.BENCHMARK_DATA = {
           888.5158681233723,
           702.7675633430481,
           666.7712248288668,
-          864.5109417597453
+          864.5109417597453,
+          900.3265965143839
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3155,6 +3165,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1248,
           1248,
           1248,
           1248,
@@ -5345,6 +5356,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
@@ -5658,7 +5675,8 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
@@ -5975,7 +5993,8 @@ window.BENCHMARK_DATA = {
           101.36474227110544,
           76.95346940415246,
           85.31819478954587,
-          106.52077416578929
+          106.52077416578929,
+          108.4577860514323
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6122,6 +6141,7 @@ window.BENCHMARK_DATA = {
           296,
           296,
           296,
+          168,
           168,
           168,
           168,
@@ -6622,7 +6642,8 @@ window.BENCHMARK_DATA = {
           198.12439556121825,
           167.82220005989075,
           163.5983513868772,
-          189.08281089709357
+          189.08281089709357,
+          193.2878292288099
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -6634,6 +6655,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1032,
           1032,
           1032,
           1032,
@@ -8824,6 +8846,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
@@ -9137,7 +9165,8 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
@@ -9454,7 +9483,8 @@ window.BENCHMARK_DATA = {
           1814.118459701538,
           1430.7455674580165,
           1299.5152176448278,
-          1843.961963381086
+          1843.961963381086,
+          1854.1580326897758
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -9649,6 +9679,7 @@ window.BENCHMARK_DATA = {
           1808,
           1808,
           1808,
+          1856,
           1856,
           1856,
           1856,
@@ -10101,7 +10132,8 @@ window.BENCHMARK_DATA = {
           1524.4782670338948,
           1129.4516849517822,
           1089.7591595282922,
-          1422.6894240061442
+          1422.6894240061442,
+          1461.1040053049724
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -10423,6 +10455,7 @@ window.BENCHMARK_DATA = {
           1953,
           1953,
           1953,
+          1864,
           1864
         ],
         "borderColor": "#FF671B",
@@ -12243,6 +12276,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
@@ -12546,7 +12585,8 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
@@ -12853,7 +12893,8 @@ window.BENCHMARK_DATA = {
           2680.3232266562327,
           2126.399556986491,
           1961.074417622884,
-          2693.209771837507
+          2693.209771837507,
+          2726.678461964925
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -13038,6 +13079,7 @@ window.BENCHMARK_DATA = {
           3104,
           3104,
           3104,
+          3152,
           3152,
           3152,
           3152,
@@ -13480,7 +13522,8 @@ window.BENCHMARK_DATA = {
           3804.9526929855347,
           2999.4490010579425,
           2955.250934055873,
-          3806.84006245931
+          3806.84006245931,
+          3858.7586795261927
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -13792,7 +13835,8 @@ window.BENCHMARK_DATA = {
           3981,
           3981,
           3980,
-          3981
+          3981,
+          3980
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -15612,6 +15656,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
@@ -15915,7 +15965,8 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
@@ -16222,7 +16273,8 @@ window.BENCHMARK_DATA = {
           397.66253350575766,
           295.05206189836775,
           279.30598376347467,
-          385.4883723576864
+          385.4883723576864,
+          395.2843848546346
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -16359,6 +16411,7 @@ window.BENCHMARK_DATA = {
           696,
           696,
           696,
+          568,
           568,
           568,
           568,
@@ -16849,7 +16902,8 @@ window.BENCHMARK_DATA = {
           2266.3762752826397,
           1789.1058739980062,
           1709.938673564366,
-          2214.152884556697
+          2214.152884556697,
+          2266.437801361084
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -16861,6 +16915,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          3288,
           3288,
           3288,
           3288,
@@ -18981,6 +19036,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
@@ -19284,7 +19345,8 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
@@ -19591,7 +19653,8 @@ window.BENCHMARK_DATA = {
           2694.7779432024277,
           2249.660068511963,
           2008.0388292948405,
-          2821.880469395564
+          2821.880469395564,
+          2878.893022664388
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -19872,6 +19935,7 @@ window.BENCHMARK_DATA = {
           2752,
           2752,
           2752,
+          2760,
           2760,
           2760,
           2760,
@@ -20218,7 +20282,8 @@ window.BENCHMARK_DATA = {
           279627.90309495194,
           241570.97051532453,
           240846.23528645834,
-          276146.1442057292
+          276146.1442057292,
+          281107.6964983259
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -20525,6 +20590,7 @@ window.BENCHMARK_DATA = {
           17528,
           17577,
           17528,
+          17577,
           17577,
           17577,
           17577,
