@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Attribute": {
     "commits": [
       {
-        "sha": "d12a92463db0afd048fedcc1aa04d91ed131301a",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 14:40:31 2026 \u002B0100",
-        "message": "docs: install aweXpect.Snapshots.PublicApi with the PackageInstall component (#2201)"
-      },
-      {
         "sha": "ba5b91245cfffaccb54e33711fdbaeac396ff791",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 15:52:01 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
-      "d12a9246",
       "ba5b9124",
       "70cb5ecf",
       "81a76547",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          764.6049524715969,
           954.75361933027,
           640.9134239196777,
           655.6064427693685,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           558.8564916338239,
           664.4252347264971,
           569.3750830332439,
-          759.9130647659301
+          759.9130647659301,
+          645.2906130472819
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          803.909969329834,
           680.4944174448649,
           558.8499420166015,
           587.2109314600626,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           605.9409382502238,
           596.763072681427,
           665.2540252392108,
-          552.590862934406
+          552.590862934406,
+          541.2403161866324
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "XmlString": {
     "commits": [
       {
-        "sha": "d12a92463db0afd048fedcc1aa04d91ed131301a",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 14:40:31 2026 \u002B0100",
-        "message": "docs: install aweXpect.Snapshots.PublicApi with the PackageInstall component (#2201)"
-      },
-      {
         "sha": "ba5b91245cfffaccb54e33711fdbaeac396ff791",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 15:52:01 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
-      "d12a9246",
       "ba5b9124",
       "70cb5ecf",
       "81a76547",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          5092.236778767904,
           4527.099325052897,
           3697.2026578267414,
           3933.52764638265,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           3292.3825149536133,
           3858.2628686087473,
           3730.3973526000977,
-          3414.3830789838516
+          3414.3830789838516,
+          3532.6902994791667
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1028,7 +1028,6 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
-          24179,
           24178,
           24172,
           24179,
@@ -1077,6 +1076,7 @@ window.BENCHMARK_DATA = {
           24179,
           24178,
           24172,
+          24178,
           24178
         ],
         "borderColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          5916.536860148112,
           5261.701634216309,
           4057.39223429362,
           4134.9951075236,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           3862.064024244036,
           4375.707962036133,
           4418.2373718261715,
-          3948.8392328898112
+          3948.8392328898112,
+          3998.094000680106
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "ElementMatches": {
     "commits": [
       {
-        "sha": "d12a92463db0afd048fedcc1aa04d91ed131301a",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 14:40:31 2026 \u002B0100",
-        "message": "docs: install aweXpect.Snapshots.PublicApi with the PackageInstall component (#2201)"
-      },
-      {
         "sha": "ba5b91245cfffaccb54e33711fdbaeac396ff791",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 15:52:01 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
-      "d12a9246",
       "ba5b9124",
       "70cb5ecf",
       "81a76547",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2864.1385495322093,
           2600.455914306641,
           1953.5931335449218,
           2171.0525629679364,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           1957.7221804300943,
           2206.329744720459,
           2381.6441655476888,
-          1914.9730990273613
+          1914.9730990273613,
+          1995.5551429748534
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1638,7 +1638,6 @@ window.BENCHMARK_DATA = {
         "data": [
           12654,
           12654,
-          12654,
           12728,
           12654,
           12654,
@@ -1667,6 +1666,7 @@ window.BENCHMARK_DATA = {
           12654,
           12728,
           12728,
+          12654,
           12654,
           12654,
           12654,
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          3856.7706827016978,
           3472.8797670091903,
           2782.87506543673,
           2919.240847269694,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           2647.369384765625,
           3057.4676793416343,
           3050.749437204997,
-          2652.948845727103
+          2652.948845727103,
+          2698.608270899455
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1826,12 +1826,6 @@ window.BENCHMARK_DATA = {
   "ElementOrder": {
     "commits": [
       {
-        "sha": "d12a92463db0afd048fedcc1aa04d91ed131301a",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 14:40:31 2026 \u002B0100",
-        "message": "docs: install aweXpect.Snapshots.PublicApi with the PackageInstall component (#2201)"
-      },
-      {
         "sha": "ba5b91245cfffaccb54e33711fdbaeac396ff791",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 15:52:01 2026 \u002B0100",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
-      "d12a9246",
       "ba5b9124",
       "70cb5ecf",
       "81a76547",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          13901.336149088542,
           14272.272519429525,
           10470.526762898762,
           11118.229861450196,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           10740.552571977887,
           10892.944393920898,
           10736.480450439452,
-          9841.708832877022
+          9841.708832877022,
+          10207.02360127767
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2246,7 +2246,6 @@ window.BENCHMARK_DATA = {
         "data": [
           25367,
           25367,
-          25367,
           25440,
           25367,
           25367,
@@ -2275,6 +2274,7 @@ window.BENCHMARK_DATA = {
           25367,
           25440,
           25440,
+          25367,
           25367,
           25367,
           25367,
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          283104.5428466797,
           351763.210164388,
           256026.1997721354,
           267237.41380208335,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           211568.46484375,
           264986.2021135603,
           223480.85299479167,
-          254118.12630208334
+          254118.12630208334,
+          251124.77698567708
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          544246,
           544335,
           544335,
           544335,
@@ -2418,7 +2417,8 @@ window.BENCHMARK_DATA = {
           546549,
           546621,
           546549,
-          546630
+          546630,
+          546622
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
