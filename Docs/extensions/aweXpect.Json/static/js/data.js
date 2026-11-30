@@ -1854,6 +1854,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
@@ -2165,7 +2171,8 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
@@ -2480,7 +2487,8 @@ window.BENCHMARK_DATA = {
           1656.9376032511393,
           1202.480444090707,
           2106.7964235941567,
-          2296.3194801330565
+          2296.3194801330565,
+          1611.5739801951818
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2626,6 +2634,7 @@ window.BENCHMARK_DATA = {
           1264,
           1264,
           1264,
+          1136,
           1136,
           1136,
           1136,
@@ -3123,7 +3132,8 @@ window.BENCHMARK_DATA = {
           10519.71647644043,
           7713.412222035726,
           15904.636411226713,
-          12779.637708391461
+          12779.637708391461,
+          10402.017919267926
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3135,6 +3145,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          26144,
           26144,
           26144,
           26144,
@@ -5311,6 +5322,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
@@ -5622,7 +5639,8 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
@@ -5937,7 +5955,8 @@ window.BENCHMARK_DATA = {
           1299.6212160746256,
           968.423211642674,
           1731.7727762858074,
-          1376.5330790110997
+          1376.5330790110997,
+          1297.4908185005188
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6083,6 +6102,7 @@ window.BENCHMARK_DATA = {
           1240,
           1240,
           1240,
+          1112,
           1112,
           1112,
           1112,
@@ -6580,7 +6600,8 @@ window.BENCHMARK_DATA = {
           9427.71943605863,
           7449.03671875,
           14835.635608379658,
-          11760.781619732197
+          11760.781619732197,
+          9665.689396449498
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -6592,6 +6613,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          25312,
           25312,
           25312,
           25312,
@@ -8708,6 +8730,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
@@ -9009,7 +9037,8 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
@@ -9314,7 +9343,8 @@ window.BENCHMARK_DATA = {
           4201.895569356283,
           3104.546445719401,
           5633.18796648298,
-          4205.734501765324
+          4205.734501765324,
+          4014.153744379679
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -9497,6 +9527,7 @@ window.BENCHMARK_DATA = {
           3720,
           3720,
           3720,
+          3704,
           3704,
           3704,
           3704,
@@ -9937,7 +9968,8 @@ window.BENCHMARK_DATA = {
           28995.122861422024,
           19962.67964524489,
           48412.28853934152,
-          35692.785880533855
+          35692.785880533855,
+          29427.879612513952
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -10247,7 +10279,8 @@ window.BENCHMARK_DATA = {
           61925,
           61925,
           61926,
-          61922
+          61922,
+          61926
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -12055,6 +12088,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
@@ -12356,7 +12395,8 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
@@ -12661,7 +12701,8 @@ window.BENCHMARK_DATA = {
           7669.052086385092,
           5252.781181335449,
           9741.37247467041,
-          8482.933781941732
+          8482.933781941732,
+          7497.027118682861
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -12797,6 +12838,7 @@ window.BENCHMARK_DATA = {
           7064,
           7064,
           7064,
+          6936,
           6936,
           6936,
           6936,
@@ -13284,7 +13326,8 @@ window.BENCHMARK_DATA = {
           203780.17626953125,
           140988.75967172475,
           309057.53649902344,
-          247950.5062825521
+          247950.5062825521,
+          202824.11516113282
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -13594,7 +13637,8 @@ window.BENCHMARK_DATA = {
           521594,
           521594,
           521594,
-          521542
+          521542,
+          521594
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -15402,6 +15446,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
@@ -15703,7 +15753,8 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
@@ -16008,7 +16059,8 @@ window.BENCHMARK_DATA = {
           2331.4152240753174,
           1647.3592332693247,
           3031.4260280315693,
-          2698.102757380559
+          2698.102757380559,
+          2455.907945760091
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -16194,6 +16246,7 @@ window.BENCHMARK_DATA = {
           1288,
           1288,
           1288,
+          1296,
           1296,
           1296,
           1296,
@@ -16631,7 +16684,8 @@ window.BENCHMARK_DATA = {
           1564.1452752431235,
           1123.8277300425939,
           2098.7130406697593,
-          1995.6813064575194
+          1995.6813064575194,
+          1592.5223397572836
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -16643,6 +16697,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2624,
           2624,
           2624,
           2624,
@@ -18749,6 +18804,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
@@ -19050,7 +19111,8 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
@@ -19355,7 +19417,8 @@ window.BENCHMARK_DATA = {
           2211.7894823891775,
           1583.9065562656947,
           2937.545076915196,
-          2682.0961339133128
+          2682.0961339133128,
+          2206.6977244059244
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -19538,6 +19601,7 @@ window.BENCHMARK_DATA = {
           2856,
           2856,
           2856,
+          2904,
           2904,
           2904,
           2904,
@@ -19978,7 +20042,8 @@ window.BENCHMARK_DATA = {
           1377.803852589925,
           969.4460404713949,
           1783.6779040018716,
-          1960.4399592081706
+          1960.4399592081706,
+          1355.8140625
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -19990,6 +20055,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          6224,
           6224,
           6224,
           6224,
@@ -21394,6 +21460,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
@@ -21578,7 +21650,8 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
@@ -21766,7 +21839,8 @@ window.BENCHMARK_DATA = {
           1809.7651023864746,
           1317.675398127238,
           2302.008769226074,
-          2049.0346712384903
+          2049.0346712384903,
+          1776.809876759847
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -21832,6 +21906,7 @@ window.BENCHMARK_DATA = {
           3024,
           3024,
           3024,
+          3072,
           3072,
           3072,
           3072,
@@ -22155,7 +22230,8 @@ window.BENCHMARK_DATA = {
           915.172317759196,
           597.396592648824,
           1141.2527528490339,
-          1409.0695713043212
+          1409.0695713043212,
+          919.1855141321818
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -22167,6 +22243,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          5152,
           5152,
           5152,
           5152,
@@ -23454,6 +23531,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
@@ -23638,7 +23721,8 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
@@ -23826,7 +23910,8 @@ window.BENCHMARK_DATA = {
           2401.365825653076,
           1772.213969039917,
           3070.6111200968426,
-          2774.423232014974
+          2774.423232014974,
+          2381.1091018676757
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -23876,6 +23961,7 @@ window.BENCHMARK_DATA = {
           3744,
           3744,
           3744,
+          3872,
           3872,
           3872,
           3872,
@@ -24215,7 +24301,8 @@ window.BENCHMARK_DATA = {
           1036.0912337984357,
           702.164829190572,
           1285.0918726239886,
-          1620.0089033671788
+          1620.0089033671788,
+          1045.5374906539917
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -24227,6 +24314,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          5960,
           5960,
           5960,
           5960,
@@ -25172,6 +25260,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
@@ -25299,7 +25393,8 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
@@ -25430,7 +25525,8 @@ window.BENCHMARK_DATA = {
           133832.35854867788,
           95743.02958461216,
           176540.13190569196,
-          163640.90848214287
+          163640.90848214287,
+          135538.41190011162
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -25442,6 +25538,7 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
+          67664,
           67664,
           67664,
           67664,
@@ -25705,7 +25802,8 @@ window.BENCHMARK_DATA = {
           155743.45193684896,
           113584.3947284405,
           197675.9944719587,
-          184399.3315241887
+          184399.3315241887,
+          153703.59748186384
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -25841,7 +25939,8 @@ window.BENCHMARK_DATA = {
           266950,
           266936,
           266951,
-          266883
+          266883,
+          266950
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -26605,6 +26704,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 29 04:50:43 2026 \u002B0100",
         "message": "ci: publish the benchmark report from a separate job like Mockolate (#2277)"
+      },
+      {
+        "sha": "b02da96a59e4481e93826836bde49f7b2eb08b6c",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2278)"
       }
     ],
     "labels": [
@@ -26732,7 +26837,8 @@ window.BENCHMARK_DATA = {
       "ee7a4769",
       "0edd81b9",
       "ecafb28d",
-      "40255906"
+      "40255906",
+      "b02da96a"
     ],
     "datasets": [
       {
@@ -26863,7 +26969,8 @@ window.BENCHMARK_DATA = {
           2133.0446853637695,
           1526.7559235890706,
           2721.536448923747,
-          2141.6844431559243
+          2141.6844431559243,
+          2099.953308359782
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -26875,6 +26982,7 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
+          2400,
           2400,
           2400,
           2400,
@@ -27138,7 +27246,8 @@ window.BENCHMARK_DATA = {
           1479.2200805119105,
           1153.8845072428385,
           1884.4489212036133,
-          1873.7414827982584
+          1873.7414827982584,
+          1428.1751712799073
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -27150,6 +27259,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          4656,
           4656,
           4656,
           4656,
