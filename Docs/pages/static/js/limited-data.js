@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Equivalency": {
     "commits": [
       {
-        "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
-        "message": "fix: show the request method unchanged and omit empty parentheses for binary content in HTTP failure messages (#2225)"
-      },
-      {
         "sha": "81a765479fa544f43fe32751eae23480fc7ee520",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:13:44 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
-      "70cb5ecf",
       "81a76547",
       "d747c954",
       "bc7c1f46",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          11159.393095652262,
           5327.607521565756,
           7912.359733581543,
           11306.253354753766,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           5685.282073387732,
           7952.702606201172,
           7835.085333017202,
-          10443.039663461539
+          10443.039663461539,
+          10981.256314791166
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          382954.0515299479,
           173607.37599283856,
           269716.0087890625,
           379308.420703125,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           197712.49498697917,
           309634.566015625,
           262993.0194963728,
-          401458.20696614584
+          401458.20696614584,
+          381241.7705078125
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -545,7 +545,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          590287,
           590286,
           590287,
           590287,
@@ -594,7 +593,8 @@ window.BENCHMARK_DATA = {
           590288,
           590225,
           590287,
-          590287
+          590287,
+          590292
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -609,7 +609,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          19679.27750854492,
           9887.898529052734,
           14782.470096842448,
           20602.93278198242,
@@ -658,7 +657,8 @@ window.BENCHMARK_DATA = {
           10617.494588216146,
           18273.951373291016,
           14328.929045613606,
-          20000.74114051232
+          20000.74114051232,
+          18771.48292189378
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -735,12 +735,6 @@ window.BENCHMARK_DATA = {
   "ItemsCount_AtLeast": {
     "commits": [
       {
-        "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
-        "message": "fix: show the request method unchanged and omit empty parentheses for binary content in HTTP failure messages (#2225)"
-      },
-      {
         "sha": "81a765479fa544f43fe32751eae23480fc7ee520",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:13:44 2026 \u002B0100",
@@ -1033,10 +1027,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
-      "70cb5ecf",
       "81a76547",
       "d747c954",
       "bc7c1f46",
@@ -1085,14 +1084,14 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          225.32622449214642,
           109.69220457871755,
           182.5207050527845,
           234.0652328014374,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           118.47284909884135,
           235.24732896259852,
           170.7045748914991,
-          234.76604448954265
+          234.76604448954265,
+          234.69502271016438
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1217,7 +1217,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          495.52643286387126,
           265.8185864130656,
           463.9263107617696,
           540.8862954653226,
@@ -1266,7 +1265,8 @@ window.BENCHMARK_DATA = {
           308.84943655558993,
           616.0835724610549,
           407.79694986343384,
-          523.2265944480896
+          523.2265944480896,
+          492.596877972285
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1342,7 +1342,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          389.2575589326712,
           208.86351634774888,
           328.0601052602132,
           393.4061717033386,
@@ -1391,7 +1390,8 @@ window.BENCHMARK_DATA = {
           228.16266338030496,
           425.6836741447449,
           285.6353711400713,
-          396.47692616780597
+          396.47692616780597,
+          404.31100273132324
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -1442,7 +1442,7 @@ window.BENCHMARK_DATA = {
           1064,
           1064,
           1064,
-          1064,
+          1048,
           1048,
           1048,
           1048,
@@ -1467,12 +1467,6 @@ window.BENCHMARK_DATA = {
   },
   "Int_GreaterThan": {
     "commits": [
-      {
-        "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
-        "message": "fix: show the request method unchanged and omit empty parentheses for binary content in HTTP failure messages (#2225)"
-      },
       {
         "sha": "81a765479fa544f43fe32751eae23480fc7ee520",
         "author": "Valentin Breu\u00DF",
@@ -1766,10 +1760,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
-      "70cb5ecf",
       "81a76547",
       "d747c954",
       "bc7c1f46",
@@ -1818,14 +1817,14 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          100.90850504545065,
           52.136354761464254,
           82.27269735336304,
           104.86089173952739,
@@ -1874,7 +1873,8 @@ window.BENCHMARK_DATA = {
           60.58348146279653,
           112.55897322495778,
           78.14773740087237,
-          110.50628250439962
+          110.50628250439962,
+          105.33551732699077
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1950,7 +1950,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          244.1098105510076,
           126.8940928141276,
           214.86703944206238,
           261.9039216041565,
@@ -1999,7 +1998,8 @@ window.BENCHMARK_DATA = {
           151.13212374051412,
           332.2191491444906,
           199.33451790469033,
-          275.8418398221334
+          275.8418398221334,
+          260.3136858622233
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2075,7 +2075,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          253.52184159415108,
           120.63555461168289,
           183.1511691570282,
           240.4525557586125,
@@ -2124,7 +2123,8 @@ window.BENCHMARK_DATA = {
           141.88298493165237,
           244.50951807315533,
           179.97838880618414,
-          258.2857921918233
+          258.2857921918233,
+          255.57496538162232
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -2201,12 +2201,6 @@ window.BENCHMARK_DATA = {
   "String": {
     "commits": [
       {
-        "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
-        "message": "fix: show the request method unchanged and omit empty parentheses for binary content in HTTP failure messages (#2225)"
-      },
-      {
         "sha": "81a765479fa544f43fe32751eae23480fc7ee520",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:13:44 2026 \u002B0100",
@@ -2499,10 +2493,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
-      "70cb5ecf",
       "81a76547",
       "d747c954",
       "bc7c1f46",
@@ -2551,14 +2550,14 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          199.19366439751215,
           109.32865301200322,
           163.34839738210042,
           215.24422499338786,
@@ -2607,7 +2606,8 @@ window.BENCHMARK_DATA = {
           116.08647470814842,
           224.6281111410686,
           153.55813297203608,
-          224.33143614019667
+          224.33143614019667,
+          208.5693529503686
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2683,7 +2683,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          516.0541611353557,
           255.97000892957053,
           417.52316406794955,
           536.3701300938924,
@@ -2732,7 +2731,8 @@ window.BENCHMARK_DATA = {
           281.8087982214414,
           681.0098359425863,
           413.1166400591532,
-          534.8376531600952
+          534.8376531600952,
+          509.67946103902966
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2808,7 +2808,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          321.05536334855213,
           169.1446282182421,
           260.6083284378052,
           341.2907940864563,
@@ -2857,7 +2856,8 @@ window.BENCHMARK_DATA = {
           184.14457121262183,
           357.0565599032811,
           278.74161132176715,
-          342.6419079780579
+          342.6419079780579,
+          350.92047023773193
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -2934,12 +2934,6 @@ window.BENCHMARK_DATA = {
   "StringArray": {
     "commits": [
       {
-        "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
-        "message": "fix: show the request method unchanged and omit empty parentheses for binary content in HTTP failure messages (#2225)"
-      },
-      {
         "sha": "81a765479fa544f43fe32751eae23480fc7ee520",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:13:44 2026 \u002B0100",
@@ -3232,10 +3226,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
-      "70cb5ecf",
       "81a76547",
       "d747c954",
       "bc7c1f46",
@@ -3284,14 +3283,14 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          736.0165440014431,
           358.2440893650055,
           539.3883040746053,
           700.1722852161953,
@@ -3340,7 +3339,8 @@ window.BENCHMARK_DATA = {
           369.65239836374917,
           611.506528377533,
           533.911458492279,
-          702.6373929243821
+          702.6373929243821,
+          803.3923941392165
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3416,7 +3416,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1384.5867295946393,
           671.9586811065674,
           1124.3930416107178,
           1389.544506072998,
@@ -3465,7 +3464,8 @@ window.BENCHMARK_DATA = {
           812.1209421157837,
           1574.2804255167644,
           1182.4179575602213,
-          1389.7659029642741
+          1389.7659029642741,
+          1395.039265060425
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3541,7 +3541,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          642.5363635381062,
           330.5822463194529,
           494.310609964224,
           674.7714184443156,
@@ -3590,7 +3589,8 @@ window.BENCHMARK_DATA = {
           366.23996359961376,
           678.2070655822754,
           523.296356861408,
-          653.1717510223389
+          653.1717510223389,
+          646.1704464594524
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -3641,7 +3641,7 @@ window.BENCHMARK_DATA = {
           1264,
           1264,
           1264,
-          1264,
+          1248,
           1248,
           1248,
           1248,
@@ -3666,12 +3666,6 @@ window.BENCHMARK_DATA = {
   },
   "StringArrayInAnyOrder": {
     "commits": [
-      {
-        "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
-        "message": "fix: show the request method unchanged and omit empty parentheses for binary content in HTTP failure messages (#2225)"
-      },
       {
         "sha": "81a765479fa544f43fe32751eae23480fc7ee520",
         "author": "Valentin Breu\u00DF",
@@ -3965,10 +3959,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
-      "70cb5ecf",
       "81a76547",
       "d747c954",
       "bc7c1f46",
@@ -4017,14 +4016,14 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          713.945592880249,
           330.234459400177,
           532.0229375021798,
           678.5660653795514,
@@ -4073,7 +4072,8 @@ window.BENCHMARK_DATA = {
           373.7282971382141,
           629.7831019674029,
           535.1667903753428,
-          690.7360707600911
+          690.7360707600911,
+          779.0098504384358
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -4149,7 +4149,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          27005.504364013672,
           10162.185172526042,
           16363.194700113932,
           27776.929288736977,
@@ -4198,7 +4197,8 @@ window.BENCHMARK_DATA = {
           11297.462407038762,
           18461.28975016276,
           16901.02367728097,
-          28347.12615356445
+          28347.12615356445,
+          27701.41996329171
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4210,7 +4210,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          33471,
           33471,
           33471,
           33471,
@@ -4259,6 +4258,7 @@ window.BENCHMARK_DATA = {
           33367,
           33361,
           33367,
+          33367,
           33367
         ],
         "borderColor": "#FF671B",
@@ -4274,7 +4274,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          795.2182955375084,
           403.1659100850423,
           581.8357556206839,
           805.5791023890177,
@@ -4323,7 +4322,8 @@ window.BENCHMARK_DATA = {
           459.6744713102068,
           813.1391842705863,
           616.2952962239583,
-          792.4110816319784
+          792.4110816319784,
+          781.7210263472336
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -4374,7 +4374,7 @@ window.BENCHMARK_DATA = {
           1408,
           1408,
           1408,
-          1408,
+          1392,
           1392,
           1392,
           1392,
@@ -4399,12 +4399,6 @@ window.BENCHMARK_DATA = {
   },
   "EventTriggered": {
     "commits": [
-      {
-        "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
-        "message": "fix: show the request method unchanged and omit empty parentheses for binary content in HTTP failure messages (#2225)"
-      },
       {
         "sha": "81a765479fa544f43fe32751eae23480fc7ee520",
         "author": "Valentin Breu\u00DF",
@@ -4698,10 +4692,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
-      "70cb5ecf",
       "81a76547",
       "d747c954",
       "bc7c1f46",
@@ -4750,14 +4749,14 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          667.3986263275146,
           363.27176472118924,
           510.8709997177124,
           655.2239078794207,
@@ -4806,7 +4805,8 @@ window.BENCHMARK_DATA = {
           415.9360874616183,
           671.9176215444293,
           510.747829246521,
-          732.0696922302246
+          732.0696922302246,
+          647.1929260889689
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -4882,7 +4882,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          84489.39781842913,
           29448.5474995931,
           54058.651420084636,
           84257.39173380534,
@@ -4931,7 +4930,8 @@ window.BENCHMARK_DATA = {
           30644.888872419084,
           34395.4189453125,
           54582.28340861003,
-          86092.82294921875
+          86092.82294921875,
+          85620.09737141927
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4943,7 +4943,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          5252,
           5256,
           5256,
           5252,
@@ -4992,6 +4991,7 @@ window.BENCHMARK_DATA = {
           5256,
           5256,
           5256,
+          5252,
           5252
         ],
         "borderColor": "#FF671B",
@@ -5007,12 +5007,6 @@ window.BENCHMARK_DATA = {
   },
   "Satisfies": {
     "commits": [
-      {
-        "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
-        "message": "fix: show the request method unchanged and omit empty parentheses for binary content in HTTP failure messages (#2225)"
-      },
       {
         "sha": "81a765479fa544f43fe32751eae23480fc7ee520",
         "author": "Valentin Breu\u00DF",
@@ -5306,10 +5300,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
-      "70cb5ecf",
       "81a76547",
       "d747c954",
       "bc7c1f46",
@@ -5358,14 +5357,14 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          127.9632510287421,
           71.60060403347015,
           98.14555471677046,
           139.39516146977743,
@@ -5414,7 +5413,8 @@ window.BENCHMARK_DATA = {
           72.7978254373257,
           150.78707165718077,
           98.18474187300755,
-          133.39724105199178
+          133.39724105199178,
+          138.41600014368694
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -5490,7 +5490,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          32110.488171386718,
           10028.031195068359,
           15297.968354445238,
           33038.67442626953,
@@ -5539,7 +5538,8 @@ window.BENCHMARK_DATA = {
           10300.921488080707,
           17493.14132486979,
           15033.20133972168,
-          32798.974247233076
+          32798.974247233076,
+          32477.525150553385
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -5551,7 +5551,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          5614,
           5615,
           5615,
           5614,
@@ -5600,6 +5599,7 @@ window.BENCHMARK_DATA = {
           5615,
           5614,
           5615,
+          5614,
           5614
         ],
         "borderColor": "#FF671B",
@@ -5615,7 +5615,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          256.5008260091146,
           121.96934611456734,
           180.1013883627378,
           266.6129130363464,
@@ -5664,7 +5663,8 @@ window.BENCHMARK_DATA = {
           136.5044686283384,
           244.83450068746293,
           182.91868335405985,
-          264.2628445943197
+          264.2628445943197,
+          249.6163957277934
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -5741,12 +5741,6 @@ window.BENCHMARK_DATA = {
   "Contains": {
     "commits": [
       {
-        "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
-        "message": "fix: show the request method unchanged and omit empty parentheses for binary content in HTTP failure messages (#2225)"
-      },
-      {
         "sha": "81a765479fa544f43fe32751eae23480fc7ee520",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:13:44 2026 \u002B0100",
@@ -6039,10 +6033,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
-      "70cb5ecf",
       "81a76547",
       "d747c954",
       "bc7c1f46",
@@ -6091,14 +6090,14 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          297.3406247411455,
           150.99524459838867,
           229.14877830232894,
           301.4948525088174,
@@ -6147,7 +6146,8 @@ window.BENCHMARK_DATA = {
           166.5191184480985,
           299.711092710495,
           231.72268335024515,
-          316.80185055732727
+          316.80185055732727,
+          298.6020411491394
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6223,7 +6223,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          372.33065799304416,
           210.70658016204834,
           337.1892189979553,
           386.5095679078783,
@@ -6272,7 +6271,8 @@ window.BENCHMARK_DATA = {
           241.76513430277507,
           496.4446327502911,
           312.7237401008606,
-          416.410920270284
+          416.410920270284,
+          395.6751039505005
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -6348,7 +6348,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          402.158314374777,
           205.90681218306224,
           351.1683532079061,
           410.299258963267,
@@ -6397,7 +6396,8 @@ window.BENCHMARK_DATA = {
           228.73225605487823,
           410.96300186429704,
           313.1466399828593,
-          408.143834845225
+          408.143834845225,
+          411.0470132191976
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -6448,7 +6448,7 @@ window.BENCHMARK_DATA = {
           848,
           848,
           848,
-          848,
+          832,
           832,
           832,
           832,
@@ -6473,12 +6473,6 @@ window.BENCHMARK_DATA = {
   },
   "Multiple": {
     "commits": [
-      {
-        "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
-        "message": "fix: show the request method unchanged and omit empty parentheses for binary content in HTTP failure messages (#2225)"
-      },
       {
         "sha": "81a765479fa544f43fe32751eae23480fc7ee520",
         "author": "Valentin Breu\u00DF",
@@ -6772,10 +6766,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
-      "70cb5ecf",
       "81a76547",
       "d747c954",
       "bc7c1f46",
@@ -6824,14 +6823,14 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          712.9259552637736,
           389.94492977460226,
           567.7180594762166,
           721.5650561877659,
@@ -6880,7 +6879,8 @@ window.BENCHMARK_DATA = {
           402.85407400131226,
           704.6696936534001,
           533.5033707618713,
-          751.265124575297
+          751.265124575297,
+          721.0139667510987
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6956,7 +6956,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1874.3952691396078,
           1050.94957224528,
           1626.8937675476075,
           1911.5956890399639,
@@ -7005,7 +7004,8 @@ window.BENCHMARK_DATA = {
           1094.354991179246,
           2329.052706498366,
           1471.1670525414604,
-          1948.9914321899414
+          1948.9914321899414,
+          1903.0175010681153
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -7081,7 +7081,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          908.3148356119792,
           486.8568844114031,
           763.8739064534506,
           917.5401733838595,
@@ -7130,7 +7129,8 @@ window.BENCHMARK_DATA = {
           503.58279602868214,
           936.1446924209595,
           719.5059666315715,
-          948.5405763898577
+          948.5405763898577,
+          905.1793911616007
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -7207,12 +7207,6 @@ window.BENCHMARK_DATA = {
   "Throws": {
     "commits": [
       {
-        "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
-        "message": "fix: show the request method unchanged and omit empty parentheses for binary content in HTTP failure messages (#2225)"
-      },
-      {
         "sha": "81a765479fa544f43fe32751eae23480fc7ee520",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:13:44 2026 \u002B0100",
@@ -7505,10 +7499,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
-      "70cb5ecf",
       "81a76547",
       "d747c954",
       "bc7c1f46",
@@ -7557,14 +7556,14 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          11977.54753112793,
           6081.086269632975,
           8456.684066772461,
           12136.76628464919,
@@ -7613,7 +7612,8 @@ window.BENCHMARK_DATA = {
           6230.086175028483,
           9822.66014251709,
           8497.704588572184,
-          12045.79352242606
+          12045.79352242606,
+          12267.760473124186
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -7689,7 +7689,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          40037.93830754207,
           19295.50123341878,
           26794.260591634116,
           41893.91407877604,
@@ -7738,7 +7737,8 @@ window.BENCHMARK_DATA = {
           19474.884987967354,
           32380.63479003906,
           27564.002716064453,
-          42122.540325458234
+          42122.540325458234,
+          41376.42276436942
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -7753,7 +7753,6 @@ window.BENCHMARK_DATA = {
           18609,
           18609,
           18609,
-          18609,
           18608,
           18609,
           18609,
@@ -7796,6 +7795,7 @@ window.BENCHMARK_DATA = {
           18609,
           18609,
           18608,
+          18609,
           18609,
           18609,
           18609,
@@ -7814,7 +7814,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          10725.92719922747,
           5644.888592646672,
           7903.044449869792,
           10762.661489214215,
@@ -7863,7 +7862,8 @@ window.BENCHMARK_DATA = {
           5820.629751352163,
           9150.222184317452,
           7918.88923441569,
-          10581.123889160157
+          10581.123889160157,
+          10615.902119563176
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -7940,12 +7940,6 @@ window.BENCHMARK_DATA = {
   "ThrowsAsync": {
     "commits": [
       {
-        "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
-        "message": "fix: show the request method unchanged and omit empty parentheses for binary content in HTTP failure messages (#2225)"
-      },
-      {
         "sha": "81a765479fa544f43fe32751eae23480fc7ee520",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:13:44 2026 \u002B0100",
@@ -8238,10 +8232,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
-      "70cb5ecf",
       "81a76547",
       "d747c954",
       "bc7c1f46",
@@ -8290,14 +8289,14 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          11446.118614196777,
           5649.576088460287,
           7935.492746625628,
           11459.736498151507,
@@ -8346,7 +8345,8 @@ window.BENCHMARK_DATA = {
           5562.132796151297,
           9289.647817339215,
           8061.899473063151,
-          11666.895674485426
+          11666.895674485426,
+          11641.189506022136
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -8422,7 +8422,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          58808.310599190845,
           27029.164967854816,
           38595.909408569336,
           60542.405932617185,
@@ -8471,7 +8470,8 @@ window.BENCHMARK_DATA = {
           27398.60368347168,
           46461.12762887137,
           39860.48545015775,
-          59914.242911783855
+          59914.242911783855,
+          59355.528841458836
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -8485,8 +8485,8 @@ window.BENCHMARK_DATA = {
         "data": [
           23553,
           23553,
-          23553,
           23554,
+          23553,
           23553,
           23553,
           23553,
@@ -8547,7 +8547,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          21056.293313162667,
           11284.046590169271,
           15520.732907976422,
           21138.418448311942,
@@ -8596,7 +8595,8 @@ window.BENCHMARK_DATA = {
           11018.488602774483,
           18022.572285243445,
           15435.527295793805,
-          21252.306498936243
+          21252.306498936243,
+          20860.186277262368
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -8953,6 +8953,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 22:59:54 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2278)"
+      },
+      {
+        "sha": "16db7c602f77e9a19a716b80e81f160dd89a57f8",
+        "author": "dependabot[bot]",
+        "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
+        "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
       }
     ],
     "labels": [
@@ -9002,7 +9008,8 @@ window.BENCHMARK_DATA = {
       "0edd81b9",
       "ecafb28d",
       "40255906",
-      "b02da96a"
+      "b02da96a",
+      "16db7c60"
     ],
     "datasets": [
       {
@@ -9055,7 +9062,8 @@ window.BENCHMARK_DATA = {
           115.70647338231404,
           164.24226209095545,
           157.5368749777476,
-          205.35687956809997
+          205.35687956809997,
+          198.94013622601827
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -9086,6 +9094,7 @@ window.BENCHMARK_DATA = {
           280,
           280,
           280,
+          208,
           208,
           208,
           208,
@@ -9174,7 +9183,8 @@ window.BENCHMARK_DATA = {
           131.12540887196857,
           278.918183693519,
           171.67703715960184,
-          221.84164934158326
+          221.84164934158326,
+          231.23762442270916
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -9186,6 +9196,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          928,
           928,
           928,
           928,
@@ -9293,7 +9304,8 @@ window.BENCHMARK_DATA = {
           141.093704359872,
           390.6975111961365,
           190.92565870285034,
-          368.15603852272034
+          368.15603852272034,
+          374.8074287687029
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -9324,6 +9336,7 @@ window.BENCHMARK_DATA = {
           704,
           704,
           704,
+          488,
           488,
           488,
           488,
