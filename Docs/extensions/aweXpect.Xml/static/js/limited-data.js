@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Attribute": {
     "commits": [
       {
-        "sha": "ba5b91245cfffaccb54e33711fdbaeac396ff791",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 15:52:01 2026 \u002B0100",
-        "message": "refactor: move DoesNotHaveInner into the file of HasInner (#2226)"
-      },
-      {
         "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
         "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
+      },
+      {
+        "sha": "eb3126a338b61b7260fd3afbe939e7bb0648f60e",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 7 22:49:00 2026 \u002B0000",
+        "message": "chore: Bump the nunit group with 1 update (#2283)"
       }
     ],
     "labels": [
-      "ba5b9124",
       "70cb5ecf",
       "81a76547",
       "d747c954",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "ecafb28d",
       "40255906",
       "b02da96a",
-      "16db7c60"
+      "16db7c60",
+      "eb3126a3"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          954.75361933027,
           640.9134239196777,
           655.6064427693685,
           802.2014304674589,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           664.4252347264971,
           569.3750830332439,
           759.9130647659301,
-          645.2906130472819
+          645.2906130472819,
+          480.5083668231964
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          680.4944174448649,
           558.8499420166015,
           587.2109314600626,
           759.3522635187421,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           596.763072681427,
           665.2540252392108,
           552.590862934406,
-          541.2403161866324
+          541.2403161866324,
+          351.9056478977203
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "XmlString": {
     "commits": [
       {
-        "sha": "ba5b91245cfffaccb54e33711fdbaeac396ff791",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 15:52:01 2026 \u002B0100",
-        "message": "refactor: move DoesNotHaveInner into the file of HasInner (#2226)"
-      },
-      {
         "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
         "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
+      },
+      {
+        "sha": "eb3126a338b61b7260fd3afbe939e7bb0648f60e",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 7 22:49:00 2026 \u002B0000",
+        "message": "chore: Bump the nunit group with 1 update (#2283)"
       }
     ],
     "labels": [
-      "ba5b9124",
       "70cb5ecf",
       "81a76547",
       "d747c954",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "ecafb28d",
       "40255906",
       "b02da96a",
-      "16db7c60"
+      "16db7c60",
+      "eb3126a3"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          4527.099325052897,
           3697.2026578267414,
           3933.52764638265,
           5180.677568562825,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           3858.2628686087473,
           3730.3973526000977,
           3414.3830789838516,
-          3532.6902994791667
+          3532.6902994791667,
+          2240.9387073516846
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1028,7 +1028,6 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
-          24178,
           24172,
           24179,
           24179,
@@ -1076,6 +1075,7 @@ window.BENCHMARK_DATA = {
           24179,
           24178,
           24172,
+          24178,
           24178,
           24178
         ],
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          5261.701634216309,
           4057.39223429362,
           4134.9951075236,
           5968.839491780599,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           4375.707962036133,
           4418.2373718261715,
           3948.8392328898112,
-          3998.094000680106
+          3998.094000680106,
+          2668.9747038621167
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "ElementMatches": {
     "commits": [
       {
-        "sha": "ba5b91245cfffaccb54e33711fdbaeac396ff791",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 15:52:01 2026 \u002B0100",
-        "message": "refactor: move DoesNotHaveInner into the file of HasInner (#2226)"
-      },
-      {
         "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
         "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
+      },
+      {
+        "sha": "eb3126a338b61b7260fd3afbe939e7bb0648f60e",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 7 22:49:00 2026 \u002B0000",
+        "message": "chore: Bump the nunit group with 1 update (#2283)"
       }
     ],
     "labels": [
-      "ba5b9124",
       "70cb5ecf",
       "81a76547",
       "d747c954",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "ecafb28d",
       "40255906",
       "b02da96a",
-      "16db7c60"
+      "16db7c60",
+      "eb3126a3"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2600.455914306641,
           1953.5931335449218,
           2171.0525629679364,
           2835.138302612305,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           2206.329744720459,
           2381.6441655476888,
           1914.9730990273613,
-          1995.5551429748534
+          1995.5551429748534,
+          1276.2605376243591
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1637,7 +1637,6 @@ window.BENCHMARK_DATA = {
         "unit": "b",
         "data": [
           12654,
-          12654,
           12728,
           12654,
           12654,
@@ -1666,6 +1665,7 @@ window.BENCHMARK_DATA = {
           12654,
           12728,
           12728,
+          12654,
           12654,
           12654,
           12654,
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          3472.8797670091903,
           2782.87506543673,
           2919.240847269694,
           3758.590329851423,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           3057.4676793416343,
           3050.749437204997,
           2652.948845727103,
-          2698.608270899455
+          2698.608270899455,
+          1900.5562438964844
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1826,12 +1826,6 @@ window.BENCHMARK_DATA = {
   "ElementOrder": {
     "commits": [
       {
-        "sha": "ba5b91245cfffaccb54e33711fdbaeac396ff791",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 15:52:01 2026 \u002B0100",
-        "message": "refactor: move DoesNotHaveInner into the file of HasInner (#2226)"
-      },
-      {
         "sha": "70cb5ecf891a4bcd1aa012b758f0686bd903eed2",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:05:43 2026 \u002B0100",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Nov 30 23:14:14 2026 \u002B0000",
         "message": "chore: Bump SharpCompress from 0.50.11 to 0.50.12 (#2281)"
+      },
+      {
+        "sha": "eb3126a338b61b7260fd3afbe939e7bb0648f60e",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 7 22:49:00 2026 \u002B0000",
+        "message": "chore: Bump the nunit group with 1 update (#2283)"
       }
     ],
     "labels": [
-      "ba5b9124",
       "70cb5ecf",
       "81a76547",
       "d747c954",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "ecafb28d",
       "40255906",
       "b02da96a",
-      "16db7c60"
+      "16db7c60",
+      "eb3126a3"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          14272.272519429525,
           10470.526762898762,
           11118.229861450196,
           14225.081232343402,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           10892.944393920898,
           10736.480450439452,
           9841.708832877022,
-          10207.02360127767
+          10207.02360127767,
+          7188.252135213216
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2245,7 +2245,6 @@ window.BENCHMARK_DATA = {
         "unit": "b",
         "data": [
           25367,
-          25367,
           25440,
           25367,
           25367,
@@ -2274,6 +2273,7 @@ window.BENCHMARK_DATA = {
           25367,
           25440,
           25440,
+          25367,
           25367,
           25367,
           25367,
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          351763.210164388,
           256026.1997721354,
           267237.41380208335,
           332149.2509440104,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           264986.2021135603,
           223480.85299479167,
           254118.12630208334,
-          251124.77698567708
+          251124.77698567708,
+          158941.28095703124
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          544335,
           544335,
           544335,
           544298,
@@ -2418,7 +2417,8 @@ window.BENCHMARK_DATA = {
           546621,
           546549,
           546630,
-          546622
+          546622,
+          546630
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
