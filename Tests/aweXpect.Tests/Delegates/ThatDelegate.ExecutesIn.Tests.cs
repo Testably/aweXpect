@@ -146,11 +146,11 @@ public sealed partial class ThatDelegate
 			{
 				MockTimeSystem timeSystem = new(o => o.EnableStrictTimerOrder());
 				TimeProvider time = timeSystem.ToTimeProvider();
-#if NET8_0_OR_GREATER
-				Func<Task> @delegate = () => Task.Delay(30.Seconds(), time, CancellationToken.None);
-#else
-				Func<Task> @delegate = () => TimeProviderTaskExtensions.Delay(time, 30.Seconds(), CancellationToken.None);
-#endif
+				Func<Task> @delegate = () =>
+				{
+					timeSystem.TimeProvider.AdvanceBy(30.Seconds());
+					return new TaskCompletionSource<int>().Task;
+				};
 
 				async Task Act()
 					=> await That(@delegate).ExecutesIn().AtMost(10.Milliseconds()).WithTimeProvider(time);
@@ -326,11 +326,11 @@ public sealed partial class ThatDelegate
 			{
 				MockTimeSystem timeSystem = new(o => o.EnableStrictTimerOrder());
 				TimeProvider time = timeSystem.ToTimeProvider();
-#if NET8_0_OR_GREATER
-				ValueTask Delegate() => new(Task.Delay(30.Seconds(), time, CancellationToken.None));
-#else
-				ValueTask Delegate() => new(TimeProviderTaskExtensions.Delay(time, 30.Seconds(), CancellationToken.None));
-#endif
+				ValueTask Delegate()
+				{
+					timeSystem.TimeProvider.AdvanceBy(30.Seconds());
+					return new(new TaskCompletionSource<int>().Task);
+				}
 
 				async Task Act()
 					=> await That(Delegate).ExecutesIn().AtMost(10.Milliseconds()).WithTimeProvider(time);
@@ -874,11 +874,11 @@ public sealed partial class ThatDelegate
 			{
 				MockTimeSystem timeSystem = new(o => o.EnableStrictTimerOrder());
 				TimeProvider time = timeSystem.ToTimeProvider();
-#if NET8_0_OR_GREATER
-				Func<Task> @delegate = () => Task.Delay(30.Seconds(), time, CancellationToken.None);
-#else
-				Func<Task> @delegate = () => TimeProviderTaskExtensions.Delay(time, 30.Seconds(), CancellationToken.None);
-#endif
+				Func<Task> @delegate = () =>
+				{
+					timeSystem.TimeProvider.AdvanceBy(30.Seconds());
+					return new TaskCompletionSource<int>().Task;
+				};
 
 				async Task Act()
 					=> await That(@delegate).ExecutesIn().AtMost(10.Milliseconds()).WithTimeProvider(time);
