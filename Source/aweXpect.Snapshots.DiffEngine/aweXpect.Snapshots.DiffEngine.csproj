@@ -11,7 +11,9 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="DiffEngine"/>
+		<PackageReference Include="DiffEngine" Condition="'$(TargetFramework)' != 'netstandard2.0'"/>
+		<!-- DiffEngine 13.0.2 is the last version for netstandard2.0. -->
+		<PackageReference Include="DiffEngine" VersionOverride="13.0.2" Condition="'$(TargetFramework)' == 'netstandard2.0'"/>
 	</ItemGroup>
 
 	<ItemGroup>
