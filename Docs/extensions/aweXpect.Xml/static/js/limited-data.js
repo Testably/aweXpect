@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Attribute": {
     "commits": [
       {
-        "sha": "81a765479fa544f43fe32751eae23480fc7ee520",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:13:44 2026 \u002B0100",
-        "message": "fix: validate the options of MatchesPublicApiSnapshot when the expectation is written (#2227)"
-      },
-      {
         "sha": "d747c95487d9ce81e63b5206b885ae7bf21f5b94",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:28:44 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
-      "81a76547",
       "d747c954",
       "bc7c1f46",
       "d317d1a7",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          655.6064427693685,
           802.2014304674589,
           967.5760023752848,
           477.00063742124115,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           759.9130647659301,
           645.2906130472819,
           480.5083668231964,
-          916.9525425250714
+          916.9525425250714,
+          816.4925971031189
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          587.2109314600626,
           759.3522635187421,
           836.7437721252442,
           369.8310210227966,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           552.590862934406,
           541.2403161866324,
           351.9056478977203,
-          675.1377052894005
+          675.1377052894005,
+          697.4818462644305
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "XmlString": {
     "commits": [
       {
-        "sha": "81a765479fa544f43fe32751eae23480fc7ee520",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:13:44 2026 \u002B0100",
-        "message": "fix: validate the options of MatchesPublicApiSnapshot when the expectation is written (#2227)"
-      },
-      {
         "sha": "d747c95487d9ce81e63b5206b885ae7bf21f5b94",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:28:44 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
-      "81a76547",
       "d747c954",
       "bc7c1f46",
       "d317d1a7",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          3933.52764638265,
           5180.677568562825,
           4940.203422546387,
           2648.5821481432235,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           3414.3830789838516,
           3532.6902994791667,
           2240.9387073516846,
-          4300.932643890381
+          4300.932643890381,
+          4342.6253019060405
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1029,7 +1029,6 @@ window.BENCHMARK_DATA = {
         "unit": "b",
         "data": [
           24179,
-          24179,
           24172,
           24179,
           24179,
@@ -1077,7 +1076,8 @@ window.BENCHMARK_DATA = {
           24178,
           24178,
           24178,
-          24172
+          24172,
+          24178
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          4134.9951075236,
           5968.839491780599,
           5704.58862101237,
           2954.5633435930527,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           3948.8392328898112,
           3998.094000680106,
           2668.9747038621167,
-          4957.320438091571
+          4957.320438091571,
+          5084.071580614363
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "ElementMatches": {
     "commits": [
       {
-        "sha": "81a765479fa544f43fe32751eae23480fc7ee520",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:13:44 2026 \u002B0100",
-        "message": "fix: validate the options of MatchesPublicApiSnapshot when the expectation is written (#2227)"
-      },
-      {
         "sha": "d747c95487d9ce81e63b5206b885ae7bf21f5b94",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:28:44 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
-      "81a76547",
       "d747c954",
       "bc7c1f46",
       "d317d1a7",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2171.0525629679364,
           2835.138302612305,
           2819.902780151367,
           1405.215416208903,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           1914.9730990273613,
           1995.5551429748534,
           1276.2605376243591,
-          2465.298366986788
+          2465.298366986788,
+          2445.2605865478517
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1636,7 +1636,6 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
-          12728,
           12654,
           12654,
           12728,
@@ -1664,6 +1663,7 @@ window.BENCHMARK_DATA = {
           12654,
           12728,
           12728,
+          12654,
           12654,
           12654,
           12654,
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          2919.240847269694,
           3758.590329851423,
           3820.9017161051434,
           1926.7078572591147,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           2652.948845727103,
           2698.608270899455,
           1900.5562438964844,
-          3403.6550876072474
+          3403.6550876072474,
+          3587.601807022095
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1826,12 +1826,6 @@ window.BENCHMARK_DATA = {
   "ElementOrder": {
     "commits": [
       {
-        "sha": "81a765479fa544f43fe32751eae23480fc7ee520",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:13:44 2026 \u002B0100",
-        "message": "fix: validate the options of MatchesPublicApiSnapshot when the expectation is written (#2227)"
-      },
-      {
         "sha": "d747c95487d9ce81e63b5206b885ae7bf21f5b94",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:28:44 2026 \u002B0100",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
-      "81a76547",
       "d747c954",
       "bc7c1f46",
       "d317d1a7",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          11118.229861450196,
           14225.081232343402,
           14688.566879781087,
           7951.472525460379,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           9841.708832877022,
           10207.02360127767,
           7188.252135213216,
-          14405.183180745442
+          14405.183180745442,
+          13381.811975751605
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2244,7 +2244,6 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
-          25440,
           25367,
           25367,
           25440,
@@ -2272,6 +2271,7 @@ window.BENCHMARK_DATA = {
           25367,
           25440,
           25440,
+          25367,
           25367,
           25367,
           25367,
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          267237.41380208335,
           332149.2509440104,
           381938.7172200521,
           184182.66858723958,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           254118.12630208334,
           251124.77698567708,
           158941.28095703124,
-          346637.0900390625
+          346637.0900390625,
+          321026.19876302086
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          544335,
           544298,
           544335,
           544335,
@@ -2418,7 +2417,8 @@ window.BENCHMARK_DATA = {
           546630,
           546622,
           546630,
-          546621
+          546621,
+          546622
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
