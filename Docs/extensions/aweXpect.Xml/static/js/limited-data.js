@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Attribute": {
     "commits": [
       {
-        "sha": "d317d1a78d6c94061540170df8686ee58c877279",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:59:04 2026 \u002B0100",
-        "message": "fix: observe the cancellation before snapshot file access (#2229)"
-      },
-      {
         "sha": "f1f1f74b88fe0a83a54d7ee07db0fa7f29c693c3",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 18:35:10 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
-      "d317d1a7",
       "f1f1f74b",
       "b064da6f",
       "fdd52f8b",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          477.00063742124115,
           530.9571448106033,
           633.3346729278564,
           908.2368611653645,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           916.9525425250714,
           816.4925971031189,
           854.6106224741254,
-          874.6281478064401
+          874.6281478064401,
+          683.6529479393593
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          369.8310210227966,
           510.7890902246748,
           569.1181070963542,
           730.5053480148315,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           675.1377052894005,
           697.4818462644305,
           670.8032433646066,
-          800.818434715271
+          800.818434715271,
+          610.8633272806803
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "XmlString": {
     "commits": [
       {
-        "sha": "d317d1a78d6c94061540170df8686ee58c877279",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:59:04 2026 \u002B0100",
-        "message": "fix: observe the cancellation before snapshot file access (#2229)"
-      },
-      {
         "sha": "f1f1f74b88fe0a83a54d7ee07db0fa7f29c693c3",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 18:35:10 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
-      "d317d1a7",
       "f1f1f74b",
       "b064da6f",
       "fdd52f8b",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2648.5821481432235,
           3276.9945368448894,
           3588.919419152396,
           4451.461680603027,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           4300.932643890381,
           4342.6253019060405,
           4216.9845387776695,
-          5205.19815419515
+          5205.19815419515,
+          4257.6844738551545
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1029,7 +1029,6 @@ window.BENCHMARK_DATA = {
         "unit": "b",
         "data": [
           24179,
-          24179,
           24178,
           24178,
           24172,
@@ -1077,7 +1076,8 @@ window.BENCHMARK_DATA = {
           24172,
           24178,
           24178,
-          24178
+          24178,
+          24172
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          2954.5633435930527,
           3811.858678817749,
           4045.5849838256836,
           4952.378232683454,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           4957.320438091571,
           5084.071580614363,
           4994.506567891439,
-          5873.87653023856
+          5873.87653023856,
+          4665.714819335937
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "ElementMatches": {
     "commits": [
       {
-        "sha": "d317d1a78d6c94061540170df8686ee58c877279",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:59:04 2026 \u002B0100",
-        "message": "fix: observe the cancellation before snapshot file access (#2229)"
-      },
-      {
         "sha": "f1f1f74b88fe0a83a54d7ee07db0fa7f29c693c3",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 18:35:10 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
-      "d317d1a7",
       "f1f1f74b",
       "b064da6f",
       "fdd52f8b",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1405.215416208903,
           1754.1339892069498,
           2030.9006503178523,
           2553.6687305995397,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           2465.298366986788,
           2445.2605865478517,
           2436.2597155253093,
-          2923.8829149882
+          2923.8829149882,
+          2439.580002721151
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1636,7 +1636,6 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
-          12728,
           12654,
           12654,
           12654,
@@ -1661,6 +1660,7 @@ window.BENCHMARK_DATA = {
           12654,
           12728,
           12728,
+          12654,
           12654,
           12654,
           12654,
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1926.7078572591147,
           2373.5008527119953,
           2806.093531799316,
           3472.826214345296,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           3403.6550876072474,
           3587.601807022095,
           3381.0093906947545,
-          3991.506005859375
+          3991.506005859375,
+          3218.312434895833
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1826,12 +1826,6 @@ window.BENCHMARK_DATA = {
   "ElementOrder": {
     "commits": [
       {
-        "sha": "d317d1a78d6c94061540170df8686ee58c877279",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:59:04 2026 \u002B0100",
-        "message": "fix: observe the cancellation before snapshot file access (#2229)"
-      },
-      {
         "sha": "f1f1f74b88fe0a83a54d7ee07db0fa7f29c693c3",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 18:35:10 2026 \u002B0100",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
-      "d317d1a7",
       "f1f1f74b",
       "b064da6f",
       "fdd52f8b",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          7951.472525460379,
           9647.180901082356,
           10336.440931047711,
           13965.269527689616,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           14405.183180745442,
           13381.811975751605,
           13339.83608681815,
-          14672.6384958903
+          14672.6384958903,
+          10994.436330522809
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2244,7 +2244,6 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
-          25440,
           25367,
           25367,
           25367,
@@ -2269,6 +2268,7 @@ window.BENCHMARK_DATA = {
           25367,
           25440,
           25440,
+          25367,
           25367,
           25367,
           25367,
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          184182.66858723958,
           198438.28966471355,
           250794.08865792412,
           365589.0106445312,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           346637.0900390625,
           321026.19876302086,
           347077.81461588544,
-          384551.15792410716
+          384551.15792410716,
+          271704.9315359933
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          544335,
           544246,
           544335,
           544335,
@@ -2418,7 +2417,8 @@ window.BENCHMARK_DATA = {
           546621,
           546622,
           546620,
-          546622
+          546622,
+          546620
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
