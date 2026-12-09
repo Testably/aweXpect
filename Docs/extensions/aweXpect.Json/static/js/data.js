@@ -1884,6 +1884,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
@@ -2200,7 +2206,8 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
@@ -2520,7 +2527,8 @@ window.BENCHMARK_DATA = {
           2107.0057631272534,
           1826.7302205403646,
           1675.4081241062709,
-          1674.4477579752604
+          1674.4477579752604,
+          1802.0224001748222
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2666,6 +2674,7 @@ window.BENCHMARK_DATA = {
           1264,
           1264,
           1264,
+          1136,
           1136,
           1136,
           1136,
@@ -3173,7 +3182,8 @@ window.BENCHMARK_DATA = {
           15478.494334629604,
           12875.194432576498,
           11062.147705078125,
-          11571.260325113932
+          11571.260325113932,
+          12684.824953351703
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3185,6 +3195,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          26144,
           26144,
           26144,
           26144,
@@ -5396,6 +5407,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
@@ -5712,7 +5729,8 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
@@ -6032,7 +6050,8 @@ window.BENCHMARK_DATA = {
           1703.0170008341472,
           1421.2348536082677,
           1317.1645727157593,
-          1328.3096702282246
+          1328.3096702282246,
+          1395.867408479963
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6178,6 +6197,7 @@ window.BENCHMARK_DATA = {
           1240,
           1240,
           1240,
+          1112,
           1112,
           1112,
           1112,
@@ -6685,7 +6705,8 @@ window.BENCHMARK_DATA = {
           14254.159454345703,
           11883.159219360352,
           9780.302796936036,
-          10713.408928426106
+          10713.408928426106,
+          11755.58016531808
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -6697,6 +6718,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          25312,
           25312,
           25312,
           25312,
@@ -8848,6 +8870,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
@@ -9154,7 +9182,8 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
@@ -9464,7 +9493,8 @@ window.BENCHMARK_DATA = {
           5616.917702266148,
           4341.962780292218,
           4070.1168141682942,
-          4162.578724452427
+          4162.578724452427,
+          4244.048586709158
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -9647,6 +9677,7 @@ window.BENCHMARK_DATA = {
           3720,
           3720,
           3720,
+          3704,
           3704,
           3704,
           3704,
@@ -10097,7 +10128,8 @@ window.BENCHMARK_DATA = {
           45555.74717203776,
           35679.12553187779,
           30343.419523111977,
-          31544.565264020646
+          31544.565264020646,
+          35130.33002115886
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -10412,7 +10444,8 @@ window.BENCHMARK_DATA = {
           61926,
           61697,
           61926,
-          61926
+          61926,
+          61925
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -12250,6 +12283,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
@@ -12556,7 +12595,8 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
@@ -12866,7 +12906,8 @@ window.BENCHMARK_DATA = {
           9671.990746634347,
           8595.698894500732,
           7565.2667236328125,
-          7773.618366241455
+          7773.618366241455,
+          8386.906828744071
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -13002,6 +13043,7 @@ window.BENCHMARK_DATA = {
           7064,
           7064,
           7064,
+          6936,
           6936,
           6936,
           6936,
@@ -13499,7 +13541,8 @@ window.BENCHMARK_DATA = {
           307212.035921224,
           244848.04659598213,
           203496.32350260418,
-          226673.64108072917
+          226673.64108072917,
+          247236.46372767858
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -13814,7 +13857,8 @@ window.BENCHMARK_DATA = {
           521594,
           521541,
           521594,
-          521594
+          521594,
+          521541
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -15652,6 +15696,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
@@ -15958,7 +16008,8 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
@@ -16268,7 +16319,8 @@ window.BENCHMARK_DATA = {
           3016.403246243795,
           2758.1107210795085,
           2316.5199426923477,
-          2379.4714205815244
+          2379.4714205815244,
+          2694.5478759765624
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -16454,6 +16506,7 @@ window.BENCHMARK_DATA = {
           1288,
           1288,
           1288,
+          1296,
           1296,
           1296,
           1296,
@@ -16901,7 +16954,8 @@ window.BENCHMARK_DATA = {
           2145.693022918701,
           2011.4071254730225,
           1604.3106321970622,
-          1649.9738879884992
+          1649.9738879884992,
+          1984.657976967948
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -16913,6 +16967,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2624,
           2624,
           2624,
           2624,
@@ -19054,6 +19109,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
@@ -19360,7 +19421,8 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
@@ -19670,7 +19732,8 @@ window.BENCHMARK_DATA = {
           3013.7108102525985,
           2477.871336110433,
           2264.6323336283367,
-          2268.8732461195727
+          2268.8732461195727,
+          2309.502055849348
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -19853,6 +19916,7 @@ window.BENCHMARK_DATA = {
           2856,
           2856,
           2856,
+          2904,
           2904,
           2904,
           2904,
@@ -20303,7 +20367,8 @@ window.BENCHMARK_DATA = {
           1791.9691350301107,
           2033.8290326254707,
           1370.6249383290608,
-          1559.4862998326619
+          1559.4862998326619,
+          2026.2111236027308
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -20315,6 +20380,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          6224,
           6224,
           6224,
           6224,
@@ -21754,6 +21820,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
@@ -21943,7 +22015,8 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
@@ -22136,7 +22209,8 @@ window.BENCHMARK_DATA = {
           2303.23451096671,
           1996.182154435378,
           1863.5909763063703,
-          1799.6573039463588
+          1799.6573039463588,
+          1977.2302986145019
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -22202,6 +22276,7 @@ window.BENCHMARK_DATA = {
           3024,
           3024,
           3024,
+          3072,
           3072,
           3072,
           3072,
@@ -22535,7 +22610,8 @@ window.BENCHMARK_DATA = {
           1120.336844580514,
           1456.4530338559832,
           922.837173975431,
-          971.2962904612224
+          971.2962904612224,
+          1455.727875300816
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -22547,6 +22623,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          5152,
           5152,
           5152,
           5152,
@@ -23869,6 +23946,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
@@ -24058,7 +24141,8 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
@@ -24251,7 +24335,8 @@ window.BENCHMARK_DATA = {
           3154.758048738752,
           2773.4352704366047,
           2392.010981496175,
-          2488.288283421443
+          2488.288283421443,
+          2769.1484849112376
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -24301,6 +24386,7 @@ window.BENCHMARK_DATA = {
           3744,
           3744,
           3744,
+          3872,
           3872,
           3872,
           3872,
@@ -24650,7 +24736,8 @@ window.BENCHMARK_DATA = {
           1259.9707413991293,
           1679.504092534383,
           1061.1759194691977,
-          1108.266864483173
+          1108.266864483173,
+          1658.2017902374268
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -24662,6 +24749,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          5960,
           5960,
           5960,
           5960,
@@ -25642,6 +25730,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
@@ -25774,7 +25868,8 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
@@ -25910,7 +26005,8 @@ window.BENCHMARK_DATA = {
           172100.16169621394,
           151309.0677734375,
           136359.7446812221,
-          136269.866734096
+          136269.866734096,
+          150249.78465053014
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -25922,6 +26018,7 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
+          67664,
           67664,
           67664,
           67664,
@@ -26195,7 +26292,8 @@ window.BENCHMARK_DATA = {
           199475.94786783855,
           184783.38310546876,
           156453.2501139323,
-          165714.82826450892
+          165714.82826450892,
+          178368.30651041667
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -26336,7 +26434,8 @@ window.BENCHMARK_DATA = {
           266951,
           266882,
           266950,
-          266950
+          266950,
+          266882
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -27130,6 +27229,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
@@ -27262,7 +27367,8 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
@@ -27398,7 +27504,8 @@ window.BENCHMARK_DATA = {
           2869.502198791504,
           2217.311243602208,
           2147.06870320638,
-          2164.6104787190757
+          2164.6104787190757,
+          2114.7236045837403
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -27410,6 +27517,7 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
+          2400,
           2400,
           2400,
           2400,
@@ -27683,7 +27791,8 @@ window.BENCHMARK_DATA = {
           1893.8371091206868,
           1939.860810961042,
           1450.7362920125327,
-          1590.2418168385823
+          1590.2418168385823,
+          1925.5211085001627
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -27695,6 +27804,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          4656,
           4656,
           4656,
           4656,
