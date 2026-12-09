@@ -2220,6 +2220,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
@@ -2592,7 +2598,8 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
@@ -2968,7 +2975,8 @@ window.BENCHMARK_DATA = {
           10443.039663461539,
           10981.256314791166,
           5890.702512613932,
-          5138.801578776041
+          5138.801578776041,
+          9779.506963094076
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3204,6 +3212,7 @@ window.BENCHMARK_DATA = {
           1984,
           1984,
           1984,
+          1968,
           1968,
           1968,
           1968,
@@ -3733,7 +3742,8 @@ window.BENCHMARK_DATA = {
           401458.20696614584,
           381241.7705078125,
           236163.31256975446,
-          167227.94914899554
+          167227.94914899554,
+          382280.199609375
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4114,7 +4124,8 @@ window.BENCHMARK_DATA = {
           590287,
           590292,
           590226,
-          590288
+          590288,
+          590266
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4498,7 +4509,8 @@ window.BENCHMARK_DATA = {
           20000.74114051232,
           18771.48292189378,
           13702.142874145507,
-          9278.459530639648
+          9278.459530639648,
+          23932.08969116211
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -4510,6 +4522,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          15680,
           15680,
           15680,
           15680,
@@ -7071,6 +7084,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
@@ -7436,7 +7455,8 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
@@ -7805,7 +7825,8 @@ window.BENCHMARK_DATA = {
           234.76604448954265,
           234.69502271016438,
           165.42683003743488,
-          122.47595902589651
+          122.47595902589651,
+          259.7896580060323
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -8001,6 +8022,7 @@ window.BENCHMARK_DATA = {
           512,
           512,
           512,
+          384,
           384,
           384,
           384,
@@ -8556,7 +8578,8 @@ window.BENCHMARK_DATA = {
           523.2265944480896,
           492.596877972285,
           419.97573064168296,
-          306.35160915056866
+          306.35160915056866,
+          751.4321900881254
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -8568,6 +8591,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2008,
           2008,
           2008,
           2008,
@@ -9307,7 +9331,8 @@ window.BENCHMARK_DATA = {
           396.47692616780597,
           404.31100273132324,
           323.89988638559976,
-          231.6207895477613
+          231.6207895477613,
+          497.34198570251465
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -9669,6 +9694,7 @@ window.BENCHMARK_DATA = {
           1064,
           1064,
           1064,
+          1048,
           1048,
           1048,
           1048,
@@ -16493,6 +16519,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
@@ -17628,7 +17660,8 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
@@ -18767,7 +18800,8 @@ window.BENCHMARK_DATA = {
           110.50628250439962,
           105.33551732699077,
           82.13519945939382,
-          55.568378273929866
+          55.568378273929866,
+          131.92102059296198
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -19766,6 +19800,7 @@ window.BENCHMARK_DATA = {
           320,
           320,
           320,
+          272,
           272,
           272,
           272,
@@ -21058,7 +21093,8 @@ window.BENCHMARK_DATA = {
           275.8418398221334,
           260.3136858622233,
           259.1163527170817,
-          130.0708728949229
+          130.0708728949229,
+          399.14401138623555
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -21251,6 +21287,7 @@ window.BENCHMARK_DATA = {
           960,
           960,
           960,
+          1224,
           1224,
           1224,
           1224,
@@ -22630,7 +22667,8 @@ window.BENCHMARK_DATA = {
           258.2857921918233,
           255.57496538162232,
           186.37682716051737,
-          126.32879894574484
+          126.32879894574484,
+          293.86609614690144
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -22642,6 +22680,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          776,
           776,
           776,
           776,
@@ -25289,6 +25328,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
@@ -25661,7 +25706,8 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
@@ -26037,7 +26083,8 @@ window.BENCHMARK_DATA = {
           224.33143614019667,
           208.5693529503686,
           156.0324189186096,
-          122.00267498833793
+          122.00267498833793,
+          249.86783561706542
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -26242,6 +26289,7 @@ window.BENCHMARK_DATA = {
           520,
           392,
           392,
+          344,
           344,
           344,
           344,
@@ -26802,7 +26850,8 @@ window.BENCHMARK_DATA = {
           534.8376531600952,
           509.67946103902966,
           494.09488474527996,
-          312.0584354060037
+          312.0584354060037,
+          761.314885520935
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -26814,6 +26863,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2304,
           2304,
           2304,
           2304,
@@ -27567,7 +27617,8 @@ window.BENCHMARK_DATA = {
           342.6419079780579,
           350.92047023773193,
           316.640367603302,
-          203.83451775404123
+          203.83451775404123,
+          472.47803319295247
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -27579,6 +27630,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          912,
           912,
           912,
           912,
@@ -34760,6 +34812,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
@@ -35895,7 +35953,8 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
@@ -37034,7 +37093,8 @@ window.BENCHMARK_DATA = {
           702.6373929243821,
           803.3923941392165,
           458.6537037531535,
-          399.56777041299
+          399.56777041299,
+          741.4233380635579
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -38021,6 +38081,7 @@ window.BENCHMARK_DATA = {
           600,
           600,
           600,
+          632,
           632,
           632,
           632,
@@ -39325,7 +39386,8 @@ window.BENCHMARK_DATA = {
           1389.7659029642741,
           1395.039265060425,
           1169.2209332784016,
-          768.2749328613281
+          768.2749328613281,
+          1807.082750592913
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -39518,6 +39580,7 @@ window.BENCHMARK_DATA = {
           3888,
           3888,
           3888,
+          4152,
           4152,
           4152,
           4152,
@@ -40897,7 +40960,8 @@ window.BENCHMARK_DATA = {
           653.1717510223389,
           646.1704464594524,
           501.80484339396156,
-          374.63084033330284
+          374.63084033330284,
+          783.8289299647014
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -41310,6 +41374,7 @@ window.BENCHMARK_DATA = {
           1264,
           1264,
           1264,
+          1248,
           1248,
           1248,
           1248,
@@ -48134,6 +48199,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
@@ -49269,7 +49340,8 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
@@ -50408,7 +50480,8 @@ window.BENCHMARK_DATA = {
           690.7360707600911,
           779.0098504384358,
           461.8769773483276,
-          389.6141263154837
+          389.6141263154837,
+          761.4281049728394
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -51395,6 +51468,7 @@ window.BENCHMARK_DATA = {
           648,
           648,
           648,
+          680,
           680,
           680,
           680,
@@ -52699,7 +52773,8 @@ window.BENCHMARK_DATA = {
           28347.12615356445,
           27701.41996329171,
           13939.54745686849,
-          12207.811839177059
+          12207.811839177059,
+          27296.245152064734
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -53843,7 +53918,8 @@ window.BENCHMARK_DATA = {
           33367,
           33367,
           33361,
-          33367
+          33367,
+          33365
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -54271,7 +54347,8 @@ window.BENCHMARK_DATA = {
           792.4110816319784,
           781.7210263472336,
           598.3753564834594,
-          469.35775272662823
+          469.35775272662823,
+          989.4279308319092
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -54684,6 +54761,7 @@ window.BENCHMARK_DATA = {
           1408,
           1408,
           1408,
+          1392,
           1392,
           1392,
           1392,
@@ -57278,6 +57356,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
@@ -57708,7 +57792,8 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
@@ -58142,7 +58227,8 @@ window.BENCHMARK_DATA = {
           732.0696922302246,
           647.1929260889689,
           505.7205454508464,
-          345.59189281463625
+          345.59189281463625,
+          788.0596431096395
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -58436,6 +58522,7 @@ window.BENCHMARK_DATA = {
           1576,
           1576,
           1576,
+          1488,
           1488,
           1488,
           1488,
@@ -59023,7 +59110,8 @@ window.BENCHMARK_DATA = {
           86092.82294921875,
           85620.09737141927,
           29808.74810587565,
-          31085.68174235026
+          31085.68174235026,
+          61055.87400465745
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -59462,7 +59550,8 @@ window.BENCHMARK_DATA = {
           5252,
           5252,
           5256,
-          5256
+          5256,
+          5247
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -62044,6 +62133,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
@@ -62474,7 +62569,8 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
@@ -62908,7 +63004,8 @@ window.BENCHMARK_DATA = {
           133.39724105199178,
           138.41600014368694,
           102.87525760332743,
-          78.78421712773186
+          78.78421712773186,
+          171.95755500793456
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -63202,6 +63299,7 @@ window.BENCHMARK_DATA = {
           320,
           320,
           320,
+          304,
           304,
           304,
           304,
@@ -63789,7 +63887,8 @@ window.BENCHMARK_DATA = {
           32798.974247233076,
           32477.525150553385,
           13331.506149291992,
-          11528.23997262808
+          11528.23997262808,
+          30256.816200764973
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -64228,6 +64327,7 @@ window.BENCHMARK_DATA = {
           5614,
           5614,
           5614,
+          5615,
           5615
         ],
         "borderColor": "#FF671B",
@@ -64656,7 +64756,8 @@ window.BENCHMARK_DATA = {
           264.2628445943197,
           249.6163957277934,
           182.52733561197917,
-          146.66599789687567
+          146.66599789687567,
+          295.12553078333536
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -64668,6 +64769,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          712,
           712,
           712,
           712,
@@ -67315,6 +67417,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
@@ -67687,7 +67795,8 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
@@ -68063,7 +68172,8 @@ window.BENCHMARK_DATA = {
           316.80185055732727,
           298.6020411491394,
           215.17966458797454,
-          144.24034678141277
+          144.24034678141277,
+          377.2728230476379
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -68268,6 +68378,7 @@ window.BENCHMARK_DATA = {
           656,
           528,
           528,
+          480,
           480,
           480,
           480,
@@ -68828,7 +68939,8 @@ window.BENCHMARK_DATA = {
           416.410920270284,
           395.6751039505005,
           357.68275966644285,
-          192.71934865071222
+          192.71934865071222,
+          604.6985572814941
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -68840,6 +68952,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1608,
           1608,
           1608,
           1608,
@@ -69593,7 +69706,8 @@ window.BENCHMARK_DATA = {
           408.143834845225,
           411.0470132191976,
           323.84456570943195,
-          195.7715538229261
+          195.7715538229261,
+          480.74841117858887
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -69962,6 +70076,7 @@ window.BENCHMARK_DATA = {
           848,
           848,
           848,
+          832,
           832,
           832,
           832,
@@ -72208,6 +72323,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
@@ -72580,7 +72701,8 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
@@ -72956,7 +73078,8 @@ window.BENCHMARK_DATA = {
           751.265124575297,
           721.0139667510987,
           546.4461807250976,
-          404.21928647586276
+          404.21928647586276,
+          864.0776695887248
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -73192,6 +73315,7 @@ window.BENCHMARK_DATA = {
           1280,
           1280,
           1280,
+          1232,
           1232,
           1232,
           1232,
@@ -73721,7 +73845,8 @@ window.BENCHMARK_DATA = {
           1948.9914321899414,
           1903.0175010681153,
           1526.4499416351318,
-          1205.5903307596843
+          1205.5903307596843,
+          2640.5585261027018
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -73733,6 +73858,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          6744,
           6744,
           6744,
           6744,
@@ -74486,7 +74612,8 @@ window.BENCHMARK_DATA = {
           948.5405763898577,
           905.1793911616007,
           1108.2727621714273,
-          553.9102838222797
+          553.9102838222797,
+          1172.133539199829
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -74498,6 +74625,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          2240,
           2240,
           2240,
           2240,
@@ -77101,6 +77229,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
@@ -77473,7 +77607,8 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
@@ -77849,7 +77984,8 @@ window.BENCHMARK_DATA = {
           12045.79352242606,
           12267.760473124186,
           7287.860503133138,
-          6312.648765019008
+          6312.648765019008,
+          12557.631762695313
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -78088,6 +78224,7 @@ window.BENCHMARK_DATA = {
           1712,
           1712,
           1712,
+          1720,
           1720,
           1720,
           1720,
@@ -78614,7 +78751,8 @@ window.BENCHMARK_DATA = {
           42122.540325458234,
           41376.42276436942,
           24120.145959472655,
-          19732.322538103377
+          19732.322538103377,
+          38948.36354282924
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -78995,6 +79133,7 @@ window.BENCHMARK_DATA = {
           18609,
           18609,
           18608,
+          18609,
           18609
         ],
         "borderColor": "#FF671B",
@@ -79379,7 +79518,8 @@ window.BENCHMARK_DATA = {
           10581.123889160157,
           10615.902119563176,
           6779.340488688151,
-          5927.448199680874
+          5927.448199680874,
+          11131.217319234212
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -79391,6 +79531,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          1824,
           1824,
           1824,
           1824,
@@ -81994,6 +82135,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
@@ -82366,7 +82513,8 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
@@ -82742,7 +82890,8 @@ window.BENCHMARK_DATA = {
           11666.895674485426,
           11641.189506022136,
           6926.7236668904625,
-          5972.49397277832
+          5972.49397277832,
+          11921.629971822103
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -82981,6 +83130,7 @@ window.BENCHMARK_DATA = {
           2192,
           2192,
           2192,
+          2200,
           2200,
           2200,
           2200,
@@ -83507,7 +83657,8 @@ window.BENCHMARK_DATA = {
           59914.242911783855,
           59355.528841458836,
           34541.68830159505,
-          28460.4222542899
+          28460.4222542899,
+          55208.823669433594
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -83840,6 +83991,7 @@ window.BENCHMARK_DATA = {
           23553,
           23553,
           23554,
+          23553,
           23553,
           23553,
           23553,
@@ -84272,7 +84424,8 @@ window.BENCHMARK_DATA = {
           21252.306498936243,
           20860.186277262368,
           13302.622782389322,
-          11631.589322603666
+          11631.589322603666,
+          20843.802770996095
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -84284,6 +84437,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          2920,
           2920,
           2920,
           2920,
@@ -84967,6 +85121,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
@@ -85019,7 +85179,8 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
@@ -85075,7 +85236,8 @@ window.BENCHMARK_DATA = {
           205.35687956809997,
           198.94013622601827,
           132.82700632299697,
-          106.88334162418658
+          106.88334162418658,
+          194.00532581011456
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -85106,6 +85268,7 @@ window.BENCHMARK_DATA = {
           280,
           280,
           280,
+          208,
           208,
           208,
           208,
@@ -85200,7 +85363,8 @@ window.BENCHMARK_DATA = {
           221.84164934158326,
           231.23762442270916,
           222.2475560506185,
-          132.39445279325759
+          132.39445279325759,
+          298.6181586810521
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -85212,6 +85376,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          928,
           928,
           928,
           928,
@@ -85325,7 +85490,8 @@ window.BENCHMARK_DATA = {
           368.15603852272034,
           374.8074287687029,
           302.3877316157023,
-          145.4319182542654
+          145.4319182542654,
+          293.6248327891032
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -85356,6 +85522,7 @@ window.BENCHMARK_DATA = {
           704,
           704,
           704,
+          488,
           488,
           488,
           488,
