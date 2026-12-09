@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "TypeHasAttribute": {
     "commits": [
       {
-        "sha": "e64df614a906bf6dffc6d3fc9ec136e8aa23e286",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 18:35:55 2026 \u002B0100",
-        "message": "fix: start the timer of a delay on a virtual clock only once a cancellation can release it (#2232)"
-      },
-      {
         "sha": "b064da6fb584769f071524fdad4a1fa61dca0805",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 18:54:20 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
-      "e64df614",
       "b064da6f",
       "fdd52f8b",
       "0e33e256",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          593.7585604985555,
           374.60401463508606,
           569.9576317469279,
           773.3925064722697,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           638.6045554024832,
           742.9649443308513,
           379.5112577438355,
-          772.1739168167114
+          772.1739168167114,
+          570.5610643386841
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          623.709338256291,
           544.1800476954534,
           594.1241771697999,
           931.9162985483805,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           633.1814919789632,
           885.3995783879207,
           504.51664403279625,
-          943.2391590390887
+          943.2391590390887,
+          603.1561719258626
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "TypeIsNotStatic": {
     "commits": [
       {
-        "sha": "e64df614a906bf6dffc6d3fc9ec136e8aa23e286",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 18:35:55 2026 \u002B0100",
-        "message": "fix: start the timer of a delay on a virtual clock only once a cancellation can release it (#2232)"
-      },
-      {
         "sha": "b064da6fb584769f071524fdad4a1fa61dca0805",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 18:54:20 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
-      "e64df614",
       "b064da6f",
       "fdd52f8b",
       "0e33e256",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          82.9630701939265,
           57.811078233378275,
           78.08544704119365,
           113.9825434409655,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           90.49160089492798,
           108.05937373638153,
           59.185907916227976,
-          107.02802298069
+          107.02802298069,
+          82.42836329142253
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          212.57035455703735,
           127.66003028551738,
           169.2193554242452,
           215.56731219291686,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           173.68593250788174,
           191.30801604344293,
           121.93171124798911,
-          238.07637573877972
+          238.07637573877972,
+          169.3795285542806
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "TypesAreSealed": {
     "commits": [
       {
-        "sha": "e64df614a906bf6dffc6d3fc9ec136e8aa23e286",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 18:35:55 2026 \u002B0100",
-        "message": "fix: start the timer of a delay on a virtual clock only once a cancellation can release it (#2232)"
-      },
-      {
         "sha": "b064da6fb584769f071524fdad4a1fa61dca0805",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 18:54:20 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
-      "e64df614",
       "b064da6f",
       "fdd52f8b",
       "0e33e256",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1132.2871823628743,
           979.7774081911359,
           1064.2950644175212,
           1944.6441911061604,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           1184.679388809204,
           1883.4922149364766,
           931.3362734476725,
-          1847.9127975191388
+          1847.9127975191388,
+          1135.9657317570277
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1030.209217453003,
           888.2832282384237,
           970.651065826416,
           1476.6886912027994,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           1160.8295012156168,
           1496.2052545547485,
           853.9049269358317,
-          1534.2684500376383
+          1534.2684500376383,
+          1036.5866307576498
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1761,7 +1761,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          1952,
           1953,
           1864,
           1864,
@@ -1810,7 +1809,8 @@ window.BENCHMARK_DATA = {
           1864,
           1953,
           1953,
-          1953
+          1953,
+          1952
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1825,12 +1825,6 @@ window.BENCHMARK_DATA = {
   },
   "MethodsAreAsync": {
     "commits": [
-      {
-        "sha": "e64df614a906bf6dffc6d3fc9ec136e8aa23e286",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 18:35:55 2026 \u002B0100",
-        "message": "fix: start the timer of a delay on a virtual clock only once a cancellation can release it (#2232)"
-      },
       {
         "sha": "b064da6fb584769f071524fdad4a1fa61dca0805",
         "author": "Valentin Breu\u00DF",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
-      "e64df614",
       "b064da6f",
       "fdd52f8b",
       "0e33e256",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1718.897915976388,
           1483.3434721628826,
           1650.4411677042642,
           2830.166139057704,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           1789.3925491333007,
           2874.749481201172,
           1329.6885696557852,
-          2941.1955677912783
+          2941.1955677912783,
+          1661.7139137268066
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          2657.8738121032716,
           2320.450394494193,
           2597.0137135823566,
           3864.7411962655874,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           2840.1796951293945,
           3792.8146723429363,
           2115.0889123280845,
-          3878.0655802408855
+          3878.0655802408855,
+          2605.9861824035643
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          3977,
           3980,
           3977,
           3980,
@@ -2418,7 +2417,8 @@ window.BENCHMARK_DATA = {
           3977,
           3981,
           3981,
-          3980
+          3980,
+          3977
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2433,12 +2433,6 @@ window.BENCHMARK_DATA = {
   },
   "TypeNullability": {
     "commits": [
-      {
-        "sha": "e64df614a906bf6dffc6d3fc9ec136e8aa23e286",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 18:35:55 2026 \u002B0100",
-        "message": "fix: start the timer of a delay on a virtual clock only once a cancellation can release it (#2232)"
-      },
       {
         "sha": "b064da6fb584769f071524fdad4a1fa61dca0805",
         "author": "Valentin Breu\u00DF",
@@ -2732,10 +2726,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
-      "e64df614",
       "b064da6f",
       "fdd52f8b",
       "0e33e256",
@@ -2784,14 +2783,14 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          274.4854161189153,
           199.42380383809407,
           265.0044240315755,
           420.4692688306173,
@@ -2840,7 +2839,8 @@ window.BENCHMARK_DATA = {
           297.9627826372782,
           375.8816746075948,
           183.3985479513804,
-          393.9646370961116
+          393.9646370961116,
+          265.57808844248456
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2916,7 +2916,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1591.5285443623861,
           1379.9629450577957,
           1524.740849049886,
           2335.81439944676,
@@ -2965,7 +2964,8 @@ window.BENCHMARK_DATA = {
           1665.9662976582845,
           2240.1695907592775,
           1278.5488482157389,
-          2389.9104220072427
+          2389.9104220072427,
+          1528.0519892374675
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3042,12 +3042,6 @@ window.BENCHMARK_DATA = {
   "TypesDoNotDependOn": {
     "commits": [
       {
-        "sha": "e64df614a906bf6dffc6d3fc9ec136e8aa23e286",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 18:35:55 2026 \u002B0100",
-        "message": "fix: start the timer of a delay on a virtual clock only once a cancellation can release it (#2232)"
-      },
-      {
         "sha": "b064da6fb584769f071524fdad4a1fa61dca0805",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 18:54:20 2026 \u002B0100",
@@ -3340,10 +3334,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
-      "e64df614",
       "b064da6f",
       "fdd52f8b",
       "0e33e256",
@@ -3392,14 +3391,14 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1696.9582391466413,
           1545.6864036832537,
           1635.3922801971435,
           2904.6009494236537,
@@ -3448,7 +3447,8 @@ window.BENCHMARK_DATA = {
           1858.5111271784856,
           2840.1287204197474,
           1422.901672069843,
-          2932.9533246358237
+          2932.9533246358237,
+          1677.1118593851725
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3471,7 +3471,7 @@ window.BENCHMARK_DATA = {
           2752,
           2752,
           2752,
-          2752,
+          2760,
           2760,
           2760,
           2760,
@@ -3524,7 +3524,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          196027.99731445312,
           171552.35443987165,
           187335.1835186298,
           281669.4416341146,
@@ -3573,7 +3572,8 @@ window.BENCHMARK_DATA = {
           219300.08140345983,
           282500.1677246094,
           180607.19606119793,
-          280530.4051757812
+          280530.4051757812,
+          190973.82607421876
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3585,7 +3585,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          17528,
           17576,
           17528,
           17727,
@@ -3634,7 +3633,8 @@ window.BENCHMARK_DATA = {
           17528,
           17577,
           17576,
-          17577
+          17577,
+          17528
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
