@@ -1872,6 +1872,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
+      },
+      {
+        "sha": "6e08aed1569e9583f90a567b284f96f4b4da3b09",
+        "author": "Valentin Breu\u00DF",
+        "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
+        "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
       }
     ],
     "labels": [
@@ -2186,7 +2192,8 @@ window.BENCHMARK_DATA = {
       "eb3126a3",
       "d0d2f127",
       "2147f9c8",
-      "aa67ca72"
+      "aa67ca72",
+      "6e08aed1"
     ],
     "datasets": [
       {
@@ -2504,7 +2511,8 @@ window.BENCHMARK_DATA = {
           480.5083668231964,
           916.9525425250714,
           816.4925971031189,
-          854.6106224741254
+          854.6106224741254,
+          874.6281478064401
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2685,6 +2693,7 @@ window.BENCHMARK_DATA = {
           992,
           992,
           992,
+          1000,
           1000,
           1000,
           1000,
@@ -3153,7 +3162,8 @@ window.BENCHMARK_DATA = {
           351.9056478977203,
           675.1377052894005,
           697.4818462644305,
-          670.8032433646066
+          670.8032433646066,
+          800.818434715271
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3165,6 +3175,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2776,
           2776,
           2776,
           2776,
@@ -5362,6 +5373,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
+      },
+      {
+        "sha": "6e08aed1569e9583f90a567b284f96f4b4da3b09",
+        "author": "Valentin Breu\u00DF",
+        "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
+        "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
       }
     ],
     "labels": [
@@ -5676,7 +5693,8 @@ window.BENCHMARK_DATA = {
       "eb3126a3",
       "d0d2f127",
       "2147f9c8",
-      "aa67ca72"
+      "aa67ca72",
+      "6e08aed1"
     ],
     "datasets": [
       {
@@ -5994,7 +6012,8 @@ window.BENCHMARK_DATA = {
           2240.9387073516846,
           4300.932643890381,
           4342.6253019060405,
-          4216.9845387776695
+          4216.9845387776695,
+          5205.19815419515
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6316,6 +6335,7 @@ window.BENCHMARK_DATA = {
           24178,
           24178,
           24172,
+          24178,
           24178,
           24178
         ],
@@ -6643,7 +6663,8 @@ window.BENCHMARK_DATA = {
           2668.9747038621167,
           4957.320438091571,
           5084.071580614363,
-          4994.506567891439
+          4994.506567891439,
+          5873.87653023856
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -6655,6 +6676,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          25758,
           25758,
           25758,
           25758,
@@ -8792,6 +8814,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
+      },
+      {
+        "sha": "6e08aed1569e9583f90a567b284f96f4b4da3b09",
+        "author": "Valentin Breu\u00DF",
+        "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
+        "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
       }
     ],
     "labels": [
@@ -9096,7 +9124,8 @@ window.BENCHMARK_DATA = {
       "eb3126a3",
       "d0d2f127",
       "2147f9c8",
-      "aa67ca72"
+      "aa67ca72",
+      "6e08aed1"
     ],
     "datasets": [
       {
@@ -9404,7 +9433,8 @@ window.BENCHMARK_DATA = {
           1276.2605376243591,
           2465.298366986788,
           2445.2605865478517,
-          2436.2597155253093
+          2436.2597155253093,
+          2923.8829149882
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -9694,6 +9724,7 @@ window.BENCHMARK_DATA = {
           12654,
           12728,
           12728,
+          12654,
           12654,
           12654,
           12654,
@@ -10033,7 +10064,8 @@ window.BENCHMARK_DATA = {
           1900.5562438964844,
           3403.6550876072474,
           3587.601807022095,
-          3381.0093906947545
+          3381.0093906947545,
+          3991.506005859375
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -10045,6 +10077,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          14443,
           14443,
           14443,
           14443,
@@ -12172,6 +12205,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
+      },
+      {
+        "sha": "6e08aed1569e9583f90a567b284f96f4b4da3b09",
+        "author": "Valentin Breu\u00DF",
+        "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
+        "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
       }
     ],
     "labels": [
@@ -12476,7 +12515,8 @@ window.BENCHMARK_DATA = {
       "eb3126a3",
       "d0d2f127",
       "2147f9c8",
-      "aa67ca72"
+      "aa67ca72",
+      "6e08aed1"
     ],
     "datasets": [
       {
@@ -12784,7 +12824,8 @@ window.BENCHMARK_DATA = {
           7188.252135213216,
           14405.183180745442,
           13381.811975751605,
-          13339.83608681815
+          13339.83608681815,
+          14672.6384958903
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -13074,6 +13115,7 @@ window.BENCHMARK_DATA = {
           25367,
           25440,
           25440,
+          25367,
           25367,
           25367,
           25367,
@@ -13413,7 +13455,8 @@ window.BENCHMARK_DATA = {
           158941.28095703124,
           346637.0900390625,
           321026.19876302086,
-          347077.81461588544
+          347077.81461588544,
+          384551.15792410716
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -13726,7 +13769,8 @@ window.BENCHMARK_DATA = {
           546630,
           546621,
           546622,
-          546620
+          546620,
+          546622
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
