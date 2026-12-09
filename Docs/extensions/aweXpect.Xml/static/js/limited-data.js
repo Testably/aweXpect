@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Attribute": {
     "commits": [
       {
-        "sha": "d747c95487d9ce81e63b5206b885ae7bf21f5b94",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:28:44 2026 \u002B0100",
-        "message": "fix: fail instead of throwing when the content of a request or response cannot be read (#2230)"
-      },
-      {
         "sha": "bc7c1f46059312a7732d1073ee092fd675241e9e",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:40:10 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
-      "d747c954",
       "bc7c1f46",
       "d317d1a7",
       "f1f1f74b",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          802.2014304674589,
           967.5760023752848,
           477.00063742124115,
           530.9571448106033,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           645.2906130472819,
           480.5083668231964,
           916.9525425250714,
-          816.4925971031189
+          816.4925971031189,
+          854.6106224741254
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          759.3522635187421,
           836.7437721252442,
           369.8310210227966,
           510.7890902246748,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           541.2403161866324,
           351.9056478977203,
           675.1377052894005,
-          697.4818462644305
+          697.4818462644305,
+          670.8032433646066
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "XmlString": {
     "commits": [
       {
-        "sha": "d747c95487d9ce81e63b5206b885ae7bf21f5b94",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:28:44 2026 \u002B0100",
-        "message": "fix: fail instead of throwing when the content of a request or response cannot be read (#2230)"
-      },
-      {
         "sha": "bc7c1f46059312a7732d1073ee092fd675241e9e",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:40:10 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
-      "d747c954",
       "bc7c1f46",
       "d317d1a7",
       "f1f1f74b",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          5180.677568562825,
           4940.203422546387,
           2648.5821481432235,
           3276.9945368448894,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           3532.6902994791667,
           2240.9387073516846,
           4300.932643890381,
-          4342.6253019060405
+          4342.6253019060405,
+          4216.9845387776695
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1028,7 +1028,6 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
-          24179,
           24172,
           24179,
           24179,
@@ -1077,6 +1076,7 @@ window.BENCHMARK_DATA = {
           24178,
           24178,
           24172,
+          24178,
           24178
         ],
         "borderColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          5968.839491780599,
           5704.58862101237,
           2954.5633435930527,
           3811.858678817749,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           3998.094000680106,
           2668.9747038621167,
           4957.320438091571,
-          5084.071580614363
+          5084.071580614363,
+          4994.506567891439
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "ElementMatches": {
     "commits": [
       {
-        "sha": "d747c95487d9ce81e63b5206b885ae7bf21f5b94",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:28:44 2026 \u002B0100",
-        "message": "fix: fail instead of throwing when the content of a request or response cannot be read (#2230)"
-      },
-      {
         "sha": "bc7c1f46059312a7732d1073ee092fd675241e9e",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:40:10 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
-      "d747c954",
       "bc7c1f46",
       "d317d1a7",
       "f1f1f74b",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2835.138302612305,
           2819.902780151367,
           1405.215416208903,
           1754.1339892069498,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           1995.5551429748534,
           1276.2605376243591,
           2465.298366986788,
-          2445.2605865478517
+          2445.2605865478517,
+          2436.2597155253093
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1637,7 +1637,6 @@ window.BENCHMARK_DATA = {
         "unit": "b",
         "data": [
           12654,
-          12654,
           12728,
           12654,
           12654,
@@ -1663,6 +1662,7 @@ window.BENCHMARK_DATA = {
           12654,
           12728,
           12728,
+          12654,
           12654,
           12654,
           12654,
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          3758.590329851423,
           3820.9017161051434,
           1926.7078572591147,
           2373.5008527119953,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           2698.608270899455,
           1900.5562438964844,
           3403.6550876072474,
-          3587.601807022095
+          3587.601807022095,
+          3381.0093906947545
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1826,12 +1826,6 @@ window.BENCHMARK_DATA = {
   "ElementOrder": {
     "commits": [
       {
-        "sha": "d747c95487d9ce81e63b5206b885ae7bf21f5b94",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:28:44 2026 \u002B0100",
-        "message": "fix: fail instead of throwing when the content of a request or response cannot be read (#2230)"
-      },
-      {
         "sha": "bc7c1f46059312a7732d1073ee092fd675241e9e",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:40:10 2026 \u002B0100",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
-      "d747c954",
       "bc7c1f46",
       "d317d1a7",
       "f1f1f74b",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          14225.081232343402,
           14688.566879781087,
           7951.472525460379,
           9647.180901082356,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           10207.02360127767,
           7188.252135213216,
           14405.183180745442,
-          13381.811975751605
+          13381.811975751605,
+          13339.83608681815
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2245,7 +2245,6 @@ window.BENCHMARK_DATA = {
         "unit": "b",
         "data": [
           25367,
-          25367,
           25440,
           25367,
           25367,
@@ -2271,6 +2270,7 @@ window.BENCHMARK_DATA = {
           25367,
           25440,
           25440,
+          25367,
           25367,
           25367,
           25367,
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          332149.2509440104,
           381938.7172200521,
           184182.66858723958,
           198438.28966471355,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           251124.77698567708,
           158941.28095703124,
           346637.0900390625,
-          321026.19876302086
+          321026.19876302086,
+          347077.81461588544
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          544298,
           544335,
           544335,
           544246,
@@ -2418,7 +2417,8 @@ window.BENCHMARK_DATA = {
           546622,
           546630,
           546621,
-          546622
+          546622,
+          546620
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
