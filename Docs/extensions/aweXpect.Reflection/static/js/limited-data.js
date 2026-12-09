@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "TypeHasAttribute": {
     "commits": [
       {
-        "sha": "f1f1f74b88fe0a83a54d7ee07db0fa7f29c693c3",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 18:35:10 2026 \u002B0100",
-        "message": "fix: keep the HTTP context when a custom content processor fails (#2228)"
-      },
-      {
         "sha": "e64df614a906bf6dffc6d3fc9ec136e8aa23e286",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 18:35:55 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
+      },
+      {
+        "sha": "6e08aed1569e9583f90a567b284f96f4b4da3b09",
+        "author": "Valentin Breu\u00DF",
+        "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
+        "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
       }
     ],
     "labels": [
-      "f1f1f74b",
       "e64df614",
       "b064da6f",
       "fdd52f8b",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "eb3126a3",
       "d0d2f127",
       "2147f9c8",
-      "aa67ca72"
+      "aa67ca72",
+      "6e08aed1"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          560.1607680638631,
           593.7585604985555,
           374.60401463508606,
           569.9576317469279,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           551.3682336126055,
           638.6045554024832,
           742.9649443308513,
-          379.5112577438355
+          379.5112577438355,
+          772.1739168167114
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          577.1162441889445,
           623.709338256291,
           544.1800476954534,
           594.1241771697999,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           700.9405871800014,
           633.1814919789632,
           885.3995783879207,
-          504.51664403279625
+          504.51664403279625,
+          943.2391590390887
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "TypeIsNotStatic": {
     "commits": [
       {
-        "sha": "f1f1f74b88fe0a83a54d7ee07db0fa7f29c693c3",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 18:35:10 2026 \u002B0100",
-        "message": "fix: keep the HTTP context when a custom content processor fails (#2228)"
-      },
-      {
         "sha": "e64df614a906bf6dffc6d3fc9ec136e8aa23e286",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 18:35:55 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
+      },
+      {
+        "sha": "6e08aed1569e9583f90a567b284f96f4b4da3b09",
+        "author": "Valentin Breu\u00DF",
+        "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
+        "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
       }
     ],
     "labels": [
-      "f1f1f74b",
       "e64df614",
       "b064da6f",
       "fdd52f8b",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "eb3126a3",
       "d0d2f127",
       "2147f9c8",
-      "aa67ca72"
+      "aa67ca72",
+      "6e08aed1"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          76.86505236625672,
           82.9630701939265,
           57.811078233378275,
           78.08544704119365,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           80.91438128948212,
           90.49160089492798,
           108.05937373638153,
-          59.185907916227976
+          59.185907916227976,
+          107.02802298069
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          161.94069916407267,
           212.57035455703735,
           127.66003028551738,
           169.2193554242452,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           171.9516333249899,
           173.68593250788174,
           191.30801604344293,
-          121.93171124798911
+          121.93171124798911,
+          238.07637573877972
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "TypesAreSealed": {
     "commits": [
       {
-        "sha": "f1f1f74b88fe0a83a54d7ee07db0fa7f29c693c3",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 18:35:10 2026 \u002B0100",
-        "message": "fix: keep the HTTP context when a custom content processor fails (#2228)"
-      },
-      {
         "sha": "e64df614a906bf6dffc6d3fc9ec136e8aa23e286",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 18:35:55 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
+      },
+      {
+        "sha": "6e08aed1569e9583f90a567b284f96f4b4da3b09",
+        "author": "Valentin Breu\u00DF",
+        "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
+        "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
       }
     ],
     "labels": [
-      "f1f1f74b",
       "e64df614",
       "b064da6f",
       "fdd52f8b",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "eb3126a3",
       "d0d2f127",
       "2147f9c8",
-      "aa67ca72"
+      "aa67ca72",
+      "6e08aed1"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1058.467170579093,
           1132.2871823628743,
           979.7774081911359,
           1064.2950644175212,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           1461.2216963450114,
           1184.679388809204,
           1883.4922149364766,
-          931.3362734476725
+          931.3362734476725,
+          1847.9127975191388
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          971.2413299560546,
           1030.209217453003,
           888.2832282384237,
           970.651065826416,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           1135.4222634633381,
           1160.8295012156168,
           1496.2052545547485,
-          853.9049269358317
+          853.9049269358317,
+          1534.2684500376383
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1762,7 +1762,6 @@ window.BENCHMARK_DATA = {
         "unit": "b",
         "data": [
           1952,
-          1952,
           1953,
           1864,
           1864,
@@ -1809,6 +1808,7 @@ window.BENCHMARK_DATA = {
           1864,
           1953,
           1864,
+          1953,
           1953,
           1953
         ],
@@ -1825,12 +1825,6 @@ window.BENCHMARK_DATA = {
   },
   "MethodsAreAsync": {
     "commits": [
-      {
-        "sha": "f1f1f74b88fe0a83a54d7ee07db0fa7f29c693c3",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 18:35:10 2026 \u002B0100",
-        "message": "fix: keep the HTTP context when a custom content processor fails (#2228)"
-      },
       {
         "sha": "e64df614a906bf6dffc6d3fc9ec136e8aa23e286",
         "author": "Valentin Breu\u00DF",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
+      },
+      {
+        "sha": "6e08aed1569e9583f90a567b284f96f4b4da3b09",
+        "author": "Valentin Breu\u00DF",
+        "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
+        "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
       }
     ],
     "labels": [
-      "f1f1f74b",
       "e64df614",
       "b064da6f",
       "fdd52f8b",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "eb3126a3",
       "d0d2f127",
       "2147f9c8",
-      "aa67ca72"
+      "aa67ca72",
+      "6e08aed1"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1642.1485805511475,
           1718.897915976388,
           1483.3434721628826,
           1650.4411677042642,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           2195.1497683207194,
           1789.3925491333007,
           2874.749481201172,
-          1329.6885696557852
+          1329.6885696557852,
+          2941.1955677912783
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          2476.274577585856,
           2657.8738121032716,
           2320.450394494193,
           2597.0137135823566,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           3100.1994683401927,
           2840.1796951293945,
           3792.8146723429363,
-          2115.0889123280845
+          2115.0889123280845,
+          3878.0655802408855
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2370,7 +2370,6 @@ window.BENCHMARK_DATA = {
         "unit": "b",
         "data": [
           3977,
-          3977,
           3980,
           3977,
           3980,
@@ -2418,7 +2417,8 @@ window.BENCHMARK_DATA = {
           3981,
           3977,
           3981,
-          3981
+          3981,
+          3980
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2433,12 +2433,6 @@ window.BENCHMARK_DATA = {
   },
   "TypeNullability": {
     "commits": [
-      {
-        "sha": "f1f1f74b88fe0a83a54d7ee07db0fa7f29c693c3",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 18:35:10 2026 \u002B0100",
-        "message": "fix: keep the HTTP context when a custom content processor fails (#2228)"
-      },
       {
         "sha": "e64df614a906bf6dffc6d3fc9ec136e8aa23e286",
         "author": "Valentin Breu\u00DF",
@@ -2732,10 +2726,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
+      },
+      {
+        "sha": "6e08aed1569e9583f90a567b284f96f4b4da3b09",
+        "author": "Valentin Breu\u00DF",
+        "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
+        "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
       }
     ],
     "labels": [
-      "f1f1f74b",
       "e64df614",
       "b064da6f",
       "fdd52f8b",
@@ -2784,14 +2783,14 @@ window.BENCHMARK_DATA = {
       "eb3126a3",
       "d0d2f127",
       "2147f9c8",
-      "aa67ca72"
+      "aa67ca72",
+      "6e08aed1"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          248.82417233784994,
           274.4854161189153,
           199.42380383809407,
           265.0044240315755,
@@ -2840,7 +2839,8 @@ window.BENCHMARK_DATA = {
           283.72864896910534,
           297.9627826372782,
           375.8816746075948,
-          183.3985479513804
+          183.3985479513804,
+          393.9646370961116
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2916,7 +2916,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1406.8340073994227,
           1591.5285443623861,
           1379.9629450577957,
           1524.740849049886,
@@ -2965,7 +2964,8 @@ window.BENCHMARK_DATA = {
           1805.70978902181,
           1665.9662976582845,
           2240.1695907592775,
-          1278.5488482157389
+          1278.5488482157389,
+          2389.9104220072427
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3042,12 +3042,6 @@ window.BENCHMARK_DATA = {
   "TypesDoNotDependOn": {
     "commits": [
       {
-        "sha": "f1f1f74b88fe0a83a54d7ee07db0fa7f29c693c3",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 18:35:10 2026 \u002B0100",
-        "message": "fix: keep the HTTP context when a custom content processor fails (#2228)"
-      },
-      {
         "sha": "e64df614a906bf6dffc6d3fc9ec136e8aa23e286",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 18:35:55 2026 \u002B0100",
@@ -3340,10 +3334,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
+      },
+      {
+        "sha": "6e08aed1569e9583f90a567b284f96f4b4da3b09",
+        "author": "Valentin Breu\u00DF",
+        "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
+        "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
       }
     ],
     "labels": [
-      "f1f1f74b",
       "e64df614",
       "b064da6f",
       "fdd52f8b",
@@ -3392,14 +3391,14 @@ window.BENCHMARK_DATA = {
       "eb3126a3",
       "d0d2f127",
       "2147f9c8",
-      "aa67ca72"
+      "aa67ca72",
+      "6e08aed1"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1650.2680273691813,
           1696.9582391466413,
           1545.6864036832537,
           1635.3922801971435,
@@ -3448,7 +3447,8 @@ window.BENCHMARK_DATA = {
           2289.0165700276693,
           1858.5111271784856,
           2840.1287204197474,
-          1422.901672069843
+          1422.901672069843,
+          2932.9533246358237
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3472,7 +3472,7 @@ window.BENCHMARK_DATA = {
           2752,
           2752,
           2752,
-          2752,
+          2760,
           2760,
           2760,
           2760,
@@ -3524,7 +3524,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          190686.57060546876,
           196027.99731445312,
           171552.35443987165,
           187335.1835186298,
@@ -3573,7 +3572,8 @@ window.BENCHMARK_DATA = {
           237917.241796875,
           219300.08140345983,
           282500.1677246094,
-          180607.19606119793
+          180607.19606119793,
+          280530.4051757812
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3585,7 +3585,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          17528,
           17528,
           17576,
           17528,
@@ -3634,7 +3633,8 @@ window.BENCHMARK_DATA = {
           17577,
           17528,
           17577,
-          17576
+          17576,
+          17577
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
