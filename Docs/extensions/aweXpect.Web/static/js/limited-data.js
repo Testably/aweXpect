@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Content": {
     "commits": [
       {
-        "sha": "d317d1a78d6c94061540170df8686ee58c877279",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:59:04 2026 \u002B0100",
-        "message": "fix: observe the cancellation before snapshot file access (#2229)"
-      },
-      {
         "sha": "f1f1f74b88fe0a83a54d7ee07db0fa7f29c693c3",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 18:35:10 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
-      "d317d1a7",
       "f1f1f74b",
       "e64df614",
       "b064da6f",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          335.61524926699127,
           337.9943976061685,
           322.8097006479899,
           517.0757453782218,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           456.8709260304769,
           228.50048686907843,
           367.74572682380676,
-          458.87905332247414
+          458.87905332247414,
+          232.03659982681273
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          878.2204614639282,
           851.756910387675,
           775.0426009496053,
           1023.6763417380197,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           1005.399666419396,
           504.39354667663576,
           840.1135124842326,
-          1005.440045674642
+          1005.440045674642,
+          516.0675155639649
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "SuccessStatusCode": {
     "commits": [
       {
-        "sha": "d317d1a78d6c94061540170df8686ee58c877279",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:59:04 2026 \u002B0100",
-        "message": "fix: observe the cancellation before snapshot file access (#2229)"
-      },
-      {
         "sha": "f1f1f74b88fe0a83a54d7ee07db0fa7f29c693c3",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 18:35:10 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
-      "d317d1a7",
       "f1f1f74b",
       "e64df614",
       "b064da6f",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          183.94032227993011,
           189.23198986053467,
           191.27159740130108,
           265.40309974125455,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           224.76519808769226,
           115.39229539724496,
           176.14310121536255,
-          249.47380148569744
+          249.47380148569744,
+          126.27942446072896
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          216.52697768211365,
           225.78851106961568,
           234.43126460484095,
           273.7211383672861,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           269.4678522518703,
           125.12362723691123,
           218.25994389851888,
-          261.20063175473894
+          261.20063175473894,
+          127.90399192060742
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "Header": {
     "commits": [
       {
-        "sha": "d317d1a78d6c94061540170df8686ee58c877279",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:59:04 2026 \u002B0100",
-        "message": "fix: observe the cancellation before snapshot file access (#2229)"
-      },
-      {
         "sha": "f1f1f74b88fe0a83a54d7ee07db0fa7f29c693c3",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 18:35:10 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
-      "d317d1a7",
       "f1f1f74b",
       "e64df614",
       "b064da6f",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          703.733680343628,
           711.3296480814616,
           699.7381516774495,
           1014.6244319915771,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           927.799654688154,
           543.7805007787852,
           759.2328233718872,
-          991.8176123301188
+          991.8176123301188,
+          553.1822700500488
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          780.4758957544963,
           804.7130022684734,
           730.4502226965768,
           991.7179220835368,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           970.8726216724941,
           488.9440770149231,
           829.4283774058024,
-          1002.4573347727458
+          1002.4573347727458,
+          550.2545048849923
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1826,12 +1826,6 @@ window.BENCHMARK_DATA = {
   "ProblemDetails": {
     "commits": [
       {
-        "sha": "d317d1a78d6c94061540170df8686ee58c877279",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:59:04 2026 \u002B0100",
-        "message": "fix: observe the cancellation before snapshot file access (#2229)"
-      },
-      {
         "sha": "f1f1f74b88fe0a83a54d7ee07db0fa7f29c693c3",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 18:35:10 2026 \u002B0100",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
-      "d317d1a7",
       "f1f1f74b",
       "e64df614",
       "b064da6f",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1252.4111483256022,
           1238.4192229050857,
           1228.9448950449625,
           1950.9227373758952,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           2026.841402689616,
           1138.7141813913981,
           1610.5475311279297,
-          2187.8172233581545
+          2187.8172233581545,
+          1167.7431989034017
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          13176.280291748048,
           13301.846155802408,
           12919.455490112305,
           21438.512998140774,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           18613.48823445638,
           9085.63648071289,
           15400.892533365886,
-          21233.07518310547
+          21233.07518310547,
+          9744.935862223307
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2371,7 +2371,6 @@ window.BENCHMARK_DATA = {
         "data": [
           34712,
           34712,
-          34712,
           34713,
           34712,
           34712,
@@ -2415,6 +2414,7 @@ window.BENCHMARK_DATA = {
           34713,
           34712,
           34712,
+          34713,
           34713,
           34713,
           34713,
@@ -2433,12 +2433,6 @@ window.BENCHMARK_DATA = {
   },
   "QueryParameter": {
     "commits": [
-      {
-        "sha": "d317d1a78d6c94061540170df8686ee58c877279",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:59:04 2026 \u002B0100",
-        "message": "fix: observe the cancellation before snapshot file access (#2229)"
-      },
       {
         "sha": "f1f1f74b88fe0a83a54d7ee07db0fa7f29c693c3",
         "author": "Valentin Breu\u00DF",
@@ -2732,10 +2726,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
-      "d317d1a7",
       "f1f1f74b",
       "e64df614",
       "b064da6f",
@@ -2784,14 +2783,14 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          536.3666227976481,
           554.7761427561442,
           548.475828742981,
           817.7940253575642,
@@ -2840,7 +2839,8 @@ window.BENCHMARK_DATA = {
           733.8464082717895,
           385.15480385507857,
           566.2660665512085,
-          832.084029897054
+          832.084029897054,
+          386.0018261841365
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2916,7 +2916,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1039.7090480511006,
           1096.346978187561,
           1090.335373433431,
           1350.5237522125244,
@@ -2965,7 +2964,8 @@ window.BENCHMARK_DATA = {
           1254.3145540782384,
           638.6772558212281,
           1019.2020668029785,
-          1369.1682147979736
+          1369.1682147979736,
+          657.1309299468994
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3042,12 +3042,6 @@ window.BENCHMARK_DATA = {
   "RequestMessage": {
     "commits": [
       {
-        "sha": "d317d1a78d6c94061540170df8686ee58c877279",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:59:04 2026 \u002B0100",
-        "message": "fix: observe the cancellation before snapshot file access (#2229)"
-      },
-      {
         "sha": "f1f1f74b88fe0a83a54d7ee07db0fa7f29c693c3",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 18:35:10 2026 \u002B0100",
@@ -3340,10 +3334,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2284)"
+      },
+      {
+        "sha": "aa67ca729ae3319a29fa6d850b620f407efe0aae",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:55:02 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.4 to 3.0.5 (#2282)"
       }
     ],
     "labels": [
-      "d317d1a7",
       "f1f1f74b",
       "e64df614",
       "b064da6f",
@@ -3392,14 +3391,14 @@ window.BENCHMARK_DATA = {
       "16db7c60",
       "eb3126a3",
       "d0d2f127",
-      "2147f9c8"
+      "2147f9c8",
+      "aa67ca72"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          830.1447875840323,
           844.4889739990234,
           859.7912738800048,
           1336.8647300402324,
@@ -3448,7 +3447,8 @@ window.BENCHMARK_DATA = {
           1304.4792592366537,
           705.5390055520194,
           995.4093916575114,
-          1347.0195799509684
+          1347.0195799509684,
+          742.7285217444102
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3524,7 +3524,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          682.5267298380534,
           627.7076934178671,
           705.1083148956299,
           809.0224470774333,
@@ -3573,7 +3572,8 @@ window.BENCHMARK_DATA = {
           763.5064109393528,
           375.94148070017496,
           655.309217262268,
-          765.5407295227051
+          765.5407295227051,
+          395.33368253707886
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
