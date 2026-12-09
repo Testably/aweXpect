@@ -1878,6 +1878,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
@@ -2193,7 +2199,8 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
@@ -2512,7 +2519,8 @@ window.BENCHMARK_DATA = {
           916.9525425250714,
           816.4925971031189,
           854.6106224741254,
-          874.6281478064401
+          874.6281478064401,
+          683.6529479393593
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2693,6 +2701,7 @@ window.BENCHMARK_DATA = {
           992,
           992,
           992,
+          1000,
           1000,
           1000,
           1000,
@@ -3163,7 +3172,8 @@ window.BENCHMARK_DATA = {
           675.1377052894005,
           697.4818462644305,
           670.8032433646066,
-          800.818434715271
+          800.818434715271,
+          610.8633272806803
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3175,6 +3185,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2776,
           2776,
           2776,
           2776,
@@ -5379,6 +5390,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
@@ -5694,7 +5711,8 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
@@ -6013,7 +6031,8 @@ window.BENCHMARK_DATA = {
           4300.932643890381,
           4342.6253019060405,
           4216.9845387776695,
-          5205.19815419515
+          5205.19815419515,
+          4257.6844738551545
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6337,7 +6356,8 @@ window.BENCHMARK_DATA = {
           24172,
           24178,
           24178,
-          24178
+          24178,
+          24172
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6664,7 +6684,8 @@ window.BENCHMARK_DATA = {
           4957.320438091571,
           5084.071580614363,
           4994.506567891439,
-          5873.87653023856
+          5873.87653023856,
+          4665.714819335937
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -6676,6 +6697,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          25758,
           25758,
           25758,
           25758,
@@ -8820,6 +8842,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
@@ -9125,7 +9153,8 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
@@ -9434,7 +9463,8 @@ window.BENCHMARK_DATA = {
           2465.298366986788,
           2445.2605865478517,
           2436.2597155253093,
-          2923.8829149882
+          2923.8829149882,
+          2439.580002721151
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -9724,6 +9754,7 @@ window.BENCHMARK_DATA = {
           12654,
           12728,
           12728,
+          12654,
           12654,
           12654,
           12654,
@@ -10065,7 +10096,8 @@ window.BENCHMARK_DATA = {
           3403.6550876072474,
           3587.601807022095,
           3381.0093906947545,
-          3991.506005859375
+          3991.506005859375,
+          3218.312434895833
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -10077,6 +10109,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          14443,
           14443,
           14443,
           14443,
@@ -12211,6 +12244,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
@@ -12516,7 +12555,8 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
@@ -12825,7 +12865,8 @@ window.BENCHMARK_DATA = {
           14405.183180745442,
           13381.811975751605,
           13339.83608681815,
-          14672.6384958903
+          14672.6384958903,
+          10994.436330522809
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -13115,6 +13156,7 @@ window.BENCHMARK_DATA = {
           25367,
           25440,
           25440,
+          25367,
           25367,
           25367,
           25367,
@@ -13456,7 +13498,8 @@ window.BENCHMARK_DATA = {
           346637.0900390625,
           321026.19876302086,
           347077.81461588544,
-          384551.15792410716
+          384551.15792410716,
+          271704.9315359933
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -13770,7 +13813,8 @@ window.BENCHMARK_DATA = {
           546621,
           546622,
           546620,
-          546622
+          546622,
+          546620
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
