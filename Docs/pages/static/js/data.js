@@ -2238,6 +2238,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
@@ -2613,7 +2619,8 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
@@ -2992,7 +2999,8 @@ window.BENCHMARK_DATA = {
           5138.801578776041,
           9779.506963094076,
           7941.152044677734,
-          8085.910866292318
+          8085.910866292318,
+          5420.068218231201
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3228,6 +3236,7 @@ window.BENCHMARK_DATA = {
           1984,
           1984,
           1984,
+          1968,
           1968,
           1968,
           1968,
@@ -3763,7 +3772,8 @@ window.BENCHMARK_DATA = {
           167227.94914899554,
           382280.199609375,
           256706.92068917412,
-          270447.5622907366
+          270447.5622907366,
+          167428.73360501803
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4147,7 +4157,8 @@ window.BENCHMARK_DATA = {
           590288,
           590266,
           590288,
-          590288
+          590288,
+          590286
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4534,7 +4545,8 @@ window.BENCHMARK_DATA = {
           9278.459530639648,
           23932.08969116211,
           14315.582142756535,
-          14279.52603556315
+          14279.52603556315,
+          9810.172728402275
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -4546,6 +4558,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          15680,
           15680,
           15680,
           15680,
@@ -7128,6 +7141,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
@@ -7496,7 +7515,8 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
@@ -7868,7 +7888,8 @@ window.BENCHMARK_DATA = {
           122.47595902589651,
           259.7896580060323,
           172.60488481521605,
-          174.22982549667358
+          174.22982549667358,
+          108.48770014444987
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -8064,6 +8085,7 @@ window.BENCHMARK_DATA = {
           512,
           512,
           512,
+          384,
           384,
           384,
           384,
@@ -8625,7 +8647,8 @@ window.BENCHMARK_DATA = {
           306.35160915056866,
           751.4321900881254,
           409.98058482578824,
-          458.1544844945272
+          458.1544844945272,
+          257.8566014289856
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -8637,6 +8660,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2008,
           2008,
           2008,
           2008,
@@ -9382,7 +9406,8 @@ window.BENCHMARK_DATA = {
           231.6207895477613,
           497.34198570251465,
           292.54866760117665,
-          316.0369071960449
+          316.0369071960449,
+          209.11198010444642
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -9744,6 +9769,7 @@ window.BENCHMARK_DATA = {
           1064,
           1064,
           1064,
+          1048,
           1048,
           1048,
           1048,
@@ -16589,6 +16615,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
@@ -17727,7 +17759,8 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
@@ -18869,7 +18902,8 @@ window.BENCHMARK_DATA = {
           55.568378273929866,
           131.92102059296198,
           90.03763074080149,
-          82.55435882409414
+          82.55435882409414,
+          52.847806700638365
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -19868,6 +19902,7 @@ window.BENCHMARK_DATA = {
           320,
           320,
           320,
+          272,
           272,
           272,
           272,
@@ -21166,7 +21201,8 @@ window.BENCHMARK_DATA = {
           130.0708728949229,
           399.14401138623555,
           207.3563220500946,
-          218.90531312624614
+          218.90531312624614,
+          125.0596752847944
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -21359,6 +21395,7 @@ window.BENCHMARK_DATA = {
           960,
           960,
           960,
+          1224,
           1224,
           1224,
           1224,
@@ -22744,7 +22781,8 @@ window.BENCHMARK_DATA = {
           126.32879894574484,
           293.86609614690144,
           196.28690010706583,
-          189.80035592714947
+          189.80035592714947,
+          122.0717317978541
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -22756,6 +22794,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          776,
           776,
           776,
           776,
@@ -25424,6 +25463,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
@@ -25799,7 +25844,8 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
@@ -26178,7 +26224,8 @@ window.BENCHMARK_DATA = {
           122.00267498833793,
           249.86783561706542,
           160.38018525441487,
-          199.6768420292781
+          199.6768420292781,
+          106.97998433846693
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -26383,6 +26430,7 @@ window.BENCHMARK_DATA = {
           520,
           392,
           392,
+          344,
           344,
           344,
           344,
@@ -26949,7 +26997,8 @@ window.BENCHMARK_DATA = {
           312.0584354060037,
           761.314885520935,
           452.9846695899963,
-          560.7334544318063
+          560.7334544318063,
+          262.1332303560697
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -26961,6 +27010,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2304,
           2304,
           2304,
           2304,
@@ -27720,7 +27770,8 @@ window.BENCHMARK_DATA = {
           203.83451775404123,
           472.47803319295247,
           277.4440220424107,
-          348.9746673266093
+          348.9746673266093,
+          177.89563706715902
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -27732,6 +27783,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          912,
           912,
           912,
           912,
@@ -34934,6 +34986,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
@@ -36072,7 +36130,8 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
@@ -37214,7 +37273,8 @@ window.BENCHMARK_DATA = {
           399.56777041299,
           741.4233380635579,
           556.6065046446664,
-          610.5678326288859
+          610.5678326288859,
+          352.26926558358326
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -38201,6 +38261,7 @@ window.BENCHMARK_DATA = {
           600,
           600,
           600,
+          632,
           632,
           632,
           632,
@@ -39511,7 +39572,8 @@ window.BENCHMARK_DATA = {
           768.2749328613281,
           1807.082750592913,
           1224.095032119751,
-          1480.578681818644
+          1480.578681818644,
+          711.5294669696262
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -39704,6 +39766,7 @@ window.BENCHMARK_DATA = {
           3888,
           3888,
           3888,
+          4152,
           4152,
           4152,
           4152,
@@ -41089,7 +41152,8 @@ window.BENCHMARK_DATA = {
           374.63084033330284,
           783.8289299647014,
           506.21682764689126,
-          515.7833934148152
+          515.7833934148152,
+          349.18652252356213
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -41502,6 +41566,7 @@ window.BENCHMARK_DATA = {
           1264,
           1264,
           1264,
+          1248,
           1248,
           1248,
           1248,
@@ -48347,6 +48412,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
@@ -49485,7 +49556,8 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
@@ -50627,7 +50699,8 @@ window.BENCHMARK_DATA = {
           389.6141263154837,
           761.4281049728394,
           534.6985874909622,
-          536.3778321584066
+          536.3778321584066,
+          350.05979603987475
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -51614,6 +51687,7 @@ window.BENCHMARK_DATA = {
           648,
           648,
           648,
+          680,
           680,
           680,
           680,
@@ -52924,7 +52998,8 @@ window.BENCHMARK_DATA = {
           12207.811839177059,
           27296.245152064734,
           17046.460627629207,
-          17131.480661245492
+          17131.480661245492,
+          10971.965726579938
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -54071,6 +54146,7 @@ window.BENCHMARK_DATA = {
           33367,
           33365,
           33367,
+          33367,
           33367
         ],
         "borderColor": "#FF671B",
@@ -54502,7 +54578,8 @@ window.BENCHMARK_DATA = {
           469.35775272662823,
           989.4279308319092,
           616.1790232340495,
-          646.9586604436239
+          646.9586604436239,
+          420.4994584151677
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -54915,6 +54992,7 @@ window.BENCHMARK_DATA = {
           1408,
           1408,
           1408,
+          1392,
           1392,
           1392,
           1392,
@@ -57530,6 +57608,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
@@ -57963,7 +58047,8 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
@@ -58400,7 +58485,8 @@ window.BENCHMARK_DATA = {
           345.59189281463625,
           788.0596431096395,
           508.8911515553792,
-          551.6394177118938
+          551.6394177118938,
+          331.13126816068376
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -58694,6 +58780,7 @@ window.BENCHMARK_DATA = {
           1576,
           1576,
           1576,
+          1488,
           1488,
           1488,
           1488,
@@ -59287,7 +59374,8 @@ window.BENCHMARK_DATA = {
           31085.68174235026,
           61055.87400465745,
           54238.72019042969,
-          54341.96457781111
+          54341.96457781111,
+          27449.164481026786
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -59728,6 +59816,7 @@ window.BENCHMARK_DATA = {
           5256,
           5256,
           5247,
+          5256,
           5256,
           5256
         ],
@@ -62329,6 +62418,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
@@ -62762,7 +62857,8 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
@@ -63199,7 +63295,8 @@ window.BENCHMARK_DATA = {
           78.78421712773186,
           171.95755500793456,
           101.53965720960072,
-          107.01939016977946
+          107.01939016977946,
+          67.87980981667836
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -63493,6 +63590,7 @@ window.BENCHMARK_DATA = {
           320,
           320,
           320,
+          304,
           304,
           304,
           304,
@@ -64086,7 +64184,8 @@ window.BENCHMARK_DATA = {
           11528.23997262808,
           30256.816200764973,
           15199.866324361165,
-          15829.8974609375
+          15829.8974609375,
+          10080.427852085659
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -64528,7 +64627,8 @@ window.BENCHMARK_DATA = {
           5615,
           5615,
           5615,
-          5614
+          5614,
+          5615
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -64959,7 +65059,8 @@ window.BENCHMARK_DATA = {
           146.66599789687567,
           295.12553078333536,
           186.43767369588215,
-          193.0867558002472
+          193.0867558002472,
+          120.84074880282084
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -64971,6 +65072,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          712,
           712,
           712,
           712,
@@ -67639,6 +67741,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
@@ -68014,7 +68122,8 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
@@ -68393,7 +68502,8 @@ window.BENCHMARK_DATA = {
           144.24034678141277,
           377.2728230476379,
           225.60309023857116,
-          245.21628573735555
+          245.21628573735555,
+          152.18998185225897
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -68598,6 +68708,7 @@ window.BENCHMARK_DATA = {
           656,
           528,
           528,
+          480,
           480,
           480,
           480,
@@ -69164,7 +69275,8 @@ window.BENCHMARK_DATA = {
           192.71934865071222,
           604.6985572814941,
           318.5824906667074,
-          357.68324241638186
+          357.68324241638186,
+          196.1567792892456
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -69176,6 +69288,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1608,
           1608,
           1608,
           1608,
@@ -69935,7 +70048,8 @@ window.BENCHMARK_DATA = {
           195.7715538229261,
           480.74841117858887,
           328.6816106796265,
-          360.2628993352254
+          360.2628993352254,
+          208.42797101338704
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -70304,6 +70418,7 @@ window.BENCHMARK_DATA = {
           848,
           848,
           848,
+          832,
           832,
           832,
           832,
@@ -72571,6 +72686,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
@@ -72946,7 +73067,8 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
@@ -73325,7 +73447,8 @@ window.BENCHMARK_DATA = {
           404.21928647586276,
           864.0776695887248,
           588.6472384589059,
-          616.4022296269735
+          616.4022296269735,
+          356.57284205300465
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -73561,6 +73684,7 @@ window.BENCHMARK_DATA = {
           1280,
           1280,
           1280,
+          1232,
           1232,
           1232,
           1232,
@@ -74096,7 +74220,8 @@ window.BENCHMARK_DATA = {
           1205.5903307596843,
           2640.5585261027018,
           1497.21107117335,
-          1715.9046507517496
+          1715.9046507517496,
+          1005.7563058308193
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -74108,6 +74233,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          6744,
           6744,
           6744,
           6744,
@@ -74867,7 +74993,8 @@ window.BENCHMARK_DATA = {
           553.9102838222797,
           1172.133539199829,
           716.9184966087341,
-          793.9536118825276
+          793.9536118825276,
+          468.3211650689443
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -74879,6 +75006,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          2240,
           2240,
           2240,
           2240,
@@ -77503,6 +77631,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
@@ -77878,7 +78012,8 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
@@ -78257,7 +78392,8 @@ window.BENCHMARK_DATA = {
           6312.648765019008,
           12557.631762695313,
           8539.88412475586,
-          8769.75897870745
+          8769.75897870745,
+          5843.4921297345845
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -78496,6 +78632,7 @@ window.BENCHMARK_DATA = {
           1712,
           1712,
           1712,
+          1720,
           1720,
           1720,
           1720,
@@ -79028,7 +79165,8 @@ window.BENCHMARK_DATA = {
           19732.322538103377,
           38948.36354282924,
           26999.196512858074,
-          27810.79626246861
+          27810.79626246861,
+          18804.13570513044
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -79409,6 +79547,7 @@ window.BENCHMARK_DATA = {
           18609,
           18609,
           18608,
+          18609,
           18609,
           18609,
           18609,
@@ -79799,7 +79938,8 @@ window.BENCHMARK_DATA = {
           5927.448199680874,
           11131.217319234212,
           7912.401829646184,
-          7860.28298441569
+          7860.28298441569,
+          5617.74110848563
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -79811,6 +79951,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          1824,
           1824,
           1824,
           1824,
@@ -82435,6 +82576,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
@@ -82810,7 +82957,8 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
@@ -83189,7 +83337,8 @@ window.BENCHMARK_DATA = {
           5972.49397277832,
           11921.629971822103,
           8122.40783589681,
-          8036.620795694987
+          8036.620795694987,
+          5632.7319922814
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -83428,6 +83577,7 @@ window.BENCHMARK_DATA = {
           2192,
           2192,
           2192,
+          2200,
           2200,
           2200,
           2200,
@@ -83960,7 +84110,8 @@ window.BENCHMARK_DATA = {
           28460.4222542899,
           55208.823669433594,
           38786.2892972506,
-          38946.89162336077
+          38946.89162336077,
+          26878.25502886091
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -84293,6 +84444,7 @@ window.BENCHMARK_DATA = {
           23553,
           23553,
           23554,
+          23553,
           23553,
           23553,
           23553,
@@ -84731,7 +84883,8 @@ window.BENCHMARK_DATA = {
           11631.589322603666,
           20843.802770996095,
           15438.260957990375,
-          15365.58481648763
+          15365.58481648763,
+          10776.80194561298
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -84743,6 +84896,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          2920,
           2920,
           2920,
           2920,
@@ -85447,6 +85601,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 9 14:05:05 2026 \u002B0100",
         "message": "chore: keep the netstandard2.0 DiffEngine pin out of the central package versions (#2287)"
+      },
+      {
+        "sha": "cdea7495ccad62f0bb652e86f91d229f8815bda3",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
+        "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
       }
     ],
     "labels": [
@@ -85502,7 +85662,8 @@ window.BENCHMARK_DATA = {
       "d0d2f127",
       "2147f9c8",
       "aa67ca72",
-      "6e08aed1"
+      "6e08aed1",
+      "cdea7495"
     ],
     "datasets": [
       {
@@ -85561,7 +85722,8 @@ window.BENCHMARK_DATA = {
           106.88334162418658,
           194.00532581011456,
           155.26918868223825,
-          155.91823621896597
+          155.91823621896597,
+          107.25256298269544
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -85592,6 +85754,7 @@ window.BENCHMARK_DATA = {
           280,
           280,
           280,
+          208,
           208,
           208,
           208,
@@ -85692,7 +85855,8 @@ window.BENCHMARK_DATA = {
           132.39445279325759,
           298.6181586810521,
           172.60961513859885,
-          182.0432900905609
+          182.0432900905609,
+          109.29321270783743
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -85704,6 +85868,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          928,
           928,
           928,
           928,
@@ -85823,7 +85988,8 @@ window.BENCHMARK_DATA = {
           145.4319182542654,
           293.6248327891032,
           209.6639760017395,
-          196.86201227506
+          196.86201227506,
+          127.9995529015859
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -85854,6 +86020,7 @@ window.BENCHMARK_DATA = {
           704,
           704,
           704,
+          488,
           488,
           488,
           488,
