@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Content": {
     "commits": [
       {
-        "sha": "bc7c1f46059312a7732d1073ee092fd675241e9e",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:40:10 2026 \u002B0100",
-        "message": "perf: avoid per-evaluation allocations in the number IsOneOf check (#2231)"
-      },
-      {
         "sha": "d317d1a78d6c94061540170df8686ee58c877279",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:59:04 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
-      "bc7c1f46",
       "d317d1a7",
       "f1f1f74b",
       "e64df614",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          493.1280719121297,
           335.61524926699127,
           337.9943976061685,
           322.8097006479899,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           339.15083728517806,
           456.8709260304769,
           228.50048686907843,
-          367.74572682380676
+          367.74572682380676,
+          458.87905332247414
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1071.0214505876813,
           878.2204614639282,
           851.756910387675,
           775.0426009496053,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           901.5946179707845,
           1005.399666419396,
           504.39354667663576,
-          840.1135124842326
+          840.1135124842326,
+          1005.440045674642
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "SuccessStatusCode": {
     "commits": [
       {
-        "sha": "bc7c1f46059312a7732d1073ee092fd675241e9e",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:40:10 2026 \u002B0100",
-        "message": "perf: avoid per-evaluation allocations in the number IsOneOf check (#2231)"
-      },
-      {
         "sha": "d317d1a78d6c94061540170df8686ee58c877279",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:59:04 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
-      "bc7c1f46",
       "d317d1a7",
       "f1f1f74b",
       "e64df614",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          242.91924804051718,
           183.94032227993011,
           189.23198986053467,
           191.27159740130108,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           195.49741702079774,
           224.76519808769226,
           115.39229539724496,
-          176.14310121536255
+          176.14310121536255,
+          249.47380148569744
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          278.4446314493815,
           216.52697768211365,
           225.78851106961568,
           234.43126460484095,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           246.4208415667216,
           269.4678522518703,
           125.12362723691123,
-          218.25994389851888
+          218.25994389851888,
+          261.20063175473894
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "Header": {
     "commits": [
       {
-        "sha": "bc7c1f46059312a7732d1073ee092fd675241e9e",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:40:10 2026 \u002B0100",
-        "message": "perf: avoid per-evaluation allocations in the number IsOneOf check (#2231)"
-      },
-      {
         "sha": "d317d1a78d6c94061540170df8686ee58c877279",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:59:04 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
-      "bc7c1f46",
       "d317d1a7",
       "f1f1f74b",
       "e64df614",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          986.3168226877848,
           703.733680343628,
           711.3296480814616,
           699.7381516774495,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           717.5799629211426,
           927.799654688154,
           543.7805007787852,
-          759.2328233718872
+          759.2328233718872,
+          991.8176123301188
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1014.2864475250244,
           780.4758957544963,
           804.7130022684734,
           730.4502226965768,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           875.4487800598145,
           970.8726216724941,
           488.9440770149231,
-          829.4283774058024
+          829.4283774058024,
+          1002.4573347727458
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1826,12 +1826,6 @@ window.BENCHMARK_DATA = {
   "ProblemDetails": {
     "commits": [
       {
-        "sha": "bc7c1f46059312a7732d1073ee092fd675241e9e",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:40:10 2026 \u002B0100",
-        "message": "perf: avoid per-evaluation allocations in the number IsOneOf check (#2231)"
-      },
-      {
         "sha": "d317d1a78d6c94061540170df8686ee58c877279",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:59:04 2026 \u002B0100",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
-      "bc7c1f46",
       "d317d1a7",
       "f1f1f74b",
       "e64df614",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1883.500191116333,
           1252.4111483256022,
           1238.4192229050857,
           1228.9448950449625,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           1306.8081000010172,
           2026.841402689616,
           1138.7141813913981,
-          1610.5475311279297
+          1610.5475311279297,
+          2187.8172233581545
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          20222.508697509766,
           13176.280291748048,
           13301.846155802408,
           12919.455490112305,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           13551.22337777274,
           18613.48823445638,
           9085.63648071289,
-          15400.892533365886
+          15400.892533365886,
+          21233.07518310547
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2372,7 +2372,6 @@ window.BENCHMARK_DATA = {
           34712,
           34712,
           34712,
-          34712,
           34713,
           34712,
           34712,
@@ -2416,6 +2415,7 @@ window.BENCHMARK_DATA = {
           34713,
           34712,
           34712,
+          34713,
           34713,
           34713,
           34713
@@ -2433,12 +2433,6 @@ window.BENCHMARK_DATA = {
   },
   "QueryParameter": {
     "commits": [
-      {
-        "sha": "bc7c1f46059312a7732d1073ee092fd675241e9e",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:40:10 2026 \u002B0100",
-        "message": "perf: avoid per-evaluation allocations in the number IsOneOf check (#2231)"
-      },
       {
         "sha": "d317d1a78d6c94061540170df8686ee58c877279",
         "author": "Valentin Breu\u00DF",
@@ -2732,10 +2726,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
-      "bc7c1f46",
       "d317d1a7",
       "f1f1f74b",
       "e64df614",
@@ -2784,14 +2783,14 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          764.8196663489708,
           536.3666227976481,
           554.7761427561442,
           548.475828742981,
@@ -2840,7 +2839,8 @@ window.BENCHMARK_DATA = {
           569.5195413316999,
           733.8464082717895,
           385.15480385507857,
-          566.2660665512085
+          566.2660665512085,
+          832.084029897054
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2916,7 +2916,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1472.7687553405763,
           1039.7090480511006,
           1096.346978187561,
           1090.335373433431,
@@ -2965,7 +2964,8 @@ window.BENCHMARK_DATA = {
           1168.2306767781577,
           1254.3145540782384,
           638.6772558212281,
-          1019.2020668029785
+          1019.2020668029785,
+          1369.1682147979736
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3042,12 +3042,6 @@ window.BENCHMARK_DATA = {
   "RequestMessage": {
     "commits": [
       {
-        "sha": "bc7c1f46059312a7732d1073ee092fd675241e9e",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 16:40:10 2026 \u002B0100",
-        "message": "perf: avoid per-evaluation allocations in the number IsOneOf check (#2231)"
-      },
-      {
         "sha": "d317d1a78d6c94061540170df8686ee58c877279",
         "author": "Valentin Breu\u00DF",
         "date": "Fri Nov 13 16:59:04 2026 \u002B0100",
@@ -3340,10 +3334,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Tue Dec 8 09:16:07 2026 \u002B0100",
         "message": "test: keep the abandoned task of the remaining ExecutesIn timeout tests pending (#2286)"
+      },
+      {
+        "sha": "2147f9c87451976aa56a9e6ec938b84ae17df00d",
+        "author": "dependabot[bot]",
+        "date": "Wed Dec 9 11:54:26 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2284)"
       }
     ],
     "labels": [
-      "bc7c1f46",
       "d317d1a7",
       "f1f1f74b",
       "e64df614",
@@ -3392,14 +3391,14 @@ window.BENCHMARK_DATA = {
       "b02da96a",
       "16db7c60",
       "eb3126a3",
-      "d0d2f127"
+      "d0d2f127",
+      "2147f9c8"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1266.6517216818672,
           830.1447875840323,
           844.4889739990234,
           859.7912738800048,
@@ -3448,7 +3447,8 @@ window.BENCHMARK_DATA = {
           856.4349550247192,
           1304.4792592366537,
           705.5390055520194,
-          995.4093916575114
+          995.4093916575114,
+          1347.0195799509684
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3524,7 +3524,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          899.1776896158855,
           682.5267298380534,
           627.7076934178671,
           705.1083148956299,
@@ -3573,7 +3572,8 @@ window.BENCHMARK_DATA = {
           729.506674639384,
           763.5064109393528,
           375.94148070017496,
-          655.309217262268
+          655.309217262268,
+          765.5407295227051
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
