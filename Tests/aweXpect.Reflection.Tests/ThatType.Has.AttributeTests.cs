@@ -451,6 +451,84 @@ public sealed partial class ThatType
 						             but it did not in ThatType.Has.OrHas.AttributeTests.FooClass2
 						             """);
 				}
+
+				[Test]
+				public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+				{
+					Type subject = typeof(FooClass);
+
+					async Task Act()
+					{
+						await That(subject).Has<FooAttribute>().OrHas(typeof(string));
+					}
+
+					await That(Act).Throws<ArgumentException>()
+						.WithMessage("The type must be an attribute, but it was string.");
+				}
+
+				[Test]
+				public async Task WithType_WhenTypeHasNeitherAttribute_ShouldFail()
+				{
+					Type subject = typeof(BazClass);
+
+					async Task Act()
+					{
+						await That(subject).Has(typeof(FooAttribute)).OrHas(typeof(BarAttribute));
+					}
+
+					await That(Act).Throws<FailException>()
+						.WithMessage("""
+						             Expected that subject
+						             has ThatType.Has.OrHas.AttributeTests.FooAttribute or ThatType.Has.OrHas.AttributeTests.BarAttribute,
+						             but it did not in ThatType.Has.OrHas.AttributeTests.BazClass
+						             """);
+				}
+
+				[Test]
+				public async Task WithType_WhenTypeHasSecondAttribute_ShouldSucceed()
+				{
+					Type subject = typeof(BarClass);
+
+					async Task Act()
+					{
+						await That(subject).Has<FooAttribute>().OrHas(typeof(BarAttribute));
+					}
+
+					await That(Act).DoesNotThrow();
+				}
+
+				[Test]
+				public async Task WithType_WithDirectly_ShouldWorkCorrectly()
+				{
+					Type subject = typeof(FooChildClass);
+
+					async Task Act()
+					{
+						await That(subject).Has<BazAttribute>().OrHas(typeof(FooAttribute)).Directly();
+					}
+
+					await That(Act).Throws<FailException>()
+						.WithMessage("""
+						             Expected that subject
+						             has direct ThatType.Has.OrHas.AttributeTests.BazAttribute or direct ThatType.Has.OrHas.AttributeTests.FooAttribute,
+						             but it did not in ThatType.Has.OrHas.AttributeTests.FooChildClass
+						             """)
+						.Because("the FooAttribute is only inherited from the base class");
+				}
+
+				[Test]
+				public async Task WithType_WithInheritance_ShouldWorkCorrectly()
+				{
+					Type subject = typeof(FooChildClass);
+
+					async Task Act()
+					{
+						await That(subject).Has<BazAttribute>().OrHas(typeof(FooAttribute));
+					}
+
+					await That(Act).DoesNotThrow();
+				}
+
 				[AttributeUsage(AttributeTargets.Class)]
 				private class FooAttribute : Attribute
 				{

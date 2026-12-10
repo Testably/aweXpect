@@ -21,6 +21,19 @@ public static partial class AssemblyFilters
 	}
 
 	/// <summary>
+	///     Filter for assemblies with attribute of type <paramref name="attributeType" />.
+	/// </summary>
+	/// <exception cref="ArgumentException">Thrown if <paramref name="attributeType" /> is no attribute or an open generic type.</exception>
+	public static AssembliesWith With(this Filtered.Assemblies @this, Type attributeType)
+	{
+		ThrowHelper.ThrowIfNoClosedAttributeType(attributeType);
+		Filter.GenericFilter<Assembly> filter = Filter.Suffix<Assembly>(
+			assembly => assembly.HasAttribute(attributeType),
+			() => $" with {Formatter.Format(attributeType)}");
+		return new AssembliesWith(@this, filter);
+	}
+
+	/// <summary>
 	///     Filter for assemblies with attribute of type <typeparamref name="TAttribute" /> that
 	///     matches the <paramref name="predicate" />.
 	/// </summary>
@@ -59,6 +72,19 @@ public static partial class AssemblyFilters
 			=> new(_source, _filter.Extend((result, assembly) => result || assembly.HasAttribute<TAttribute>(),
 				description
 					=> $"{description} or with {Formatter.Format(typeof(TAttribute))}"));
+
+		/// <summary>
+		///     Allow an alternative attribute of type <paramref name="attributeType" />.
+		/// </summary>
+		/// <exception cref="ArgumentException">Thrown if <paramref name="attributeType" /> is no attribute or an open generic type.</exception>
+		public AssembliesWith OrWith(Type attributeType)
+		{
+			ThrowHelper.ThrowIfNoClosedAttributeType(attributeType);
+			return new AssembliesWith(_source, _filter.Extend(
+				(result, assembly) => result || assembly.HasAttribute(attributeType),
+				description
+					=> $"{description} or with {Formatter.Format(attributeType)}"));
+		}
 
 		/// <summary>
 		///     Allow an alternative attribute of type <typeparamref name="TAttribute" /> that

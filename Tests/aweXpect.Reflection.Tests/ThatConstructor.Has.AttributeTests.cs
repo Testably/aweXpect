@@ -229,6 +229,51 @@ public sealed partial class ThatConstructor
 						             """);
 				}
 
+				[Test]
+				public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+				{
+					ConstructorInfo subject = typeof(TestClass).GetConstructor([typeof(int),])!;
+
+					async Task Act()
+					{
+						await That(subject).Has<FooAttribute>().OrHas(typeof(string));
+					}
+
+					await That(Act).Throws<ArgumentException>()
+						.WithMessage("The type must be an attribute, but it was string.");
+				}
+
+				[Test]
+				public async Task WithType_WhenConstructorHasNeitherAttribute_ShouldFail()
+				{
+					ConstructorInfo subject = typeof(TestClass).GetConstructor(Type.EmptyTypes)!;
+
+					async Task Act()
+					{
+						await That(subject).Has(typeof(FooAttribute)).OrHas(typeof(BarAttribute));
+					}
+
+					await That(Act).Throws<FailException>()
+						.WithMessage("""
+						             Expected that subject
+						             has ThatConstructor.Has.OrHas.AttributeTests.FooAttribute or ThatConstructor.Has.OrHas.AttributeTests.BarAttribute,
+						             but it did not in ThatConstructor.Has.OrHas.AttributeTests.TestClass()
+						             """);
+				}
+
+				[Test]
+				public async Task WithType_WhenConstructorHasSecondAttribute_ShouldSucceed()
+				{
+					ConstructorInfo subject = typeof(TestClass).GetConstructor([typeof(string),])!;
+
+					async Task Act()
+					{
+						await That(subject).Has<FooAttribute>().OrHas(typeof(BarAttribute));
+					}
+
+					await That(Act).DoesNotThrow();
+				}
+
 				[AttributeUsage(AttributeTargets.Constructor)]
 				private class FooAttribute : Attribute
 				{

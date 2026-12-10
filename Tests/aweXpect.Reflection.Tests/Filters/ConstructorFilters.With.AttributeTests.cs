@@ -60,6 +60,58 @@ public sealed partial class ConstructorFilters
 					.Because("an exception of the predicate must fail the expectation instead of aborting the evaluation");
 			}
 
+			[Test]
+			public async Task WithType_ShouldFilterForConstructorsWithAttribute()
+			{
+				Filtered.Constructors constructors = In.AssemblyContaining<AssemblyFilters>()
+					.Constructors().With(typeof(BarAttribute));
+
+				await That(constructors).IsEqualTo([
+					typeof(Dummy).GetConstructor([])!,
+				]).InAnyOrder();
+				await That(constructors.GetDescription())
+					.IsEqualTo("constructors with ConstructorFilters.With.BarAttribute")
+					.AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Constructors().With(typeof(string));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The type must be an attribute, but it was string.");
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNull_ShouldThrowArgumentNullException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Constructors().With(null!);
+				}
+
+				await That(Act).Throws<ArgumentNullException>()
+					.WithParamName("attributeType").And
+					.WithMessage("The 'attributeType' cannot be null.").AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsOpenGeneric_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Constructors().With(typeof(GenericAttribute<>));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The attribute type must be closed, but it was the open generic type ConstructorFilters.With.GenericAttribute<>.")
+					.Because("no attribute instance is of an open generic type, so the filter would never match");
+			}
+
 			public static IEnumerable<Func<(int, ConstructorInfo?[])>> GetFooValues()
 				=> new List<Func<(int, ConstructorInfo?[])>>
 				{
@@ -104,6 +156,54 @@ public sealed partial class ConstructorFilters
 					.IsEqualTo(
 						"constructors with ConstructorFilters.With.BarAttribute or with ConstructorFilters.With.FooAttribute matching foo => foo.Value == value")
 					.AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_ShouldFilterForConstructorsWithEitherAttribute()
+			{
+				Filtered.Constructors constructors = In.AssemblyContaining<AssemblyFilters>()
+					.Constructors().With(typeof(BarAttribute)).OrWith(typeof(FooAttribute));
+
+				await That(constructors).IsEqualTo([
+					typeof(Dummy).GetConstructor([])!,
+					typeof(Dummy).GetConstructor([typeof(int),])!,
+					typeof(Dummy).GetConstructor([typeof(string),])!,
+				]).InAnyOrder();
+				await That(constructors.GetDescription())
+					.IsEqualTo(
+						"constructors with ConstructorFilters.With.BarAttribute or with ConstructorFilters.With.FooAttribute")
+					.AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+			{
+				Reflection.ConstructorFilters.ConstructorsWith withBar = In.AssemblyContaining<AssemblyFilters>()
+					.Constructors().With<BarAttribute>();
+
+				void Act()
+				{
+					withBar.OrWith(typeof(string));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The type must be an attribute, but it was string.");
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsOpenGeneric_ShouldThrowArgumentException()
+			{
+				Reflection.ConstructorFilters.ConstructorsWith withBar = In.AssemblyContaining<AssemblyFilters>()
+					.Constructors().With<BarAttribute>();
+
+				void Act()
+				{
+					withBar.OrWith(typeof(GenericAttribute<>));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The attribute type must be closed, but it was the open generic type ConstructorFilters.With.GenericAttribute<>.")
+					.Because("no attribute instance is of an open generic type, so the alternative would never match");
 			}
 
 			public static IEnumerable<Func<(int, ConstructorInfo?[])>> GetFooValues()
@@ -169,6 +269,12 @@ public sealed partial class ConstructorFilters
 		private class FooAttribute : Attribute
 		{
 			public int Value { get; set; }
+		}
+
+		[AttributeUsage(AttributeTargets.Constructor)]
+		// ReSharper disable once UnusedTypeParameter
+		private class GenericAttribute<T> : Attribute
+		{
 		}
 	}
 }

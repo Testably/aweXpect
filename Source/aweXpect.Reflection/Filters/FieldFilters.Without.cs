@@ -18,6 +18,18 @@ public static partial class FieldFilters
 			() => $"without {Formatter.Format(typeof(TAttribute))} "));
 
 	/// <summary>
+	///     Filter for fields without attribute of type <paramref name="attributeType" />.
+	/// </summary>
+	/// <exception cref="ArgumentException">Thrown if <paramref name="attributeType" /> is no attribute or an open generic type.</exception>
+	public static Filtered.Fields Without(this Filtered.Fields @this, Type attributeType)
+	{
+		ThrowHelper.ThrowIfNoClosedAttributeType(attributeType);
+		return @this.Which(Filter.Suffix<FieldInfo>(
+			fieldInfo => !fieldInfo.HasAttribute(attributeType),
+			() => $"without {Formatter.Format(attributeType)} "));
+	}
+
+	/// <summary>
 	///     Filter for fields without attribute of type <typeparamref name="TAttribute" /> that
 	///     matches the <paramref name="predicate" />.
 	/// </summary>

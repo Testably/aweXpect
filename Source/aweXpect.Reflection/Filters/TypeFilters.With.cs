@@ -23,6 +23,22 @@ public static partial class TypeFilters
 			directly => $"with {(directly ? DirectText : "")}{Formatter.Format(typeof(TAttribute))} "));
 
 	/// <summary>
+	///     Filter for types with attribute of type <paramref name="attributeType" />.
+	/// </summary>
+	/// <remarks>
+	///     Attributes inherited from a base type are considered as well; restrict the filter to the
+	///     attributes declared directly on the type with <see cref="TypesWith.Directly" />.
+	/// </remarks>
+	/// <exception cref="ArgumentException">Thrown if <paramref name="attributeType" /> is no attribute or an open generic type.</exception>
+	public static TypesWith With(this Filtered.Types @this, Type attributeType)
+	{
+		ThrowHelper.ThrowIfNoClosedAttributeType(attributeType);
+		return new TypesWith(@this, new AttributeFilter<Type>(
+			(type, inherit) => type.HasAttribute(attributeType, inherit: inherit),
+			directly => $"with {(directly ? DirectText : "")}{Formatter.Format(attributeType)} "));
+	}
+
+	/// <summary>
 	///     Filter for types with attribute of type <typeparamref name="TAttribute" /> that
 	///     matches the <paramref name="predicate" />.
 	/// </summary>
@@ -62,6 +78,18 @@ public static partial class TypeFilters
 			=> new(_source, _filter.Or(
 				(type, inherit) => type.HasAttribute<TAttribute>(inherit: inherit),
 				directly => $"or with {(directly ? DirectText : "")}{Formatter.Format(typeof(TAttribute))} "));
+
+		/// <summary>
+		///     Allow an alternative attribute of type <paramref name="attributeType" />.
+		/// </summary>
+		/// <exception cref="ArgumentException">Thrown if <paramref name="attributeType" /> is no attribute or an open generic type.</exception>
+		public TypesWith OrWith(Type attributeType)
+		{
+			ThrowHelper.ThrowIfNoClosedAttributeType(attributeType);
+			return new TypesWith(_source, _filter.Or(
+				(type, inherit) => type.HasAttribute(attributeType, inherit: inherit),
+				directly => $"or with {(directly ? DirectText : "")}{Formatter.Format(attributeType)} "));
+		}
 
 		/// <summary>
 		///     Allow an alternative attribute of type <typeparamref name="TAttribute" /> that

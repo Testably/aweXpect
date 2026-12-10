@@ -74,10 +74,67 @@ public sealed partial class FieldFilters
 					.Because("an exception of the predicate must fail the expectation instead of aborting the evaluation");
 			}
 
+			[Test]
+			public async Task WithType_ShouldFilterForFieldsWithoutAttribute()
+			{
+				Filtered.Fields fields = In.AssemblyContaining<AssemblyFilters>()
+					.Fields().Without(typeof(BarAttribute));
+
+				await That(fields).IsNotEmpty()
+					.And.Contains(typeof(Dummy).GetField(nameof(Dummy.PlainField)))
+					.And.DoesNotContain(typeof(Dummy).GetField(nameof(Dummy.MyBarField)));
+				await That(fields.GetDescription())
+					.IsEqualTo("fields without FieldFilters.Without.AttributeTests.BarAttribute").AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Fields().Without(typeof(string));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The type must be an attribute, but it was string.");
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNull_ShouldThrowArgumentNullException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Fields().Without(null!);
+				}
+
+				await That(Act).Throws<ArgumentNullException>()
+					.WithParamName("attributeType").And
+					.WithMessage("The 'attributeType' cannot be null.").AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsOpenGeneric_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Fields().Without(typeof(GenericAttribute<>));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The attribute type must be closed, but it was the open generic type FieldFilters.Without.AttributeTests.GenericAttribute<>.")
+					.Because("no attribute instance is of an open generic type, so the filter would keep every field");
+			}
+
 			[AttributeUsage(AttributeTargets.Field)]
 			private class BarAttribute : Attribute
 			{
 				public int Value { get; set; }
+			}
+
+			[AttributeUsage(AttributeTargets.Field)]
+			// ReSharper disable once UnusedTypeParameter
+			private class GenericAttribute<T> : Attribute
+			{
 			}
 
 			[AttributeUsage(AttributeTargets.Field, AllowMultiple = true)]

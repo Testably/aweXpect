@@ -86,6 +86,70 @@ public sealed partial class EventFilters
 					.Because("an exception of the predicate must fail the expectation instead of aborting the evaluation");
 			}
 
+			[Test]
+			public async Task WithType_ShouldFilterForEventsWithAttribute()
+			{
+				Filtered.Events events = In.AssemblyContaining<AssemblyFilters>()
+					.Events().With(typeof(BarAttribute));
+
+				await That(events).IsEqualTo([
+					typeof(Dummy).GetEvent(nameof(Dummy.MyBarEvent))!,
+				]).InAnyOrder();
+				await That(events.GetDescription())
+					.IsEqualTo("events with EventFilters.With.BarAttribute")
+					.AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Events().With(typeof(string));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The type must be an attribute, but it was string.");
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNull_ShouldThrowArgumentNullException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Events().With(null!);
+				}
+
+				await That(Act).Throws<ArgumentNullException>()
+					.WithParamName("attributeType").And
+					.WithMessage("The 'attributeType' cannot be null.").AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsOpenGeneric_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Events().With(typeof(GenericAttribute<>));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The attribute type must be closed, but it was the open generic type EventFilters.With.GenericAttribute<>.")
+					.Because("no attribute instance is of an open generic type, so the filter would never match");
+			}
+
+			[Test]
+			public async Task WithType_WhenDirectly_ShouldFilterForEventsWithAttributeDirectlySet()
+			{
+				Filtered.Events events = In.AssemblyContaining<AssemblyFilters>()
+					.Events().With(typeof(BarAttribute)).Directly();
+
+				await That(events).HasSingle().Which.IsEqualTo(typeof(Dummy).GetEvent(nameof(Dummy.MyBarEvent)));
+				await That(events.GetDescription())
+					.IsEqualTo("events with direct EventFilters.With.BarAttribute")
+					.AsPrefix();
+			}
+
 			public static IEnumerable<Func<(int, EventInfo?[])>> GetFooValues()
 				=> new List<Func<(int, EventInfo?[])>>
 				{
@@ -164,6 +228,71 @@ public sealed partial class EventFilters
 					.AsPrefix();
 			}
 
+			[Test]
+			public async Task WithType_ShouldFilterForEventsWithEitherAttribute()
+			{
+				Filtered.Events events = In.AssemblyContaining<AssemblyFilters>()
+					.Events().With(typeof(BarAttribute)).OrWith(typeof(FooAttribute));
+
+				await That(events).IsEqualTo([
+					typeof(Dummy).GetEvent(nameof(Dummy.MyBarEvent))!,
+					typeof(Dummy).GetEvent(nameof(Dummy.MyFooEvent2))!,
+					typeof(Dummy).GetEvent(nameof(Dummy.MyFooEvent3))!,
+				]).InAnyOrder();
+				await That(events.GetDescription())
+					.IsEqualTo(
+						"events with EventFilters.With.BarAttribute or with EventFilters.With.FooAttribute")
+					.AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+			{
+				Reflection.EventFilters.EventsWith withBar = In.AssemblyContaining<AssemblyFilters>()
+					.Events().With<BarAttribute>();
+
+				void Act()
+				{
+					withBar.OrWith(typeof(string));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The type must be an attribute, but it was string.");
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsOpenGeneric_ShouldThrowArgumentException()
+			{
+				Reflection.EventFilters.EventsWith withBar = In.AssemblyContaining<AssemblyFilters>()
+					.Events().With<BarAttribute>();
+
+				void Act()
+				{
+					withBar.OrWith(typeof(GenericAttribute<>));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The attribute type must be closed, but it was the open generic type EventFilters.With.GenericAttribute<>.")
+					.Because("no attribute instance is of an open generic type, so the alternative would never match");
+			}
+
+			[Test]
+			public async Task WithType_WhenDirectly_ShouldApplyToAllAttributes()
+			{
+				Filtered.Events events = In.AssemblyContaining<AssemblyFilters>()
+					.Events().With<BarAttribute>().OrWith(typeof(FooAttribute)).Directly();
+
+				await That(events).IsEqualTo([
+					typeof(Dummy).GetEvent(nameof(Dummy.MyBarEvent))!,
+					typeof(Dummy).GetEvent(nameof(Dummy.MyFooEvent2))!,
+					typeof(Dummy).GetEvent(nameof(Dummy.MyFooEvent3))!,
+				]).InAnyOrder();
+				await That(events.GetDescription())
+					.IsEqualTo(
+						"events with direct EventFilters.With.BarAttribute or with direct EventFilters.With.FooAttribute")
+					.AsPrefix();
+			}
+
 			public static IEnumerable<Func<(int, EventInfo?[])>> GetFooValues()
 				=> new List<Func<(int, EventInfo?[])>>
 				{
@@ -202,6 +331,12 @@ public sealed partial class EventFilters
 		private class FooAttribute : Attribute
 		{
 			public int Value { get; set; }
+		}
+
+		[AttributeUsage(AttributeTargets.Event)]
+		// ReSharper disable once UnusedTypeParameter
+		private class GenericAttribute<T> : Attribute
+		{
 		}
 	}
 }

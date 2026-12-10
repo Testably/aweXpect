@@ -64,7 +64,7 @@ Shared by all types, members, and assemblies.
 |                                    | Filter                      | Expect (single)            | Expect (many)               | Negated                                                                                           |
 |------------------------------------|-----------------------------|----------------------------|-----------------------------|---------------------------------------------------------------------------------------------------|
 | has attribute                      | `.With<TAttribute>()`       | `.Has<TAttribute>()`       | `.Have<TAttribute>()`       | `Without<TAttribute>`, `DoesNotHave<TAttribute>`, `DoNotHave<TAttribute>`                         |
-| has attribute of a given type      |                             | `.Has(attributeType)`      | `.Have(attributeType)`      | `DoesNotHave(attributeType)`, `DoNotHave(attributeType)`                                          |
+| has attribute of a given type      | `.With(attributeType)`      | `.Has(attributeType)`      | `.Have(attributeType)`      | `Without(attributeType)`, `DoesNotHave(attributeType)`, `DoNotHave(attributeType)`                |
 | has attribute matching a predicate | `.With<TAttribute>(a => …)` | `.Has<TAttribute>(a => …)` | `.Have<TAttribute>(a => …)` | `Without<TAttribute>(a => …)`, `DoesNotHave<TAttribute>(a => …)`, `DoNotHave<TAttribute>(a => …)` |
 | any of several attributes          | `.With<T1>().OrWith<T2>()`  | `.Has<T1>().OrHas<T2>()`   | `.Have<T1>().OrHave<T2>()`  |                                                                                                   |
 
@@ -72,6 +72,8 @@ For types, methods, properties and events, attributes inherited from a base type
 considered as well; append `.Directly()` to only consider the attributes declared on the item itself, e.g.
 `.With<TAttribute>().Directly()` or `.Has<TAttribute>().Directly()` (see [Inheritance](./03-types.md#inheritance)). Chain multiple `.Without<TAttribute>()` calls to exclude several attributes (an item
 must have none of them).
+
+Use the overloads with an `attributeType` when the attribute type is only known at run time, e.g. from a list of marker attributes. The alternatives work the same way: `.OrWith(attributeType)`, `.OrHas(attributeType)` and `.OrHave(attributeType)`. Prefer the generic form otherwise, as it checks the attribute type at compile time. An `attributeType` that is not an attribute or is an open generic type throws an `ArgumentException`.
 
 The negations with a predicate mean that no attribute matches: an item without the attribute passes as well, unlike with `.Has<TAttribute>(a => !…)`, which also requires the attribute. For an attribute with `AllowMultiple = true`, `.Has<TAttribute>(a => !…)` passes as long as one attribute does not match, even if another one matches.
 

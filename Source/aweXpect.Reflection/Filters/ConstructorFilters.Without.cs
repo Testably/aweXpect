@@ -18,6 +18,18 @@ public static partial class ConstructorFilters
 			() => $"without {Formatter.Format(typeof(TAttribute))} "));
 
 	/// <summary>
+	///     Filter for constructors without attribute of type <paramref name="attributeType" />.
+	/// </summary>
+	/// <exception cref="ArgumentException">Thrown if <paramref name="attributeType" /> is no attribute or an open generic type.</exception>
+	public static Filtered.Constructors Without(this Filtered.Constructors @this, Type attributeType)
+	{
+		ThrowHelper.ThrowIfNoClosedAttributeType(attributeType);
+		return @this.Which(Filter.Suffix<ConstructorInfo>(
+			constructorInfo => !constructorInfo.HasAttribute(attributeType),
+			() => $"without {Formatter.Format(attributeType)} "));
+	}
+
+	/// <summary>
 	///     Filter for constructors without attribute of type <typeparamref name="TAttribute" /> that
 	///     matches the <paramref name="predicate" />.
 	/// </summary>

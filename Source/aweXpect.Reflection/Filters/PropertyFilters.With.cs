@@ -24,6 +24,22 @@ public static partial class PropertyFilters
 			directly => $"with {(directly ? DirectText : "")}{Formatter.Format(typeof(TAttribute))} "));
 
 	/// <summary>
+	///     Filter for properties with attribute of type <paramref name="attributeType" />.
+	/// </summary>
+	/// <remarks>
+	///     Attributes inherited from a base type or an overridden member are considered as well; restrict the filter to the
+	///     attributes declared directly on the property with <see cref="PropertiesWith.Directly" />.
+	/// </remarks>
+	/// <exception cref="ArgumentException">Thrown if <paramref name="attributeType" /> is no attribute or an open generic type.</exception>
+	public static PropertiesWith With(this Filtered.Properties @this, Type attributeType)
+	{
+		ThrowHelper.ThrowIfNoClosedAttributeType(attributeType);
+		return new PropertiesWith(@this, new AttributeFilter<PropertyInfo>(
+			(propertyInfo, inherit) => propertyInfo.HasAttribute(attributeType, inherit: inherit),
+			directly => $"with {(directly ? DirectText : "")}{Formatter.Format(attributeType)} "));
+	}
+
+	/// <summary>
 	///     Filter for properties with attribute of type <typeparamref name="TAttribute" /> that
 	///     matches the <paramref name="predicate" />.
 	/// </summary>
@@ -63,6 +79,18 @@ public static partial class PropertyFilters
 			=> new(_source, _filter.Or(
 				(propertyInfo, inherit) => propertyInfo.HasAttribute<TAttribute>(inherit: inherit),
 				directly => $"or with {(directly ? DirectText : "")}{Formatter.Format(typeof(TAttribute))} "));
+
+		/// <summary>
+		///     Allow an alternative attribute of type <paramref name="attributeType" />.
+		/// </summary>
+		/// <exception cref="ArgumentException">Thrown if <paramref name="attributeType" /> is no attribute or an open generic type.</exception>
+		public PropertiesWith OrWith(Type attributeType)
+		{
+			ThrowHelper.ThrowIfNoClosedAttributeType(attributeType);
+			return new PropertiesWith(_source, _filter.Or(
+				(propertyInfo, inherit) => propertyInfo.HasAttribute(attributeType, inherit: inherit),
+				directly => $"or with {(directly ? DirectText : "")}{Formatter.Format(attributeType)} "));
+		}
 
 		/// <summary>
 		///     Allow an alternative attribute of type <typeparamref name="TAttribute" /> that

@@ -87,6 +87,71 @@ public sealed partial class MethodFilters
 					.Because("an exception of the predicate must fail the expectation instead of aborting the evaluation");
 			}
 
+			[Test]
+			public async Task WithType_ShouldFilterForMethodsWithAttribute()
+			{
+				Filtered.Methods methods = In.AssemblyContaining<AssemblyFilters>()
+					.Methods().With(typeof(BarAttribute));
+
+				await That(methods).IsEqualTo([
+					typeof(Dummy).GetMethod(nameof(Dummy.MyBarMethod))!,
+					typeof(DummyChild).GetMethod(nameof(DummyChild.MyBarMethod))!,
+				]).InAnyOrder();
+				await That(methods.GetDescription())
+					.IsEqualTo("methods with MethodFilters.With.BarAttribute")
+					.AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Methods().With(typeof(string));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The type must be an attribute, but it was string.");
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNull_ShouldThrowArgumentNullException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Methods().With(null!);
+				}
+
+				await That(Act).Throws<ArgumentNullException>()
+					.WithParamName("attributeType").And
+					.WithMessage("The 'attributeType' cannot be null.").AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsOpenGeneric_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Methods().With(typeof(GenericAttribute<>));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The attribute type must be closed, but it was the open generic type MethodFilters.With.GenericAttribute<>.")
+					.Because("no attribute instance is of an open generic type, so the filter would never match");
+			}
+
+			[Test]
+			public async Task WithType_WhenDirectly_ShouldFilterForMethodsWithAttributeDirectlySet()
+			{
+				Filtered.Methods methods = In.AssemblyContaining<AssemblyFilters>()
+					.Methods().With(typeof(BarAttribute)).Directly();
+
+				await That(methods).HasSingle().Which.IsEqualTo(typeof(Dummy).GetMethod(nameof(Dummy.MyBarMethod)));
+				await That(methods.GetDescription())
+					.IsEqualTo("methods with direct MethodFilters.With.BarAttribute")
+					.AsPrefix();
+			}
+
 			public static IEnumerable<Func<(int, MethodInfo?[])>> GetFooValues()
 				=> new List<Func<(int, MethodInfo?[])>>
 				{
@@ -168,6 +233,73 @@ public sealed partial class MethodFilters
 					.AsPrefix();
 			}
 
+			[Test]
+			public async Task WithType_ShouldFilterForMethodsWithEitherAttribute()
+			{
+				Filtered.Methods methods = In.AssemblyContaining<AssemblyFilters>()
+					.Methods().With(typeof(BarAttribute)).OrWith(typeof(FooAttribute));
+
+				await That(methods).IsEqualTo([
+					typeof(Dummy).GetMethod(nameof(Dummy.MyBarMethod))!,
+					typeof(Dummy).GetMethod(nameof(Dummy.MyFooMethod2))!,
+					typeof(Dummy).GetMethod(nameof(Dummy.MyFooMethod3))!,
+					typeof(DummyChild).GetMethod(nameof(DummyChild.MyBarMethod))!,
+					typeof(DummyChild).GetMethod(nameof(DummyChild.MyFooMethod2))!,
+				]).InAnyOrder();
+				await That(methods.GetDescription())
+					.IsEqualTo(
+						"methods with MethodFilters.With.BarAttribute or with MethodFilters.With.FooAttribute")
+					.AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+			{
+				Reflection.MethodFilters.MethodsWith withBar = In.AssemblyContaining<AssemblyFilters>()
+					.Methods().With<BarAttribute>();
+
+				void Act()
+				{
+					withBar.OrWith(typeof(string));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The type must be an attribute, but it was string.");
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsOpenGeneric_ShouldThrowArgumentException()
+			{
+				Reflection.MethodFilters.MethodsWith withBar = In.AssemblyContaining<AssemblyFilters>()
+					.Methods().With<BarAttribute>();
+
+				void Act()
+				{
+					withBar.OrWith(typeof(GenericAttribute<>));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The attribute type must be closed, but it was the open generic type MethodFilters.With.GenericAttribute<>.")
+					.Because("no attribute instance is of an open generic type, so the alternative would never match");
+			}
+
+			[Test]
+			public async Task WithType_WhenDirectly_ShouldApplyToAllAttributes()
+			{
+				Filtered.Methods methods = In.AssemblyContaining<AssemblyFilters>()
+					.Methods().With<BarAttribute>().OrWith(typeof(FooAttribute)).Directly();
+
+				await That(methods).IsEqualTo([
+					typeof(Dummy).GetMethod(nameof(Dummy.MyBarMethod))!,
+					typeof(Dummy).GetMethod(nameof(Dummy.MyFooMethod2))!,
+					typeof(Dummy).GetMethod(nameof(Dummy.MyFooMethod3))!,
+				]).InAnyOrder();
+				await That(methods.GetDescription())
+					.IsEqualTo(
+						"methods with direct MethodFilters.With.BarAttribute or with direct MethodFilters.With.FooAttribute")
+					.AsPrefix();
+			}
+
 			public static IEnumerable<Func<(int, MethodInfo?[])>> GetFooValues()
 				=> new List<Func<(int, MethodInfo?[])>>
 				{
@@ -227,6 +359,12 @@ public sealed partial class MethodFilters
 		private class FooAttribute : Attribute
 		{
 			public int Value { get; set; }
+		}
+
+		[AttributeUsage(AttributeTargets.Method)]
+		// ReSharper disable once UnusedTypeParameter
+		private class GenericAttribute<T> : Attribute
+		{
 		}
 	}
 }

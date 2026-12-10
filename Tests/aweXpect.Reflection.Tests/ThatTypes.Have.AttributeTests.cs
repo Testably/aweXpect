@@ -402,7 +402,105 @@ public sealed partial class ThatTypes
 						               ThatTypes.Have.FooClass2
 						             ]
 						             """);
-				}			}
+				}
+
+				[Test]
+				public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+				{
+					List<Type> types = [typeof(FooClass),];
+
+					async Task Act()
+					{
+						await That(types).Have<FooAttribute>().OrHave(typeof(string));
+					}
+
+					await That(Act).Throws<ArgumentException>()
+						.WithMessage("The type must be an attribute, but it was string.");
+				}
+
+				[Test]
+				public async Task WithType_WhenTypeHasNeitherAttribute_ShouldFail()
+				{
+					List<Type> types = [typeof(BazClass),];
+
+					async Task Act()
+					{
+						await That(types).Have(typeof(FooAttribute)).OrHave(typeof(BarAttribute));
+					}
+
+					await That(Act).Throws<FailException>()
+						.WithMessage("""
+						             Expected that types
+						             all have ThatTypes.Have.FooAttribute or ThatTypes.Have.BarAttribute,
+						             but none of 1 did
+
+						             Not matching items:
+						             [
+						               ThatTypes.Have.BazClass
+						             ]
+
+						             Collection:
+						             [
+						               ThatTypes.Have.BazClass
+						             ]
+						             """);
+				}
+
+				[Test]
+				public async Task WithType_WhenTypeHasSecondAttribute_ShouldSucceed()
+				{
+					List<Type> types = [typeof(BarClass),];
+
+					async Task Act()
+					{
+						await That(types).Have<FooAttribute>().OrHave(typeof(BarAttribute));
+					}
+
+					await That(Act).DoesNotThrow();
+				}
+
+				[Test]
+				public async Task WithType_WithDirectly_ShouldWorkCorrectly()
+				{
+					List<Type> types = [typeof(FooChildClass),];
+
+					async Task Act()
+					{
+						await That(types).Have<BazAttribute>().OrHave(typeof(FooAttribute)).Directly();
+					}
+
+					await That(Act).Throws<FailException>()
+						.WithMessage("""
+						             Expected that types
+						             all have direct ThatTypes.Have.BazAttribute or direct ThatTypes.Have.FooAttribute,
+						             but none of 1 did
+
+						             Not matching items:
+						             [
+						               ThatTypes.Have.FooChildClass
+						             ]
+
+						             Collection:
+						             [
+						               ThatTypes.Have.FooChildClass
+						             ]
+						             """)
+						.Because("the FooAttribute is only inherited from the base class");
+				}
+
+				[Test]
+				public async Task WithType_WithInheritance_ShouldWorkCorrectly()
+				{
+					List<Type> types = [typeof(FooChildClass),];
+
+					async Task Act()
+					{
+						await That(types).Have<BazAttribute>().OrHave(typeof(FooAttribute));
+					}
+
+					await That(Act).DoesNotThrow();
+				}
+			}
 		}
 
 		public sealed class NegatedTests

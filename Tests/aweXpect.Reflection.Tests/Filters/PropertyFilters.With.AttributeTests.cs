@@ -88,6 +88,72 @@ public sealed partial class PropertyFilters
 					.Because("an exception of the predicate must fail the expectation instead of aborting the evaluation");
 			}
 
+			[Test]
+			public async Task WithType_ShouldFilterForPropertiesWithAttribute()
+			{
+				Filtered.Properties properties = In.AssemblyContaining<AssemblyFilters>()
+					.Properties().With(typeof(BarAttribute));
+
+				await That(properties).IsEqualTo([
+					typeof(Dummy).GetProperty(nameof(Dummy.MyBarProperty))!,
+					typeof(DummyChild).GetProperty(nameof(DummyChild.MyBarProperty))!,
+				]).InAnyOrder();
+				await That(properties.GetDescription())
+					.IsEqualTo("properties with PropertyFilters.With.BarAttribute")
+					.AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Properties().With(typeof(string));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The type must be an attribute, but it was string.");
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNull_ShouldThrowArgumentNullException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Properties().With(null!);
+				}
+
+				await That(Act).Throws<ArgumentNullException>()
+					.WithParamName("attributeType").And
+					.WithMessage("The 'attributeType' cannot be null.").AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsOpenGeneric_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Properties().With(typeof(GenericAttribute<>));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The attribute type must be closed, but it was the open generic type PropertyFilters.With.GenericAttribute<>.")
+					.Because("no attribute instance is of an open generic type, so the filter would never match");
+			}
+
+			[Test]
+			public async Task WithType_WhenDirectly_ShouldFilterForPropertiesWithAttributeDirectlySet()
+			{
+				Filtered.Properties properties = In.AssemblyContaining<AssemblyFilters>()
+					.Properties().With(typeof(BarAttribute)).Directly();
+
+				await That(properties).HasSingle().Which
+					.IsEqualTo(typeof(Dummy).GetProperty(nameof(Dummy.MyBarProperty)));
+				await That(properties.GetDescription())
+					.IsEqualTo("properties with direct PropertyFilters.With.BarAttribute")
+					.AsPrefix();
+			}
+
 			public static IEnumerable<Func<(int, PropertyInfo?[])>> GetFooValues()
 				=> new List<Func<(int, PropertyInfo?[])>>
 				{
@@ -169,6 +235,73 @@ public sealed partial class PropertyFilters
 					.AsPrefix();
 			}
 
+			[Test]
+			public async Task WithType_ShouldFilterForPropertiesWithEitherAttribute()
+			{
+				Filtered.Properties properties = In.AssemblyContaining<AssemblyFilters>()
+					.Properties().With(typeof(BarAttribute)).OrWith(typeof(FooAttribute));
+
+				await That(properties).IsEqualTo([
+					typeof(Dummy).GetProperty(nameof(Dummy.MyBarProperty))!,
+					typeof(Dummy).GetProperty(nameof(Dummy.MyFooProperty2))!,
+					typeof(Dummy).GetProperty(nameof(Dummy.MyFooProperty3))!,
+					typeof(DummyChild).GetProperty(nameof(DummyChild.MyBarProperty))!,
+					typeof(DummyChild).GetProperty(nameof(DummyChild.MyFooProperty2))!,
+				]).InAnyOrder();
+				await That(properties.GetDescription())
+					.IsEqualTo(
+						"properties with PropertyFilters.With.BarAttribute or with PropertyFilters.With.FooAttribute")
+					.AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+			{
+				Reflection.PropertyFilters.PropertiesWith withBar = In.AssemblyContaining<AssemblyFilters>()
+					.Properties().With<BarAttribute>();
+
+				void Act()
+				{
+					withBar.OrWith(typeof(string));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The type must be an attribute, but it was string.");
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsOpenGeneric_ShouldThrowArgumentException()
+			{
+				Reflection.PropertyFilters.PropertiesWith withBar = In.AssemblyContaining<AssemblyFilters>()
+					.Properties().With<BarAttribute>();
+
+				void Act()
+				{
+					withBar.OrWith(typeof(GenericAttribute<>));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The attribute type must be closed, but it was the open generic type PropertyFilters.With.GenericAttribute<>.")
+					.Because("no attribute instance is of an open generic type, so the alternative would never match");
+			}
+
+			[Test]
+			public async Task WithType_WhenDirectly_ShouldApplyToAllAttributes()
+			{
+				Filtered.Properties properties = In.AssemblyContaining<AssemblyFilters>()
+					.Properties().With<BarAttribute>().OrWith(typeof(FooAttribute)).Directly();
+
+				await That(properties).IsEqualTo([
+					typeof(Dummy).GetProperty(nameof(Dummy.MyBarProperty))!,
+					typeof(Dummy).GetProperty(nameof(Dummy.MyFooProperty2))!,
+					typeof(Dummy).GetProperty(nameof(Dummy.MyFooProperty3))!,
+				]).InAnyOrder();
+				await That(properties.GetDescription())
+					.IsEqualTo(
+						"properties with direct PropertyFilters.With.BarAttribute or with direct PropertyFilters.With.FooAttribute")
+					.AsPrefix();
+			}
+
 			public static IEnumerable<Func<(int, PropertyInfo?[])>> GetFooValues()
 				=> new List<Func<(int, PropertyInfo?[])>>
 				{
@@ -215,6 +348,12 @@ public sealed partial class PropertyFilters
 		private class FooAttribute : Attribute
 		{
 			public int Value { get; set; }
+		}
+
+		[AttributeUsage(AttributeTargets.Property)]
+		// ReSharper disable once UnusedTypeParameter
+		private class GenericAttribute<T> : Attribute
+		{
 		}
 	}
 }

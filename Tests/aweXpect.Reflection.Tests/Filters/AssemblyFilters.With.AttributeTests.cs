@@ -14,6 +14,10 @@ public sealed partial class AssemblyFilters
 		[AttributeUsage(AttributeTargets.Assembly)]
 		private sealed class NeverAppliedAssemblyAttribute : Attribute;
 
+		[AttributeUsage(AttributeTargets.Assembly)]
+		// ReSharper disable once UnusedTypeParameter
+		private sealed class GenericAttribute<T> : Attribute;
+
 		public sealed class AttributeTests
 		{
 			[Test]
@@ -60,6 +64,66 @@ public sealed partial class AssemblyFilters
 					             """)
 					.Because("an exception of the predicate must fail the expectation instead of aborting the evaluation");
 			}
+
+			[Test]
+			public async Task WithType_ShouldFilterForAssembliesWithAttribute()
+			{
+				Filtered.Assemblies assemblies = In.AllLoadedAssemblies()
+					.With(typeof(AssemblyTitleAttribute));
+
+				await That(assemblies).HasCount().GreaterThanOrEqualTo(2)
+					.And.Contains(typeof(AssemblyFilters).Assembly);
+				await That(assemblies.GetDescription())
+					.IsEqualTo("in all loaded assemblies with AssemblyTitleAttribute")
+					.AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeIsNeverApplied_ShouldKeepNoAssembly()
+			{
+				Filtered.Assemblies assemblies = In.AllLoadedAssemblies()
+					.With(typeof(NeverAppliedAssemblyAttribute));
+
+				await That(assemblies).IsEmpty();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AllLoadedAssemblies().With(typeof(string));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The type must be an attribute, but it was string.");
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNull_ShouldThrowArgumentNullException()
+			{
+				void Act()
+				{
+					In.AllLoadedAssemblies().With(null!);
+				}
+
+				await That(Act).Throws<ArgumentNullException>()
+					.WithParamName("attributeType").And
+					.WithMessage("The 'attributeType' cannot be null.").AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsOpenGeneric_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AllLoadedAssemblies().With(typeof(GenericAttribute<>));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The attribute type must be closed, but it was the open generic type AssemblyFilters.With.GenericAttribute<>.")
+					.Because("no attribute instance is of an open generic type, so the filter would never match");
+			}
 		}
 
 		public sealed class OrWithAttributeTests
@@ -102,6 +166,53 @@ public sealed partial class AssemblyFilters
 				await That(assemblies.GetDescription())
 					.IsEqualTo(
 						"in all loaded assemblies with AssemblyTitleAttribute matching attribute => attribute.Title == \"aweXpect.Reflection.Tests\" or with AssemblyTitleAttribute matching attribute => attribute.Title == \"aweXpect.Reflection\"");
+			}
+
+			[Test]
+			public async Task WithType_ShouldFilterForAssembliesWithEitherAttribute()
+			{
+				Filtered.Assemblies assemblies = In.AllLoadedAssemblies()
+					.With(typeof(NeverAppliedAssemblyAttribute))
+					.OrWith(typeof(AssemblyTitleAttribute));
+
+				await That(assemblies).HasCount().GreaterThanOrEqualTo(2)
+					.And.Contains(typeof(AssemblyFilters).Assembly)
+					.Because("an assembly with only the alternative attribute is kept");
+				await That(assemblies.GetDescription())
+					.IsEqualTo(
+						"in all loaded assemblies with AssemblyFilters.With.NeverAppliedAssemblyAttribute or with AssemblyTitleAttribute")
+					.AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+			{
+				Reflection.AssemblyFilters.AssembliesWith withTitle = In.AllLoadedAssemblies()
+					.With<AssemblyTitleAttribute>();
+
+				void Act()
+				{
+					withTitle.OrWith(typeof(string));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The type must be an attribute, but it was string.");
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsOpenGeneric_ShouldThrowArgumentException()
+			{
+				Reflection.AssemblyFilters.AssembliesWith withTitle = In.AllLoadedAssemblies()
+					.With<AssemblyTitleAttribute>();
+
+				void Act()
+				{
+					withTitle.OrWith(typeof(GenericAttribute<>));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The attribute type must be closed, but it was the open generic type AssemblyFilters.With.GenericAttribute<>.")
+					.Because("no attribute instance is of an open generic type, so the alternative would never match");
 			}
 		}
 	}
