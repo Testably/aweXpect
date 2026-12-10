@@ -89,8 +89,10 @@ public sealed partial class EventFilters
 			[Test]
 			public async Task WithType_ShouldFilterForEventsWithAttribute()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Events events = In.AssemblyContaining<AssemblyFilters>()
-					.Events().With(typeof(BarAttribute));
+					.Events().With(attributeType);
 
 				await That(events).IsEqualTo([
 					typeof(Dummy).GetEvent(nameof(Dummy.MyBarEvent))!,
@@ -141,8 +143,10 @@ public sealed partial class EventFilters
 			[Test]
 			public async Task WithType_WhenDirectly_ShouldFilterForEventsWithAttributeDirectlySet()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Events events = In.AssemblyContaining<AssemblyFilters>()
-					.Events().With(typeof(BarAttribute)).Directly();
+					.Events().With(attributeType).Directly();
 
 				await That(events).HasSingle().Which.IsEqualTo(typeof(Dummy).GetEvent(nameof(Dummy.MyBarEvent)));
 				await That(events.GetDescription())
@@ -231,8 +235,11 @@ public sealed partial class EventFilters
 			[Test]
 			public async Task WithType_ShouldFilterForEventsWithEitherAttribute()
 			{
+				Type barAttributeType = typeof(BarAttribute);
+				Type fooAttributeType = typeof(FooAttribute);
+
 				Filtered.Events events = In.AssemblyContaining<AssemblyFilters>()
-					.Events().With(typeof(BarAttribute)).OrWith(typeof(FooAttribute));
+					.Events().With(barAttributeType).OrWith(fooAttributeType);
 
 				await That(events).IsEqualTo([
 					typeof(Dummy).GetEvent(nameof(Dummy.MyBarEvent))!,
@@ -279,8 +286,10 @@ public sealed partial class EventFilters
 			[Test]
 			public async Task WithType_WhenDirectly_ShouldApplyToAllAttributes()
 			{
+				Type attributeType = typeof(FooAttribute);
+
 				Filtered.Events events = In.AssemblyContaining<AssemblyFilters>()
-					.Events().With<BarAttribute>().OrWith(typeof(FooAttribute)).Directly();
+					.Events().With<BarAttribute>().OrWith(attributeType).Directly();
 
 				await That(events).IsEqualTo([
 					typeof(Dummy).GetEvent(nameof(Dummy.MyBarEvent))!,

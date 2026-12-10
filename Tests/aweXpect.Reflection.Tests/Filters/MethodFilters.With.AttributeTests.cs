@@ -90,8 +90,10 @@ public sealed partial class MethodFilters
 			[Test]
 			public async Task WithType_ShouldFilterForMethodsWithAttribute()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Methods methods = In.AssemblyContaining<AssemblyFilters>()
-					.Methods().With(typeof(BarAttribute));
+					.Methods().With(attributeType);
 
 				await That(methods).IsEqualTo([
 					typeof(Dummy).GetMethod(nameof(Dummy.MyBarMethod))!,
@@ -143,8 +145,10 @@ public sealed partial class MethodFilters
 			[Test]
 			public async Task WithType_WhenDirectly_ShouldFilterForMethodsWithAttributeDirectlySet()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Methods methods = In.AssemblyContaining<AssemblyFilters>()
-					.Methods().With(typeof(BarAttribute)).Directly();
+					.Methods().With(attributeType).Directly();
 
 				await That(methods).HasSingle().Which.IsEqualTo(typeof(Dummy).GetMethod(nameof(Dummy.MyBarMethod)));
 				await That(methods.GetDescription())
@@ -236,8 +240,11 @@ public sealed partial class MethodFilters
 			[Test]
 			public async Task WithType_ShouldFilterForMethodsWithEitherAttribute()
 			{
+				Type barAttributeType = typeof(BarAttribute);
+				Type fooAttributeType = typeof(FooAttribute);
+
 				Filtered.Methods methods = In.AssemblyContaining<AssemblyFilters>()
-					.Methods().With(typeof(BarAttribute)).OrWith(typeof(FooAttribute));
+					.Methods().With(barAttributeType).OrWith(fooAttributeType);
 
 				await That(methods).IsEqualTo([
 					typeof(Dummy).GetMethod(nameof(Dummy.MyBarMethod))!,
@@ -286,8 +293,10 @@ public sealed partial class MethodFilters
 			[Test]
 			public async Task WithType_WhenDirectly_ShouldApplyToAllAttributes()
 			{
+				Type attributeType = typeof(FooAttribute);
+
 				Filtered.Methods methods = In.AssemblyContaining<AssemblyFilters>()
-					.Methods().With<BarAttribute>().OrWith(typeof(FooAttribute)).Directly();
+					.Methods().With<BarAttribute>().OrWith(attributeType).Directly();
 
 				await That(methods).IsEqualTo([
 					typeof(Dummy).GetMethod(nameof(Dummy.MyBarMethod))!,

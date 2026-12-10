@@ -92,8 +92,10 @@ public sealed partial class AssemblyFilters
 			[Test]
 			public async Task WithType_ShouldFilterForAssembliesWithoutAttribute()
 			{
+				Type attributeType = typeof(AssemblyTitleAttribute);
+
 				Filtered.Assemblies assemblies = In.AllLoadedAssemblies()
-					.Without(typeof(AssemblyTitleAttribute));
+					.Without(attributeType);
 
 				await That(assemblies).DoesNotContain(typeof(AssemblyFilters).Assembly);
 				await That(assemblies.GetDescription())
@@ -103,8 +105,10 @@ public sealed partial class AssemblyFilters
 			[Test]
 			public async Task WithType_WhenAttributeIsNeverApplied_ShouldKeepAllAssemblies()
 			{
+				Type attributeType = typeof(NeverAppliedAssemblyAttribute);
+
 				Filtered.Assemblies assemblies = In.AllLoadedAssemblies()
-					.Without(typeof(NeverAppliedAssemblyAttribute));
+					.Without(attributeType);
 
 				await That(assemblies).Contains(typeof(AssemblyFilters).Assembly);
 				await That(assemblies.GetDescription())

@@ -107,8 +107,10 @@ public sealed partial class EventFilters
 			[Test]
 			public async Task WithType_ShouldFilterForEventsWithoutAttribute()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Events events = In.AssemblyContaining<AssemblyFilters>()
-					.Events().Without(typeof(BarAttribute));
+					.Events().Without(attributeType);
 
 				await That(events).IsNotEmpty()
 					.And.Contains(typeof(Dummy).GetEvent(nameof(Dummy.PlainEvent)))
@@ -159,8 +161,10 @@ public sealed partial class EventFilters
 			[Test]
 			public async Task WithType_WhenDirectly_ShouldFilterForEventsWithoutAttributeDirectlySet()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Events events = In.AssemblyContaining<AssemblyFilters>()
-					.Events().Without(typeof(BarAttribute)).Directly();
+					.Events().Without(attributeType).Directly();
 
 				await That(events)
 					.Contains(typeof(DummyChild).GetEvent(nameof(DummyChild.MyBarEvent)))

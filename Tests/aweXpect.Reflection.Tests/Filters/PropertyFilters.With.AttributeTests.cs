@@ -91,8 +91,10 @@ public sealed partial class PropertyFilters
 			[Test]
 			public async Task WithType_ShouldFilterForPropertiesWithAttribute()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Properties properties = In.AssemblyContaining<AssemblyFilters>()
-					.Properties().With(typeof(BarAttribute));
+					.Properties().With(attributeType);
 
 				await That(properties).IsEqualTo([
 					typeof(Dummy).GetProperty(nameof(Dummy.MyBarProperty))!,
@@ -144,8 +146,10 @@ public sealed partial class PropertyFilters
 			[Test]
 			public async Task WithType_WhenDirectly_ShouldFilterForPropertiesWithAttributeDirectlySet()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Properties properties = In.AssemblyContaining<AssemblyFilters>()
-					.Properties().With(typeof(BarAttribute)).Directly();
+					.Properties().With(attributeType).Directly();
 
 				await That(properties).HasSingle().Which
 					.IsEqualTo(typeof(Dummy).GetProperty(nameof(Dummy.MyBarProperty)));
@@ -238,8 +242,11 @@ public sealed partial class PropertyFilters
 			[Test]
 			public async Task WithType_ShouldFilterForPropertiesWithEitherAttribute()
 			{
+				Type barAttributeType = typeof(BarAttribute);
+				Type fooAttributeType = typeof(FooAttribute);
+
 				Filtered.Properties properties = In.AssemblyContaining<AssemblyFilters>()
-					.Properties().With(typeof(BarAttribute)).OrWith(typeof(FooAttribute));
+					.Properties().With(barAttributeType).OrWith(fooAttributeType);
 
 				await That(properties).IsEqualTo([
 					typeof(Dummy).GetProperty(nameof(Dummy.MyBarProperty))!,
@@ -288,8 +295,10 @@ public sealed partial class PropertyFilters
 			[Test]
 			public async Task WithType_WhenDirectly_ShouldApplyToAllAttributes()
 			{
+				Type attributeType = typeof(FooAttribute);
+
 				Filtered.Properties properties = In.AssemblyContaining<AssemblyFilters>()
-					.Properties().With<BarAttribute>().OrWith(typeof(FooAttribute)).Directly();
+					.Properties().With<BarAttribute>().OrWith(attributeType).Directly();
 
 				await That(properties).IsEqualTo([
 					typeof(Dummy).GetProperty(nameof(Dummy.MyBarProperty))!,

@@ -63,8 +63,10 @@ public sealed partial class FieldFilters
 			[Test]
 			public async Task WithType_ShouldFilterForFieldsWithAttribute()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Fields fields = In.AssemblyContaining<AssemblyFilters>()
-					.Fields().With(typeof(BarAttribute));
+					.Fields().With(attributeType);
 
 				await That(fields).IsEqualTo([
 					typeof(Dummy).GetField(nameof(Dummy.MyBarField))!,
@@ -161,8 +163,11 @@ public sealed partial class FieldFilters
 			[Test]
 			public async Task WithType_ShouldFilterForFieldsWithEitherAttribute()
 			{
+				Type barAttributeType = typeof(BarAttribute);
+				Type fooAttributeType = typeof(FooAttribute);
+
 				Filtered.Fields fields = In.AssemblyContaining<AssemblyFilters>()
-					.Fields().With(typeof(BarAttribute)).OrWith(typeof(FooAttribute));
+					.Fields().With(barAttributeType).OrWith(fooAttributeType);
 
 				await That(fields).IsEqualTo([
 					typeof(Dummy).GetField(nameof(Dummy.MyBarField))!,

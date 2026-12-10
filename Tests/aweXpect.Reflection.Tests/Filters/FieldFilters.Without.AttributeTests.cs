@@ -77,8 +77,10 @@ public sealed partial class FieldFilters
 			[Test]
 			public async Task WithType_ShouldFilterForFieldsWithoutAttribute()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Fields fields = In.AssemblyContaining<AssemblyFilters>()
-					.Fields().Without(typeof(BarAttribute));
+					.Fields().Without(attributeType);
 
 				await That(fields).IsNotEmpty()
 					.And.Contains(typeof(Dummy).GetField(nameof(Dummy.PlainField)))

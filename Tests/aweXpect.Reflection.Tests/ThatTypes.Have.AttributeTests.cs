@@ -421,11 +421,14 @@ public sealed partial class ThatTypes
 				[Test]
 				public async Task WithType_WhenTypeHasNeitherAttribute_ShouldFail()
 				{
+					Type fooAttributeType = typeof(FooAttribute);
+					Type barAttributeType = typeof(BarAttribute);
+
 					List<Type> types = [typeof(BazClass),];
 
 					async Task Act()
 					{
-						await That(types).Have(typeof(FooAttribute)).OrHave(typeof(BarAttribute));
+						await That(types).Have(fooAttributeType).OrHave(barAttributeType);
 					}
 
 					await That(Act).Throws<FailException>()
@@ -449,11 +452,13 @@ public sealed partial class ThatTypes
 				[Test]
 				public async Task WithType_WhenTypeHasSecondAttribute_ShouldSucceed()
 				{
+					Type attributeType = typeof(BarAttribute);
+
 					List<Type> types = [typeof(BarClass),];
 
 					async Task Act()
 					{
-						await That(types).Have<FooAttribute>().OrHave(typeof(BarAttribute));
+						await That(types).Have<FooAttribute>().OrHave(attributeType);
 					}
 
 					await That(Act).DoesNotThrow();
@@ -462,11 +467,13 @@ public sealed partial class ThatTypes
 				[Test]
 				public async Task WithType_WithDirectly_ShouldWorkCorrectly()
 				{
+					Type attributeType = typeof(FooAttribute);
+
 					List<Type> types = [typeof(FooChildClass),];
 
 					async Task Act()
 					{
-						await That(types).Have<BazAttribute>().OrHave(typeof(FooAttribute)).Directly();
+						await That(types).Have<BazAttribute>().OrHave(attributeType).Directly();
 					}
 
 					await That(Act).Throws<FailException>()
@@ -491,11 +498,13 @@ public sealed partial class ThatTypes
 				[Test]
 				public async Task WithType_WithInheritance_ShouldWorkCorrectly()
 				{
+					Type attributeType = typeof(FooAttribute);
+
 					List<Type> types = [typeof(FooChildClass),];
 
 					async Task Act()
 					{
-						await That(types).Have<BazAttribute>().OrHave(typeof(FooAttribute));
+						await That(types).Have<BazAttribute>().OrHave(attributeType);
 					}
 
 					await That(Act).DoesNotThrow();

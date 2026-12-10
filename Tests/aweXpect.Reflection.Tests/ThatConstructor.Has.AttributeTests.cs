@@ -246,11 +246,14 @@ public sealed partial class ThatConstructor
 				[Test]
 				public async Task WithType_WhenConstructorHasNeitherAttribute_ShouldFail()
 				{
+					Type fooAttributeType = typeof(FooAttribute);
+					Type barAttributeType = typeof(BarAttribute);
+
 					ConstructorInfo subject = typeof(TestClass).GetConstructor(Type.EmptyTypes)!;
 
 					async Task Act()
 					{
-						await That(subject).Has(typeof(FooAttribute)).OrHas(typeof(BarAttribute));
+						await That(subject).Has(fooAttributeType).OrHas(barAttributeType);
 					}
 
 					await That(Act).Throws<FailException>()
@@ -264,11 +267,13 @@ public sealed partial class ThatConstructor
 				[Test]
 				public async Task WithType_WhenConstructorHasSecondAttribute_ShouldSucceed()
 				{
+					Type attributeType = typeof(BarAttribute);
+
 					ConstructorInfo subject = typeof(TestClass).GetConstructor([typeof(string),])!;
 
 					async Task Act()
 					{
-						await That(subject).Has<FooAttribute>().OrHas(typeof(BarAttribute));
+						await That(subject).Has<FooAttribute>().OrHas(attributeType);
 					}
 
 					await That(Act).DoesNotThrow();

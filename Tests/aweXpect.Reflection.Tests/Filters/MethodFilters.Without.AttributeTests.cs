@@ -121,8 +121,10 @@ public sealed partial class MethodFilters
 			[Test]
 			public async Task WithType_ShouldFilterForMethodsWithoutAttribute()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Methods methods = In.AssemblyContaining<AssemblyFilters>()
-					.Methods().Without(typeof(BarAttribute));
+					.Methods().Without(attributeType);
 
 				await That(methods).IsNotEmpty()
 					.And.Contains(typeof(Dummy).GetMethod(nameof(Dummy.PlainMethod)))
@@ -173,8 +175,10 @@ public sealed partial class MethodFilters
 			[Test]
 			public async Task WithType_WhenDirectly_ShouldFilterForMethodsWithoutAttributeDirectlySet()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Methods methods = In.AssemblyContaining<AssemblyFilters>()
-					.Methods().Without(typeof(BarAttribute)).Directly();
+					.Methods().Without(attributeType).Directly();
 
 				await That(methods)
 					.Contains(typeof(DummyChild).GetMethod(nameof(DummyChild.MyBarMethod)))

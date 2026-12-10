@@ -100,8 +100,10 @@ public sealed partial class TypeFilters
 			[Test]
 			public async Task WithType_ShouldFilterForTypesWithoutAttribute()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Types types = In.AssemblyContaining<AssemblyFilters>()
-					.Types().Without(typeof(BarAttribute));
+					.Types().Without(attributeType);
 
 				await That(types).All().Satisfy(t => !Attribute.IsDefined(t!, typeof(BarAttribute), true))
 					.And.IsNotEmpty();
@@ -151,8 +153,10 @@ public sealed partial class TypeFilters
 			[Test]
 			public async Task WithType_WhenDirectly_ShouldFilterForTypesWithoutAttributeDirectlySet()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Types types = In.AssemblyContaining<AssemblyFilters>()
-					.Types().Without(typeof(BarAttribute)).Directly();
+					.Types().Without(attributeType).Directly();
 
 				await That(types).DoesNotContain(typeof(BarClass)).And.Contains(typeof(BarChildClass));
 				await That(types.GetDescription())

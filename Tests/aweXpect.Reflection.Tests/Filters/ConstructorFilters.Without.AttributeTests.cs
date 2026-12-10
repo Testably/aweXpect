@@ -78,8 +78,10 @@ public sealed partial class ConstructorFilters
 			[Test]
 			public async Task WithType_ShouldFilterForConstructorsWithoutAttribute()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Constructors constructors = In.AssemblyContaining<AssemblyFilters>()
-					.Constructors().Without(typeof(BarAttribute));
+					.Constructors().Without(attributeType);
 
 				await That(constructors).IsNotEmpty()
 					.And.Contains(typeof(Dummy).GetConstructor(Type.EmptyTypes))

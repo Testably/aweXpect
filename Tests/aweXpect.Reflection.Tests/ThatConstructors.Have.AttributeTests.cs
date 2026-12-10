@@ -440,6 +440,9 @@ public sealed partial class ThatConstructors
 				[Test]
 				public async Task WithType_WhenConstructorsHaveNeitherAttribute_ShouldFail()
 				{
+					Type markerAttributeType = typeof(MarkerAttribute);
+					Type barAttributeType = typeof(BarAttribute);
+
 					IEnumerable<ConstructorInfo> subject = new[]
 					{
 						typeof(TestClass).GetConstructor(Type.EmptyTypes)!,
@@ -447,7 +450,7 @@ public sealed partial class ThatConstructors
 
 					async Task Act()
 					{
-						await That(subject).Have(typeof(MarkerAttribute)).OrHave(typeof(BarAttribute));
+						await That(subject).Have(markerAttributeType).OrHave(barAttributeType);
 					}
 
 					await That(Act).Throws<FailException>()
@@ -471,6 +474,8 @@ public sealed partial class ThatConstructors
 				[Test]
 				public async Task WithType_WhenConstructorsHaveSecondAttribute_ShouldSucceed()
 				{
+					Type attributeType = typeof(BarAttribute);
+
 					IEnumerable<ConstructorInfo> subject = new[]
 					{
 						typeof(TestClass).GetConstructor([typeof(double),])!,
@@ -479,7 +484,7 @@ public sealed partial class ThatConstructors
 
 					async Task Act()
 					{
-						await That(subject).Have<MarkerAttribute>().OrHave(typeof(BarAttribute));
+						await That(subject).Have<MarkerAttribute>().OrHave(attributeType);
 					}
 
 					await That(Act).DoesNotThrow();

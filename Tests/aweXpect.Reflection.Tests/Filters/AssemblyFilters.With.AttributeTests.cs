@@ -68,8 +68,10 @@ public sealed partial class AssemblyFilters
 			[Test]
 			public async Task WithType_ShouldFilterForAssembliesWithAttribute()
 			{
+				Type attributeType = typeof(AssemblyTitleAttribute);
+
 				Filtered.Assemblies assemblies = In.AllLoadedAssemblies()
-					.With(typeof(AssemblyTitleAttribute));
+					.With(attributeType);
 
 				await That(assemblies).HasCount().GreaterThanOrEqualTo(2)
 					.And.Contains(typeof(AssemblyFilters).Assembly);
@@ -81,8 +83,10 @@ public sealed partial class AssemblyFilters
 			[Test]
 			public async Task WithType_WhenAttributeIsNeverApplied_ShouldKeepNoAssembly()
 			{
+				Type attributeType = typeof(NeverAppliedAssemblyAttribute);
+
 				Filtered.Assemblies assemblies = In.AllLoadedAssemblies()
-					.With(typeof(NeverAppliedAssemblyAttribute));
+					.With(attributeType);
 
 				await That(assemblies).IsEmpty();
 			}
@@ -171,9 +175,12 @@ public sealed partial class AssemblyFilters
 			[Test]
 			public async Task WithType_ShouldFilterForAssembliesWithEitherAttribute()
 			{
+				Type neverAppliedAssemblyAttributeType = typeof(NeverAppliedAssemblyAttribute);
+				Type assemblyTitleAttributeType = typeof(AssemblyTitleAttribute);
+
 				Filtered.Assemblies assemblies = In.AllLoadedAssemblies()
-					.With(typeof(NeverAppliedAssemblyAttribute))
-					.OrWith(typeof(AssemblyTitleAttribute));
+					.With(neverAppliedAssemblyAttributeType)
+					.OrWith(assemblyTitleAttributeType);
 
 				await That(assemblies).HasCount().GreaterThanOrEqualTo(2)
 					.And.Contains(typeof(AssemblyFilters).Assembly)

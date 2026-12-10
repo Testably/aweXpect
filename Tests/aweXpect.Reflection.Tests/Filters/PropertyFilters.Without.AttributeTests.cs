@@ -107,8 +107,10 @@ public sealed partial class PropertyFilters
 			[Test]
 			public async Task WithType_ShouldFilterForPropertiesWithoutAttribute()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Properties properties = In.AssemblyContaining<AssemblyFilters>()
-					.Properties().Without(typeof(BarAttribute));
+					.Properties().Without(attributeType);
 
 				await That(properties).IsNotEmpty()
 					.And.Contains(typeof(Dummy).GetProperty(nameof(Dummy.PlainProperty)))
@@ -159,8 +161,10 @@ public sealed partial class PropertyFilters
 			[Test]
 			public async Task WithType_WhenDirectly_ShouldFilterForPropertiesWithoutAttributeDirectlySet()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Properties properties = In.AssemblyContaining<AssemblyFilters>()
-					.Properties().Without(typeof(BarAttribute)).Directly();
+					.Properties().Without(attributeType).Directly();
 
 				await That(properties)
 					.Contains(typeof(DummyChild).GetProperty(nameof(DummyChild.MyBarProperty)))

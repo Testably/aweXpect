@@ -63,8 +63,10 @@ public sealed partial class ConstructorFilters
 			[Test]
 			public async Task WithType_ShouldFilterForConstructorsWithAttribute()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Constructors constructors = In.AssemblyContaining<AssemblyFilters>()
-					.Constructors().With(typeof(BarAttribute));
+					.Constructors().With(attributeType);
 
 				await That(constructors).IsEqualTo([
 					typeof(Dummy).GetConstructor([])!,
@@ -161,8 +163,11 @@ public sealed partial class ConstructorFilters
 			[Test]
 			public async Task WithType_ShouldFilterForConstructorsWithEitherAttribute()
 			{
+				Type barAttributeType = typeof(BarAttribute);
+				Type fooAttributeType = typeof(FooAttribute);
+
 				Filtered.Constructors constructors = In.AssemblyContaining<AssemblyFilters>()
-					.Constructors().With(typeof(BarAttribute)).OrWith(typeof(FooAttribute));
+					.Constructors().With(barAttributeType).OrWith(fooAttributeType);
 
 				await That(constructors).IsEqualTo([
 					typeof(Dummy).GetConstructor([])!,

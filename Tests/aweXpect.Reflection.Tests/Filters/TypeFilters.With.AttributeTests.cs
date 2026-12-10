@@ -83,8 +83,10 @@ public sealed partial class TypeFilters
 			[Test]
 			public async Task WithType_ShouldFilterForTypesWithAttribute()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Types types = In.AssemblyContaining<AssemblyFilters>()
-					.Types().With(typeof(BarAttribute));
+					.Types().With(attributeType);
 
 				await That(types).IsEqualTo([typeof(BarClass), typeof(BarChildClass),]).InAnyOrder();
 				await That(types.GetDescription())
@@ -132,8 +134,10 @@ public sealed partial class TypeFilters
 			[Test]
 			public async Task WithType_WhenDirectly_ShouldFilterForTypesWithAttributeDirectlySet()
 			{
+				Type attributeType = typeof(BarAttribute);
+
 				Filtered.Types types = In.AssemblyContaining<AssemblyFilters>()
-					.Types().With(typeof(BarAttribute)).Directly();
+					.Types().With(attributeType).Directly();
 
 				await That(types).HasSingle().Which.IsEqualTo(typeof(BarClass));
 				await That(types.GetDescription())
@@ -245,8 +249,11 @@ public sealed partial class TypeFilters
 			[Test]
 			public async Task WithType_ShouldFilterForTypesWithEitherAttribute()
 			{
+				Type barAttributeType = typeof(BarAttribute);
+				Type fooAttributeType = typeof(FooAttribute);
+
 				Filtered.Types types = In.AssemblyContaining<AssemblyFilters>()
-					.Types().With(typeof(BarAttribute)).OrWith(typeof(FooAttribute));
+					.Types().With(barAttributeType).OrWith(fooAttributeType);
 
 				await That(types).IsEqualTo([
 					typeof(BarClass), typeof(BarChildClass), typeof(FooClass2), typeof(FooClass3),
@@ -292,8 +299,10 @@ public sealed partial class TypeFilters
 			[Test]
 			public async Task WithType_WhenDirectly_ShouldApplyToAllAttributes()
 			{
+				Type attributeType = typeof(FooAttribute);
+
 				Filtered.Types types = In.AssemblyContaining<AssemblyFilters>()
-					.Types().With<BarAttribute>().OrWith(typeof(FooAttribute)).Directly();
+					.Types().With<BarAttribute>().OrWith(attributeType).Directly();
 
 				await That(types).IsEqualTo([
 					typeof(BarClass), typeof(FooClass2), typeof(FooClass3),
