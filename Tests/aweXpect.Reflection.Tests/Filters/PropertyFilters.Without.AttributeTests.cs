@@ -104,10 +104,85 @@ public sealed partial class PropertyFilters
 					.Because("an exception of the predicate must fail the expectation instead of aborting the evaluation");
 			}
 
+			[Test]
+			public async Task WithType_ShouldFilterForPropertiesWithoutAttribute()
+			{
+				Type attributeType = typeof(BarAttribute);
+
+				Filtered.Properties properties = In.AssemblyContaining<AssemblyFilters>()
+					.Properties().Without(attributeType);
+
+				await That(properties).IsNotEmpty()
+					.And.Contains(typeof(Dummy).GetProperty(nameof(Dummy.PlainProperty)))
+					.And.DoesNotContain(typeof(Dummy).GetProperty(nameof(Dummy.MyBarProperty)))
+					.And.DoesNotContain(typeof(DummyChild).GetProperty(nameof(DummyChild.MyBarProperty)));
+				await That(properties.GetDescription())
+					.IsEqualTo("properties without PropertyFilters.Without.AttributeTests.BarAttribute").AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Properties().Without(typeof(string));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The type must be an attribute, but it was string.");
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNull_ShouldThrowArgumentNullException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Properties().Without(null!);
+				}
+
+				await That(Act).Throws<ArgumentNullException>()
+					.WithParamName("attributeType").And
+					.WithMessage("The 'attributeType' cannot be null.").AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsOpenGeneric_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Properties().Without(typeof(GenericAttribute<>));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The attribute type must be closed, but it was the open generic type PropertyFilters.Without.AttributeTests.GenericAttribute<>.")
+					.Because("no attribute instance is of an open generic type, so the filter would keep every property");
+			}
+
+			[Test]
+			public async Task WithType_WhenDirectly_ShouldFilterForPropertiesWithoutAttributeDirectlySet()
+			{
+				Type attributeType = typeof(BarAttribute);
+
+				Filtered.Properties properties = In.AssemblyContaining<AssemblyFilters>()
+					.Properties().Without(attributeType).Directly();
+
+				await That(properties)
+					.Contains(typeof(DummyChild).GetProperty(nameof(DummyChild.MyBarProperty)))
+					.And.DoesNotContain(typeof(Dummy).GetProperty(nameof(Dummy.MyBarProperty)));
+				await That(properties.GetDescription())
+					.IsEqualTo("properties without direct PropertyFilters.Without.AttributeTests.BarAttribute").AsPrefix();
+			}
+
 			[AttributeUsage(AttributeTargets.Property)]
 			private class BarAttribute : Attribute
 			{
 				public int Value { get; set; }
+			}
+
+			[AttributeUsage(AttributeTargets.Property)]
+			// ReSharper disable once UnusedTypeParameter
+			private class GenericAttribute<T> : Attribute
+			{
 			}
 
 			[AttributeUsage(AttributeTargets.Property, AllowMultiple = true)]

@@ -24,6 +24,22 @@ public static partial class EventFilters
 			directly => $"with {(directly ? DirectText : "")}{Formatter.Format(typeof(TAttribute))} "));
 
 	/// <summary>
+	///     Filter for events with attribute of type <paramref name="attributeType" />.
+	/// </summary>
+	/// <remarks>
+	///     Attributes inherited from a base type or an overridden member are considered as well; restrict the filter to the
+	///     attributes declared directly on the event with <see cref="EventsWith.Directly" />.
+	/// </remarks>
+	/// <exception cref="ArgumentException">Thrown if <paramref name="attributeType" /> is no attribute or an open generic type.</exception>
+	public static EventsWith With(this Filtered.Events @this, Type attributeType)
+	{
+		ThrowHelper.ThrowIfNoClosedAttributeType(attributeType);
+		return new EventsWith(@this, new AttributeFilter<EventInfo>(
+			(eventInfo, inherit) => eventInfo.HasAttribute(attributeType, inherit: inherit),
+			directly => $"with {(directly ? DirectText : "")}{Formatter.Format(attributeType)} "));
+	}
+
+	/// <summary>
 	///     Filter for events with attribute of type <typeparamref name="TAttribute" /> that
 	///     matches the <paramref name="predicate" />.
 	/// </summary>
@@ -63,6 +79,18 @@ public static partial class EventFilters
 			=> new(_source, _filter.Or(
 				(eventInfo, inherit) => eventInfo.HasAttribute<TAttribute>(inherit: inherit),
 				directly => $"or with {(directly ? DirectText : "")}{Formatter.Format(typeof(TAttribute))} "));
+
+		/// <summary>
+		///     Allow an alternative attribute of type <paramref name="attributeType" />.
+		/// </summary>
+		/// <exception cref="ArgumentException">Thrown if <paramref name="attributeType" /> is no attribute or an open generic type.</exception>
+		public EventsWith OrWith(Type attributeType)
+		{
+			ThrowHelper.ThrowIfNoClosedAttributeType(attributeType);
+			return new EventsWith(_source, _filter.Or(
+				(eventInfo, inherit) => eventInfo.HasAttribute(attributeType, inherit: inherit),
+				directly => $"or with {(directly ? DirectText : "")}{Formatter.Format(attributeType)} "));
+		}
 
 		/// <summary>
 		///     Allow an alternative attribute of type <typeparamref name="TAttribute" /> that

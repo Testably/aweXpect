@@ -3271,16 +3271,19 @@ namespace aweXpect.Reflection
         public static aweXpect.Reflection.Collections.Filtered.Assemblies.StringEqualityResult WhichDoNotDependOn(this aweXpect.Reflection.Collections.Filtered.Assemblies @this, string unexpected) { }
         public static aweXpect.Reflection.Collections.Filtered.Assemblies.StringEqualityResult WhichDoNotTarget(this aweXpect.Reflection.Collections.Filtered.Assemblies @this, string unexpected) { }
         public static aweXpect.Reflection.Collections.Filtered.Assemblies.StringEqualityResult WhichTarget(this aweXpect.Reflection.Collections.Filtered.Assemblies @this, string expected) { }
+        public static aweXpect.Reflection.AssemblyFilters.AssembliesWith With(this aweXpect.Reflection.Collections.Filtered.Assemblies @this, System.Type attributeType) { }
         public static aweXpect.Reflection.AssemblyFilters.AssembliesWith With<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Assemblies @this) where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.AssemblyFilters.AssembliesWith With<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Assemblies @this, System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.Collections.Filtered.Assemblies.StringEqualityResult WithName(this aweXpect.Reflection.Collections.Filtered.Assemblies @this, string expected) { }
         public static aweXpect.Reflection.AssemblyFilters.AssembliesWithVersion WithVersion(this aweXpect.Reflection.Collections.Filtered.Assemblies @this) { }
         public static aweXpect.Reflection.Collections.Filtered.Assemblies WithVersion(this aweXpect.Reflection.Collections.Filtered.Assemblies @this, System.Func<System.Version, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") { }
+        public static aweXpect.Reflection.Collections.Filtered.Assemblies Without(this aweXpect.Reflection.Collections.Filtered.Assemblies @this, System.Type attributeType) { }
         public static aweXpect.Reflection.Collections.Filtered.Assemblies Without<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Assemblies @this) where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.Collections.Filtered.Assemblies Without<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Assemblies @this, System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.Collections.Filtered.Assemblies.StringEqualityResult WithoutName(this aweXpect.Reflection.Collections.Filtered.Assemblies @this, string unexpected) { }
         public class AssembliesWith : aweXpect.Reflection.Collections.Filtered.Assemblies
         {
+            public aweXpect.Reflection.AssemblyFilters.AssembliesWith OrWith(System.Type attributeType) { }
             public aweXpect.Reflection.AssemblyFilters.AssembliesWith OrWith<TAttribute>() where TAttribute : System.Attribute { }
             public aweXpect.Reflection.AssemblyFilters.AssembliesWith OrWith<TAttribute>(System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         }
@@ -3329,6 +3332,7 @@ namespace aweXpect.Reflection
         public static aweXpect.Reflection.Collections.Filtered.Constructors WhichAreProtectedInternal(this aweXpect.Reflection.Collections.Filtered.Constructors @this) { }
         public static aweXpect.Reflection.Collections.Filtered.Constructors WhichArePublic(this aweXpect.Reflection.Collections.Filtered.Constructors @this) { }
         public static aweXpect.Reflection.Collections.Filtered.Constructors WhichAreStatic(this aweXpect.Reflection.Collections.Filtered.Constructors @this) { }
+        public static aweXpect.Reflection.ConstructorFilters.ConstructorsWith With(this aweXpect.Reflection.Collections.Filtered.Constructors @this, System.Type attributeType) { }
         public static aweXpect.Reflection.ConstructorFilters.ConstructorsWith With<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Constructors @this) where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.ConstructorFilters.ConstructorsWith With<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Constructors @this, System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.ConstructorFilters.ConstructorsWithNamedParameter<T> WithInParameter<T>(this aweXpect.Reflection.Collections.Filtered.Constructors @this, string expected) { }
@@ -3392,6 +3396,7 @@ namespace aweXpect.Reflection
         public static aweXpect.Reflection.ConstructorFilters.ConstructorsWithNamedParameter<object?> WithRefParameterExactly(this aweXpect.Reflection.Collections.Filtered.Constructors @this, System.Type parameterType, string expected) { }
         public static aweXpect.Reflection.ConstructorFilters.ConstructorsWithParameter<T> WithRefParameterExactly<T>(this aweXpect.Reflection.Collections.Filtered.Constructors @this) { }
         public static aweXpect.Reflection.ConstructorFilters.ConstructorsWithParameter<object?> WithRefParameterExactly(this aweXpect.Reflection.Collections.Filtered.Constructors @this, System.Type parameterType) { }
+        public static aweXpect.Reflection.Collections.Filtered.Constructors Without(this aweXpect.Reflection.Collections.Filtered.Constructors @this, System.Type attributeType) { }
         public static aweXpect.Reflection.Collections.Filtered.Constructors Without<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Constructors @this) where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.Collections.Filtered.Constructors Without<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Constructors @this, System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.ConstructorFilters.ConstructorsWithNamedParameter<T> WithoutParameter<T>(this aweXpect.Reflection.Collections.Filtered.Constructors @this, string unexpected) { }
@@ -3401,6 +3406,7 @@ namespace aweXpect.Reflection
         public static aweXpect.Reflection.ConstructorFilters.ConstructorsWithParameter<object?> WithoutParameter(this aweXpect.Reflection.Collections.Filtered.Constructors @this, System.Type parameterType) { }
         public class ConstructorsWith : aweXpect.Reflection.Collections.Filtered.Constructors
         {
+            public aweXpect.Reflection.ConstructorFilters.ConstructorsWith OrWith(System.Type attributeType) { }
             public aweXpect.Reflection.ConstructorFilters.ConstructorsWith OrWith<TAttribute>() where TAttribute : System.Attribute { }
             public aweXpect.Reflection.ConstructorFilters.ConstructorsWith OrWith<TAttribute>(System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         }
@@ -3460,9 +3466,11 @@ namespace aweXpect.Reflection
         public static aweXpect.Reflection.Collections.Filtered.Events WhichAreVirtual(this aweXpect.Reflection.Collections.Filtered.Events @this) { }
         public static aweXpect.Reflection.Collections.Filtered.Events WhichDoNotOverride(this aweXpect.Reflection.Collections.Filtered.Events @this) { }
         public static aweXpect.Reflection.Collections.Filtered.Events WhichOverride(this aweXpect.Reflection.Collections.Filtered.Events @this) { }
+        public static aweXpect.Reflection.EventFilters.EventsWith With(this aweXpect.Reflection.Collections.Filtered.Events @this, System.Type attributeType) { }
         public static aweXpect.Reflection.EventFilters.EventsWith With<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Events @this) where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.EventFilters.EventsWith With<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Events @this, System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.Collections.Filtered.Events.StringEqualityResult WithName(this aweXpect.Reflection.Collections.Filtered.Events @this, string expected) { }
+        public static aweXpect.Reflection.EventFilters.InheritanceScopeResult Without(this aweXpect.Reflection.Collections.Filtered.Events @this, System.Type attributeType) { }
         public static aweXpect.Reflection.EventFilters.InheritanceScopeResult Without<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Events @this) where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.EventFilters.InheritanceScopeResult Without<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Events @this, System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.Collections.Filtered.Events.StringEqualityResult WithoutName(this aweXpect.Reflection.Collections.Filtered.Events @this, string unexpected) { }
@@ -3476,6 +3484,7 @@ namespace aweXpect.Reflection
         public class EventsWith : aweXpect.Reflection.Collections.Filtered.Events
         {
             public aweXpect.Reflection.EventFilters.EventsWith Directly() { }
+            public aweXpect.Reflection.EventFilters.EventsWith OrWith(System.Type attributeType) { }
             public aweXpect.Reflection.EventFilters.EventsWith OrWith<TAttribute>() where TAttribute : System.Attribute { }
             public aweXpect.Reflection.EventFilters.EventsWith OrWith<TAttribute>(System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         }
@@ -3522,9 +3531,11 @@ namespace aweXpect.Reflection
         public static aweXpect.Reflection.Collections.Filtered.Fields WhichAreReadOnly(this aweXpect.Reflection.Collections.Filtered.Fields @this) { }
         public static aweXpect.Reflection.Collections.Filtered.Fields WhichAreRequired(this aweXpect.Reflection.Collections.Filtered.Fields @this) { }
         public static aweXpect.Reflection.Collections.Filtered.Fields WhichAreStatic(this aweXpect.Reflection.Collections.Filtered.Fields @this) { }
+        public static aweXpect.Reflection.FieldFilters.FieldsWith With(this aweXpect.Reflection.Collections.Filtered.Fields @this, System.Type attributeType) { }
         public static aweXpect.Reflection.FieldFilters.FieldsWith With<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Fields @this) where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.FieldFilters.FieldsWith With<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Fields @this, System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.Collections.Filtered.Fields.StringEqualityResult WithName(this aweXpect.Reflection.Collections.Filtered.Fields @this, string expected) { }
+        public static aweXpect.Reflection.Collections.Filtered.Fields Without(this aweXpect.Reflection.Collections.Filtered.Fields @this, System.Type attributeType) { }
         public static aweXpect.Reflection.Collections.Filtered.Fields Without<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Fields @this) where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.Collections.Filtered.Fields Without<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Fields @this, System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.Collections.Filtered.Fields.StringEqualityResult WithoutName(this aweXpect.Reflection.Collections.Filtered.Fields @this, string unexpected) { }
@@ -3537,6 +3548,7 @@ namespace aweXpect.Reflection
         }
         public class FieldsWith : aweXpect.Reflection.Collections.Filtered.Fields
         {
+            public aweXpect.Reflection.FieldFilters.FieldsWith OrWith(System.Type attributeType) { }
             public aweXpect.Reflection.FieldFilters.FieldsWith OrWith<TAttribute>() where TAttribute : System.Attribute { }
             public aweXpect.Reflection.FieldFilters.FieldsWith OrWith<TAttribute>(System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         }
@@ -3615,6 +3627,7 @@ namespace aweXpect.Reflection
         public static aweXpect.Reflection.MethodFilters.MethodsWhichReturn WhichReturnExactly(this aweXpect.Reflection.Collections.Filtered.Methods @this, System.Type returnType) { }
         public static aweXpect.Reflection.MethodFilters.MethodsWhichReturn WhichReturnExactly<TReturn>(this aweXpect.Reflection.Collections.Filtered.Methods @this) { }
         public static aweXpect.Reflection.MethodFilters.MethodsWhichReturn WhichReturnVoid(this aweXpect.Reflection.Collections.Filtered.Methods @this) { }
+        public static aweXpect.Reflection.MethodFilters.MethodsWith With(this aweXpect.Reflection.Collections.Filtered.Methods @this, System.Type attributeType) { }
         public static aweXpect.Reflection.MethodFilters.MethodsWith With<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Methods @this) where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.MethodFilters.MethodsWith With<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Methods @this, System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.MethodFilters.MethodsWithNamedParameter<T> WithInParameter<T>(this aweXpect.Reflection.Collections.Filtered.Methods @this, string expected) { }
@@ -3679,6 +3692,7 @@ namespace aweXpect.Reflection
         public static aweXpect.Reflection.MethodFilters.MethodsWithNamedParameter<object?> WithRefParameterExactly(this aweXpect.Reflection.Collections.Filtered.Methods @this, System.Type parameterType, string expected) { }
         public static aweXpect.Reflection.MethodFilters.MethodsWithParameter<T> WithRefParameterExactly<T>(this aweXpect.Reflection.Collections.Filtered.Methods @this) { }
         public static aweXpect.Reflection.MethodFilters.MethodsWithParameter<object?> WithRefParameterExactly(this aweXpect.Reflection.Collections.Filtered.Methods @this, System.Type parameterType) { }
+        public static aweXpect.Reflection.MethodFilters.InheritanceScopeResult Without(this aweXpect.Reflection.Collections.Filtered.Methods @this, System.Type attributeType) { }
         public static aweXpect.Reflection.MethodFilters.InheritanceScopeResult Without<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Methods @this) where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.MethodFilters.InheritanceScopeResult Without<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Methods @this, System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.Collections.Filtered.Methods.StringEqualityResult WithoutName(this aweXpect.Reflection.Collections.Filtered.Methods @this, string unexpected) { }
@@ -3714,6 +3728,7 @@ namespace aweXpect.Reflection
         public class MethodsWith : aweXpect.Reflection.Collections.Filtered.Methods
         {
             public aweXpect.Reflection.MethodFilters.MethodsWith Directly() { }
+            public aweXpect.Reflection.MethodFilters.MethodsWith OrWith(System.Type attributeType) { }
             public aweXpect.Reflection.MethodFilters.MethodsWith OrWith<TAttribute>() where TAttribute : System.Attribute { }
             public aweXpect.Reflection.MethodFilters.MethodsWith OrWith<TAttribute>(System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         }
@@ -3827,9 +3842,11 @@ namespace aweXpect.Reflection
         public static aweXpect.Reflection.Collections.Filtered.Properties WhichHaveASetter(this aweXpect.Reflection.Collections.Filtered.Properties @this) { }
         public static aweXpect.Reflection.Collections.Filtered.Properties WhichHaveAnInitSetter(this aweXpect.Reflection.Collections.Filtered.Properties @this) { }
         public static aweXpect.Reflection.Collections.Filtered.Properties WhichOverride(this aweXpect.Reflection.Collections.Filtered.Properties @this) { }
+        public static aweXpect.Reflection.PropertyFilters.PropertiesWith With(this aweXpect.Reflection.Collections.Filtered.Properties @this, System.Type attributeType) { }
         public static aweXpect.Reflection.PropertyFilters.PropertiesWith With<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Properties @this) where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.PropertyFilters.PropertiesWith With<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Properties @this, System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.Collections.Filtered.Properties.StringEqualityResult WithName(this aweXpect.Reflection.Collections.Filtered.Properties @this, string expected) { }
+        public static aweXpect.Reflection.PropertyFilters.InheritanceScopeResult Without(this aweXpect.Reflection.Collections.Filtered.Properties @this, System.Type attributeType) { }
         public static aweXpect.Reflection.PropertyFilters.InheritanceScopeResult Without<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Properties @this) where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.PropertyFilters.InheritanceScopeResult Without<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Properties @this, System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.Collections.Filtered.Properties.StringEqualityResult WithoutName(this aweXpect.Reflection.Collections.Filtered.Properties @this, string unexpected) { }
@@ -3847,6 +3864,7 @@ namespace aweXpect.Reflection
         public class PropertiesWith : aweXpect.Reflection.Collections.Filtered.Properties
         {
             public aweXpect.Reflection.PropertyFilters.PropertiesWith Directly() { }
+            public aweXpect.Reflection.PropertyFilters.PropertiesWith OrWith(System.Type attributeType) { }
             public aweXpect.Reflection.PropertyFilters.PropertiesWith OrWith<TAttribute>() where TAttribute : System.Attribute { }
             public aweXpect.Reflection.PropertyFilters.PropertiesWith OrWith<TAttribute>(System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         }
@@ -3984,10 +4002,12 @@ namespace aweXpect.Reflection
         public static aweXpect.Reflection.TypeFilters.InheritanceScopeResult WhichInheritFrom<TBaseType>(this aweXpect.Reflection.Collections.Filtered.Types @this) { }
         public static aweXpect.Reflection.TypeFilters.MemberScopeResult WhichOnlyHaveNonNullableMembers(this aweXpect.Reflection.Collections.Filtered.Types @this) { }
         public static aweXpect.Reflection.TypeFilters.MemberScopeResult WhichOnlyHaveNullableMembers(this aweXpect.Reflection.Collections.Filtered.Types @this) { }
+        public static aweXpect.Reflection.TypeFilters.TypesWith With(this aweXpect.Reflection.Collections.Filtered.Types @this, System.Type attributeType) { }
         public static aweXpect.Reflection.TypeFilters.TypesWith With<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Types @this) where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.TypeFilters.TypesWith With<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Types @this, System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.Collections.Filtered.Types.StringEqualityResult WithName(this aweXpect.Reflection.Collections.Filtered.Types @this, string expected) { }
         public static aweXpect.Reflection.Collections.Filtered.Types.StringEqualityResult WithNamespace(this aweXpect.Reflection.Collections.Filtered.Types @this, string expected) { }
+        public static aweXpect.Reflection.TypeFilters.InheritanceScopeResult Without(this aweXpect.Reflection.Collections.Filtered.Types @this, System.Type attributeType) { }
         public static aweXpect.Reflection.TypeFilters.InheritanceScopeResult Without<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Types @this) where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.TypeFilters.InheritanceScopeResult Without<TAttribute>(this aweXpect.Reflection.Collections.Filtered.Types @this, System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         public static aweXpect.Reflection.Collections.Filtered.Types.StringEqualityResult WithoutName(this aweXpect.Reflection.Collections.Filtered.Types @this, string unexpected) { }
@@ -4024,6 +4044,7 @@ namespace aweXpect.Reflection
         public class TypesWith : aweXpect.Reflection.Collections.Filtered.Types
         {
             public aweXpect.Reflection.TypeFilters.TypesWith Directly() { }
+            public aweXpect.Reflection.TypeFilters.TypesWith OrWith(System.Type attributeType) { }
             public aweXpect.Reflection.TypeFilters.TypesWith OrWith<TAttribute>() where TAttribute : System.Attribute { }
             public aweXpect.Reflection.TypeFilters.TypesWith OrWith<TAttribute>(System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
         }
@@ -4323,22 +4344,26 @@ namespace aweXpect.Reflection.Results
     public sealed class HasAttributeResult<TType, TMember> : aweXpect.Results.AndOrResult<TType, aweXpect.Core.IThat<TMember>, aweXpect.Reflection.Results.HasAttributeResult<TType, TMember>>
     {
         public aweXpect.Reflection.Results.HasAttributeResult<TType, TMember> Directly() { }
+        public aweXpect.Reflection.Results.HasAttributeResult<TType, TMember> OrHas(System.Type attributeType) { }
         public aweXpect.Reflection.Results.HasAttributeResult<TType, TMember> OrHas<TAttribute>() where TAttribute : System.Attribute { }
         public aweXpect.Reflection.Results.HasAttributeResult<TType, TMember> OrHas<TAttribute>(System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
     }
     public sealed class HasAttributeWithoutInheritResult<TType, TMember> : aweXpect.Results.AndOrResult<TType, aweXpect.Core.IThat<TMember>, aweXpect.Reflection.Results.HasAttributeWithoutInheritResult<TType, TMember>>
     {
+        public aweXpect.Reflection.Results.HasAttributeWithoutInheritResult<TType, TMember> OrHas(System.Type attributeType) { }
         public aweXpect.Reflection.Results.HasAttributeWithoutInheritResult<TType, TMember> OrHas<TAttribute>() where TAttribute : System.Attribute { }
         public aweXpect.Reflection.Results.HasAttributeWithoutInheritResult<TType, TMember> OrHas<TAttribute>(System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
     }
     public sealed class HaveAttributeResult<TType, TMember> : aweXpect.Results.AndOrResult<TType, aweXpect.Core.IThat<TType?>, aweXpect.Reflection.Results.HaveAttributeResult<TType, TMember>>
     {
         public aweXpect.Reflection.Results.HaveAttributeResult<TType, TMember> Directly() { }
+        public aweXpect.Reflection.Results.HaveAttributeResult<TType, TMember> OrHave(System.Type attributeType) { }
         public aweXpect.Reflection.Results.HaveAttributeResult<TType, TMember> OrHave<TAttribute>() where TAttribute : System.Attribute { }
         public aweXpect.Reflection.Results.HaveAttributeResult<TType, TMember> OrHave<TAttribute>(System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
     }
     public sealed class HaveAttributeWithoutInheritResult<TType, TMember> : aweXpect.Results.AndOrResult<TType, aweXpect.Core.IThat<TType?>, aweXpect.Reflection.Results.HaveAttributeWithoutInheritResult<TType, TMember>>
     {
+        public aweXpect.Reflection.Results.HaveAttributeWithoutInheritResult<TType, TMember> OrHave(System.Type attributeType) { }
         public aweXpect.Reflection.Results.HaveAttributeWithoutInheritResult<TType, TMember> OrHave<TAttribute>() where TAttribute : System.Attribute { }
         public aweXpect.Reflection.Results.HaveAttributeWithoutInheritResult<TType, TMember> OrHave<TAttribute>(System.Func<TAttribute, bool> predicate, [System.Runtime.CompilerServices.CallerArgumentExpression("predicate")] string doNotPopulateThisValue = "") where TAttribute : System.Attribute { }
     }

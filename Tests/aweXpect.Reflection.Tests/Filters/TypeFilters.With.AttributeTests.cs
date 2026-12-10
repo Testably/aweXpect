@@ -80,6 +80,70 @@ public sealed partial class TypeFilters
 					.Because("an exception of the predicate must fail the expectation instead of aborting the evaluation");
 			}
 
+			[Test]
+			public async Task WithType_ShouldFilterForTypesWithAttribute()
+			{
+				Type attributeType = typeof(BarAttribute);
+
+				Filtered.Types types = In.AssemblyContaining<AssemblyFilters>()
+					.Types().With(attributeType);
+
+				await That(types).IsEqualTo([typeof(BarClass), typeof(BarChildClass),]).InAnyOrder();
+				await That(types.GetDescription())
+					.IsEqualTo("types with TypeFilters.With.BarAttribute").AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Types().With(typeof(string));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The type must be an attribute, but it was string.");
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNull_ShouldThrowArgumentNullException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Types().With(null!);
+				}
+
+				await That(Act).Throws<ArgumentNullException>()
+					.WithParamName("attributeType").And
+					.WithMessage("The 'attributeType' cannot be null.").AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsOpenGeneric_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Types().With(typeof(GenericAttribute<>));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The attribute type must be closed, but it was the open generic type TypeFilters.With.GenericAttribute<>.")
+					.Because("no attribute instance is of an open generic type, so the filter would never match");
+			}
+
+			[Test]
+			public async Task WithType_WhenDirectly_ShouldFilterForTypesWithAttributeDirectlySet()
+			{
+				Type attributeType = typeof(BarAttribute);
+
+				Filtered.Types types = In.AssemblyContaining<AssemblyFilters>()
+					.Types().With(attributeType).Directly();
+
+				await That(types).HasSingle().Which.IsEqualTo(typeof(BarClass));
+				await That(types.GetDescription())
+					.IsEqualTo("types with direct TypeFilters.With.BarAttribute").AsPrefix();
+			}
+
 			public static IEnumerable<Func<(int, Type[])>> GetFooValues()
 				=> new List<Func<(int, Type[])>>
 				{
@@ -182,6 +246,73 @@ public sealed partial class TypeFilters
 					.AsPrefix();
 			}
 
+			[Test]
+			public async Task WithType_ShouldFilterForTypesWithEitherAttribute()
+			{
+				Type barAttributeType = typeof(BarAttribute);
+				Type fooAttributeType = typeof(FooAttribute);
+
+				Filtered.Types types = In.AssemblyContaining<AssemblyFilters>()
+					.Types().With(barAttributeType).OrWith(fooAttributeType);
+
+				await That(types).IsEqualTo([
+					typeof(BarClass), typeof(BarChildClass), typeof(FooClass2), typeof(FooClass3),
+					typeof(FooChildClass2),
+				]).InAnyOrder();
+				await That(types.GetDescription())
+					.IsEqualTo(
+						"types with TypeFilters.With.BarAttribute or with TypeFilters.With.FooAttribute")
+					.AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+			{
+				Reflection.TypeFilters.TypesWith withBar = In.AssemblyContaining<AssemblyFilters>()
+					.Types().With<BarAttribute>();
+
+				void Act()
+				{
+					withBar.OrWith(typeof(string));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The type must be an attribute, but it was string.");
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsOpenGeneric_ShouldThrowArgumentException()
+			{
+				Reflection.TypeFilters.TypesWith withBar = In.AssemblyContaining<AssemblyFilters>()
+					.Types().With<BarAttribute>();
+
+				void Act()
+				{
+					withBar.OrWith(typeof(GenericAttribute<>));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The attribute type must be closed, but it was the open generic type TypeFilters.With.GenericAttribute<>.")
+					.Because("no attribute instance is of an open generic type, so the alternative would never match");
+			}
+
+			[Test]
+			public async Task WithType_WhenDirectly_ShouldApplyToAllAttributes()
+			{
+				Type attributeType = typeof(FooAttribute);
+
+				Filtered.Types types = In.AssemblyContaining<AssemblyFilters>()
+					.Types().With<BarAttribute>().OrWith(attributeType).Directly();
+
+				await That(types).IsEqualTo([
+					typeof(BarClass), typeof(FooClass2), typeof(FooClass3),
+				]).InAnyOrder();
+				await That(types.GetDescription())
+					.IsEqualTo(
+						"types with direct TypeFilters.With.BarAttribute or with direct TypeFilters.With.FooAttribute")
+					.AsPrefix();
+			}
+
 			public static IEnumerable<Func<(int, Type[])>> GetFooValues()
 				=> new List<Func<(int, Type[])>>
 				{
@@ -221,6 +352,12 @@ public sealed partial class TypeFilters
 		}
 
 		private class FooChildClass2 : FooClass2
+		{
+		}
+
+		[AttributeUsage(AttributeTargets.Class)]
+		// ReSharper disable once UnusedTypeParameter
+		private class GenericAttribute<T> : Attribute
 		{
 		}
 	}

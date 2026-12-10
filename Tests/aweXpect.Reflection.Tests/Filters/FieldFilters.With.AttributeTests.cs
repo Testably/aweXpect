@@ -60,6 +60,60 @@ public sealed partial class FieldFilters
 					.Because("an exception of the predicate must fail the expectation instead of aborting the evaluation");
 			}
 
+			[Test]
+			public async Task WithType_ShouldFilterForFieldsWithAttribute()
+			{
+				Type attributeType = typeof(BarAttribute);
+
+				Filtered.Fields fields = In.AssemblyContaining<AssemblyFilters>()
+					.Fields().With(attributeType);
+
+				await That(fields).IsEqualTo([
+					typeof(Dummy).GetField(nameof(Dummy.MyBarField))!,
+				]).InAnyOrder();
+				await That(fields.GetDescription())
+					.IsEqualTo("fields with FieldFilters.With.BarAttribute")
+					.AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Fields().With(typeof(string));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The type must be an attribute, but it was string.");
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNull_ShouldThrowArgumentNullException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Fields().With(null!);
+				}
+
+				await That(Act).Throws<ArgumentNullException>()
+					.WithParamName("attributeType").And
+					.WithMessage("The 'attributeType' cannot be null.").AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsOpenGeneric_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Fields().With(typeof(GenericAttribute<>));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The attribute type must be closed, but it was the open generic type FieldFilters.With.GenericAttribute<>.")
+					.Because("no attribute instance is of an open generic type, so the filter would never match");
+			}
+
 			public static IEnumerable<Func<(int, FieldInfo?[])>> GetFooValues()
 				=> new List<Func<(int, FieldInfo?[])>>
 				{
@@ -104,6 +158,57 @@ public sealed partial class FieldFilters
 					.IsEqualTo(
 						"fields with FieldFilters.With.BarAttribute or with FieldFilters.With.FooAttribute matching foo => foo.Value == value")
 					.AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_ShouldFilterForFieldsWithEitherAttribute()
+			{
+				Type barAttributeType = typeof(BarAttribute);
+				Type fooAttributeType = typeof(FooAttribute);
+
+				Filtered.Fields fields = In.AssemblyContaining<AssemblyFilters>()
+					.Fields().With(barAttributeType).OrWith(fooAttributeType);
+
+				await That(fields).IsEqualTo([
+					typeof(Dummy).GetField(nameof(Dummy.MyBarField))!,
+					typeof(Dummy).GetField(nameof(Dummy.MyFooField2))!,
+					typeof(Dummy).GetField(nameof(Dummy.MyFooField3))!,
+				]).InAnyOrder();
+				await That(fields.GetDescription())
+					.IsEqualTo(
+						"fields with FieldFilters.With.BarAttribute or with FieldFilters.With.FooAttribute")
+					.AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+			{
+				Reflection.FieldFilters.FieldsWith withBar = In.AssemblyContaining<AssemblyFilters>()
+					.Fields().With<BarAttribute>();
+
+				void Act()
+				{
+					withBar.OrWith(typeof(string));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The type must be an attribute, but it was string.");
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsOpenGeneric_ShouldThrowArgumentException()
+			{
+				Reflection.FieldFilters.FieldsWith withBar = In.AssemblyContaining<AssemblyFilters>()
+					.Fields().With<BarAttribute>();
+
+				void Act()
+				{
+					withBar.OrWith(typeof(GenericAttribute<>));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The attribute type must be closed, but it was the open generic type FieldFilters.With.GenericAttribute<>.")
+					.Because("no attribute instance is of an open generic type, so the alternative would never match");
 			}
 
 			public static IEnumerable<Func<(int, FieldInfo?[])>> GetFooValues()
@@ -155,6 +260,12 @@ public sealed partial class FieldFilters
 		private class FooAttribute : Attribute
 		{
 			public int Value { get; set; }
+		}
+
+		[AttributeUsage(AttributeTargets.Field)]
+		// ReSharper disable once UnusedTypeParameter
+		private class GenericAttribute<T> : Attribute
+		{
 		}
 	}
 }

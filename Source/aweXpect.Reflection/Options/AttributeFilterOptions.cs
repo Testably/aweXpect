@@ -94,20 +94,7 @@ internal sealed class AttributeFilterOptions<TMember>
 	/// </exception>
 	public AttributeFilterOptions<TMember> WithAttribute(Type attributeType)
 	{
-		ThrowHelper.ThrowIfNull(attributeType, nameof(attributeType));
-		if (!typeof(Attribute).IsAssignableFrom(attributeType))
-		{
-			throw Tracing.WriteException(new ArgumentException(
-				$"The type must be an attribute, but it was {Formatter.Format(attributeType)}."));
-		}
-
-		// No attribute instance is of an open generic type, so it would never match and a negation would always pass.
-		if (attributeType.ContainsGenericParameters)
-		{
-			throw Tracing.WriteException(new ArgumentException(
-				$"The attribute type must be closed, but it was the open generic type {Formatter.Format(attributeType)}."));
-		}
-
+		ThrowHelper.ThrowIfNoClosedAttributeType(attributeType);
 		return With(new Alternative(attributeType, AttributePredicates.IsOfType(attributeType),
 			sb => Formatter.Format(sb, attributeType)));
 	}

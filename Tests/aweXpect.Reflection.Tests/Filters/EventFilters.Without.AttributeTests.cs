@@ -104,10 +104,85 @@ public sealed partial class EventFilters
 					.Because("an exception of the predicate must fail the expectation instead of aborting the evaluation");
 			}
 
+			[Test]
+			public async Task WithType_ShouldFilterForEventsWithoutAttribute()
+			{
+				Type attributeType = typeof(BarAttribute);
+
+				Filtered.Events events = In.AssemblyContaining<AssemblyFilters>()
+					.Events().Without(attributeType);
+
+				await That(events).IsNotEmpty()
+					.And.Contains(typeof(Dummy).GetEvent(nameof(Dummy.PlainEvent)))
+					.And.DoesNotContain(typeof(Dummy).GetEvent(nameof(Dummy.MyBarEvent)))
+					.And.DoesNotContain(typeof(DummyChild).GetEvent(nameof(DummyChild.MyBarEvent)));
+				await That(events.GetDescription())
+					.IsEqualTo("events without EventFilters.Without.AttributeTests.BarAttribute").AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Events().Without(typeof(string));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The type must be an attribute, but it was string.");
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNull_ShouldThrowArgumentNullException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Events().Without(null!);
+				}
+
+				await That(Act).Throws<ArgumentNullException>()
+					.WithParamName("attributeType").And
+					.WithMessage("The 'attributeType' cannot be null.").AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsOpenGeneric_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Events().Without(typeof(GenericAttribute<>));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The attribute type must be closed, but it was the open generic type EventFilters.Without.AttributeTests.GenericAttribute<>.")
+					.Because("no attribute instance is of an open generic type, so the filter would keep every event");
+			}
+
+			[Test]
+			public async Task WithType_WhenDirectly_ShouldFilterForEventsWithoutAttributeDirectlySet()
+			{
+				Type attributeType = typeof(BarAttribute);
+
+				Filtered.Events events = In.AssemblyContaining<AssemblyFilters>()
+					.Events().Without(attributeType).Directly();
+
+				await That(events)
+					.Contains(typeof(DummyChild).GetEvent(nameof(DummyChild.MyBarEvent)))
+					.And.DoesNotContain(typeof(Dummy).GetEvent(nameof(Dummy.MyBarEvent)));
+				await That(events.GetDescription())
+					.IsEqualTo("events without direct EventFilters.Without.AttributeTests.BarAttribute").AsPrefix();
+			}
+
 			[AttributeUsage(AttributeTargets.Event)]
 			private class BarAttribute : Attribute
 			{
 				public int Value { get; set; }
+			}
+
+			[AttributeUsage(AttributeTargets.Event)]
+			// ReSharper disable once UnusedTypeParameter
+			private class GenericAttribute<T> : Attribute
+			{
 			}
 
 			[AttributeUsage(AttributeTargets.Event, AllowMultiple = true)]

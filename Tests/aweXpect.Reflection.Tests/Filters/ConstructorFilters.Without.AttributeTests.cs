@@ -75,10 +75,69 @@ public sealed partial class ConstructorFilters
 					.Because("an exception of the predicate must fail the expectation instead of aborting the evaluation");
 			}
 
+			[Test]
+			public async Task WithType_ShouldFilterForConstructorsWithoutAttribute()
+			{
+				Type attributeType = typeof(BarAttribute);
+
+				Filtered.Constructors constructors = In.AssemblyContaining<AssemblyFilters>()
+					.Constructors().Without(attributeType);
+
+				await That(constructors).IsNotEmpty()
+					.And.Contains(typeof(Dummy).GetConstructor(Type.EmptyTypes))
+					.And.DoesNotContain(typeof(Dummy).GetConstructor([typeof(string),]));
+				await That(constructors.GetDescription())
+					.IsEqualTo("constructors without ConstructorFilters.Without.AttributeTests.BarAttribute").AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Constructors().Without(typeof(string));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The type must be an attribute, but it was string.");
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsNull_ShouldThrowArgumentNullException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Constructors().Without(null!);
+				}
+
+				await That(Act).Throws<ArgumentNullException>()
+					.WithParamName("attributeType").And
+					.WithMessage("The 'attributeType' cannot be null.").AsPrefix();
+			}
+
+			[Test]
+			public async Task WithType_WhenAttributeTypeIsOpenGeneric_ShouldThrowArgumentException()
+			{
+				void Act()
+				{
+					In.AssemblyContaining<AssemblyFilters>().Constructors().Without(typeof(GenericAttribute<>));
+				}
+
+				await That(Act).Throws<ArgumentException>()
+					.WithMessage("The attribute type must be closed, but it was the open generic type ConstructorFilters.Without.AttributeTests.GenericAttribute<>.")
+					.Because("no attribute instance is of an open generic type, so the filter would keep every constructor");
+			}
+
 			[AttributeUsage(AttributeTargets.Constructor)]
 			private class BarAttribute : Attribute
 			{
 				public int Value { get; set; }
+			}
+
+			[AttributeUsage(AttributeTargets.Constructor)]
+			// ReSharper disable once UnusedTypeParameter
+			private class GenericAttribute<T> : Attribute
+			{
 			}
 
 			[AttributeUsage(AttributeTargets.Constructor, AllowMultiple = true)]

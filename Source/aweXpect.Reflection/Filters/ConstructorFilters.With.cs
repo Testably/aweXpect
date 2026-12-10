@@ -21,6 +21,19 @@ public static partial class ConstructorFilters
 	}
 
 	/// <summary>
+	///     Filter for constructors with attribute of type <paramref name="attributeType" />.
+	/// </summary>
+	/// <exception cref="ArgumentException">Thrown if <paramref name="attributeType" /> is no attribute or an open generic type.</exception>
+	public static ConstructorsWith With(this Filtered.Constructors @this, Type attributeType)
+	{
+		ThrowHelper.ThrowIfNoClosedAttributeType(attributeType);
+		Filter.GenericFilter<ConstructorInfo> filter = Filter.Suffix<ConstructorInfo>(
+			constructorInfo => constructorInfo.HasAttribute(attributeType),
+			() => $"with {Formatter.Format(attributeType)} ");
+		return new ConstructorsWith(@this, filter);
+	}
+
+	/// <summary>
 	///     Filter for constructors with attribute of type <typeparamref name="TAttribute" /> that
 	///     match the <paramref name="predicate" />.
 	/// </summary>
@@ -59,6 +72,19 @@ public static partial class ConstructorFilters
 			=> new(_source, _filter.Extend((result, constructorInfo) => result || constructorInfo.HasAttribute<TAttribute>(),
 				description
 					=> $"{description}or with {Formatter.Format(typeof(TAttribute))} "));
+
+		/// <summary>
+		///     Allow an alternative attribute of type <paramref name="attributeType" />.
+		/// </summary>
+		/// <exception cref="ArgumentException">Thrown if <paramref name="attributeType" /> is no attribute or an open generic type.</exception>
+		public ConstructorsWith OrWith(Type attributeType)
+		{
+			ThrowHelper.ThrowIfNoClosedAttributeType(attributeType);
+			return new ConstructorsWith(_source, _filter.Extend(
+				(result, constructorInfo) => result || constructorInfo.HasAttribute(attributeType),
+				description
+					=> $"{description}or with {Formatter.Format(attributeType)} "));
+		}
 
 		/// <summary>
 		///     Allow an alternative attribute of type <typeparamref name="TAttribute" /> that

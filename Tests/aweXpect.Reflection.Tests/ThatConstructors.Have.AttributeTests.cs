@@ -420,6 +420,76 @@ public sealed partial class ThatConstructors
 					await That(Act).DoesNotThrow();
 				}
 
+				[Test]
+				public async Task WithType_WhenAttributeTypeIsNoAttribute_ShouldThrowArgumentException()
+				{
+					IEnumerable<ConstructorInfo> subject = new[]
+					{
+						typeof(TestClass).GetConstructor([typeof(string),])!,
+					};
+
+					async Task Act()
+					{
+						await That(subject).Have<MarkerAttribute>().OrHave(typeof(string));
+					}
+
+					await That(Act).Throws<ArgumentException>()
+						.WithMessage("The type must be an attribute, but it was string.");
+				}
+
+				[Test]
+				public async Task WithType_WhenConstructorsHaveNeitherAttribute_ShouldFail()
+				{
+					Type markerAttributeType = typeof(MarkerAttribute);
+					Type barAttributeType = typeof(BarAttribute);
+
+					IEnumerable<ConstructorInfo> subject = new[]
+					{
+						typeof(TestClass).GetConstructor(Type.EmptyTypes)!,
+					};
+
+					async Task Act()
+					{
+						await That(subject).Have(markerAttributeType).OrHave(barAttributeType);
+					}
+
+					await That(Act).Throws<FailException>()
+						.WithMessage("""
+						             Expected that subject
+						             all have ThatConstructors.Have.OrHave.AttributeTests.MarkerAttribute or ThatConstructors.Have.OrHave.AttributeTests.BarAttribute,
+						             but none of 1 did
+
+						             Not matching items:
+						             [
+						               ThatConstructors.Have.OrHave.AttributeTests.TestClass()
+						             ]
+
+						             Collection:
+						             [
+						               ThatConstructors.Have.OrHave.AttributeTests.TestClass()
+						             ]
+						             """);
+				}
+
+				[Test]
+				public async Task WithType_WhenConstructorsHaveSecondAttribute_ShouldSucceed()
+				{
+					Type attributeType = typeof(BarAttribute);
+
+					IEnumerable<ConstructorInfo> subject = new[]
+					{
+						typeof(TestClass).GetConstructor([typeof(double),])!,
+						typeof(TestClass).GetConstructor([typeof(float),])!,
+					};
+
+					async Task Act()
+					{
+						await That(subject).Have<MarkerAttribute>().OrHave(attributeType);
+					}
+
+					await That(Act).DoesNotThrow();
+				}
+
 				[AttributeUsage(AttributeTargets.Constructor)]
 				private class MarkerAttribute : Attribute
 				{
