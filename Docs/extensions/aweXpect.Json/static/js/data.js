@@ -1914,6 +1914,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 18:22:27 2026 \u002B0100",
         "message": "feat: detect AWS CodeBuild as a build server (#2288)"
+      },
+      {
+        "sha": "87017e0d70f25b9a7b3ecfab5ea533d897a263ab",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
+        "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
       }
     ],
     "labels": [
@@ -2235,7 +2241,8 @@ window.BENCHMARK_DATA = {
       "6e08aed1",
       "cdea7495",
       "1a10ce90",
-      "9e1f3b2f"
+      "9e1f3b2f",
+      "87017e0d"
     ],
     "datasets": [
       {
@@ -2560,7 +2567,8 @@ window.BENCHMARK_DATA = {
           1649.9516446040227,
           1253.6755475997925,
           1355.192035293579,
-          1352.3480644226074
+          1352.3480644226074,
+          1330.8615505511943
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2706,6 +2714,7 @@ window.BENCHMARK_DATA = {
           1264,
           1264,
           1264,
+          1136,
           1136,
           1136,
           1136,
@@ -3223,7 +3232,8 @@ window.BENCHMARK_DATA = {
           10464.365205383301,
           7736.966302490235,
           10075.258180745443,
-          10053.034471638997
+          10053.034471638997,
+          9917.183857218424
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3235,6 +3245,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          26144,
           26144,
           26144,
           26144,
@@ -5481,6 +5492,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 18:22:27 2026 \u002B0100",
         "message": "feat: detect AWS CodeBuild as a build server (#2288)"
+      },
+      {
+        "sha": "87017e0d70f25b9a7b3ecfab5ea533d897a263ab",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
+        "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
       }
     ],
     "labels": [
@@ -5802,7 +5819,8 @@ window.BENCHMARK_DATA = {
       "6e08aed1",
       "cdea7495",
       "1a10ce90",
-      "9e1f3b2f"
+      "9e1f3b2f",
+      "87017e0d"
     ],
     "datasets": [
       {
@@ -6127,7 +6145,8 @@ window.BENCHMARK_DATA = {
           1328.9676424662273,
           1011.114630154201,
           1054.548059463501,
-          1057.786566543579
+          1057.786566543579,
+          1048.8366906483968
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6273,6 +6292,7 @@ window.BENCHMARK_DATA = {
           1240,
           1240,
           1240,
+          1112,
           1112,
           1112,
           1112,
@@ -6790,7 +6810,8 @@ window.BENCHMARK_DATA = {
           9443.758209228516,
           7381.546146138509,
           9350.944090706962,
-          9317.325201416015
+          9317.325201416015,
+          8908.205393473307
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -6802,6 +6823,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          25312,
           25312,
           25312,
           25312,
@@ -8988,6 +9010,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 18:22:27 2026 \u002B0100",
         "message": "feat: detect AWS CodeBuild as a build server (#2288)"
+      },
+      {
+        "sha": "87017e0d70f25b9a7b3ecfab5ea533d897a263ab",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
+        "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
       }
     ],
     "labels": [
@@ -9299,7 +9327,8 @@ window.BENCHMARK_DATA = {
       "6e08aed1",
       "cdea7495",
       "1a10ce90",
-      "9e1f3b2f"
+      "9e1f3b2f",
+      "87017e0d"
     ],
     "datasets": [
       {
@@ -9614,7 +9643,8 @@ window.BENCHMARK_DATA = {
           4127.942865224985,
           3329.5188811165945,
           3177.6956601460774,
-          3197.863909912109
+          3197.863909912109,
+          3161.786282602946
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -9797,6 +9827,7 @@ window.BENCHMARK_DATA = {
           3720,
           3720,
           3720,
+          3704,
           3704,
           3704,
           3704,
@@ -10257,7 +10288,8 @@ window.BENCHMARK_DATA = {
           30680.620803833008,
           21233.61966596331,
           27987.287240835336,
-          27896.45350748698
+          27896.45350748698,
+          27696.16341458834
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -10577,7 +10609,8 @@ window.BENCHMARK_DATA = {
           61925,
           61925,
           61925,
-          61921
+          61921,
+          61925
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -12445,6 +12478,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 18:22:27 2026 \u002B0100",
         "message": "feat: detect AWS CodeBuild as a build server (#2288)"
+      },
+      {
+        "sha": "87017e0d70f25b9a7b3ecfab5ea533d897a263ab",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
+        "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
       }
     ],
     "labels": [
@@ -12756,7 +12795,8 @@ window.BENCHMARK_DATA = {
       "6e08aed1",
       "cdea7495",
       "1a10ce90",
-      "9e1f3b2f"
+      "9e1f3b2f",
+      "87017e0d"
     ],
     "datasets": [
       {
@@ -13071,7 +13111,8 @@ window.BENCHMARK_DATA = {
           7774.844235229492,
           5510.159613389235,
           6446.52994333903,
-          6354.137908935547
+          6354.137908935547,
+          6371.763154602051
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -13207,6 +13248,7 @@ window.BENCHMARK_DATA = {
           7064,
           7064,
           7064,
+          6936,
           6936,
           6936,
           6936,
@@ -13714,7 +13756,8 @@ window.BENCHMARK_DATA = {
           216951.71080603966,
           157802.75393880208,
           196948.65885416666,
-          193229.73321063703
+          193229.73321063703,
+          182302.97762044272
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -14033,6 +14076,7 @@ window.BENCHMARK_DATA = {
           521541,
           521594,
           521594,
+          521542,
           521542,
           521542
         ],
@@ -15902,6 +15946,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 18:22:27 2026 \u002B0100",
         "message": "feat: detect AWS CodeBuild as a build server (#2288)"
+      },
+      {
+        "sha": "87017e0d70f25b9a7b3ecfab5ea533d897a263ab",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
+        "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
       }
     ],
     "labels": [
@@ -16213,7 +16263,8 @@ window.BENCHMARK_DATA = {
       "6e08aed1",
       "cdea7495",
       "1a10ce90",
-      "9e1f3b2f"
+      "9e1f3b2f",
+      "87017e0d"
     ],
     "datasets": [
       {
@@ -16528,7 +16579,8 @@ window.BENCHMARK_DATA = {
           2360.658860720121,
           1798.4768510182698,
           2039.1997203826904,
-          2084.2023010253906
+          2084.2023010253906,
+          2007.278826077779
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -16714,6 +16766,7 @@ window.BENCHMARK_DATA = {
           1288,
           1288,
           1288,
+          1296,
           1296,
           1296,
           1296,
@@ -17171,7 +17224,8 @@ window.BENCHMARK_DATA = {
           1629.031699044364,
           1203.0996972401938,
           1522.4493593851726,
-          1519.388937632243
+          1519.388937632243,
+          1484.3781036376954
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -17183,6 +17237,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2624,
           2624,
           2624,
           2624,
@@ -19359,6 +19414,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 18:22:27 2026 \u002B0100",
         "message": "feat: detect AWS CodeBuild as a build server (#2288)"
+      },
+      {
+        "sha": "87017e0d70f25b9a7b3ecfab5ea533d897a263ab",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
+        "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
       }
     ],
     "labels": [
@@ -19670,7 +19731,8 @@ window.BENCHMARK_DATA = {
       "6e08aed1",
       "cdea7495",
       "1a10ce90",
-      "9e1f3b2f"
+      "9e1f3b2f",
+      "87017e0d"
     ],
     "datasets": [
       {
@@ -19985,7 +20047,8 @@ window.BENCHMARK_DATA = {
           2252.5680683680944,
           1694.7950209208898,
           1776.4682613100324,
-          1714.2320859273275
+          1714.2320859273275,
+          1678.7350039164226
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -20168,6 +20231,7 @@ window.BENCHMARK_DATA = {
           2856,
           2856,
           2856,
+          2904,
           2904,
           2904,
           2904,
@@ -20628,7 +20692,8 @@ window.BENCHMARK_DATA = {
           1432.1177229563395,
           1010.5007387797037,
           1644.497996194022,
-          1576.246181869507
+          1576.246181869507,
+          1508.487572669983
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -20640,6 +20705,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          6224,
           6224,
           6224,
           6224,
@@ -22114,6 +22180,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 18:22:27 2026 \u002B0100",
         "message": "feat: detect AWS CodeBuild as a build server (#2288)"
+      },
+      {
+        "sha": "87017e0d70f25b9a7b3ecfab5ea533d897a263ab",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
+        "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
       }
     ],
     "labels": [
@@ -22308,7 +22380,8 @@ window.BENCHMARK_DATA = {
       "6e08aed1",
       "cdea7495",
       "1a10ce90",
-      "9e1f3b2f"
+      "9e1f3b2f",
+      "87017e0d"
     ],
     "datasets": [
       {
@@ -22506,7 +22579,8 @@ window.BENCHMARK_DATA = {
           1844.7739998744084,
           1372.1907426198325,
           1486.9288809458415,
-          1439.812059911092
+          1439.812059911092,
+          1408.3010692596436
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -22572,6 +22646,7 @@ window.BENCHMARK_DATA = {
           3024,
           3024,
           3024,
+          3072,
           3072,
           3072,
           3072,
@@ -22915,7 +22990,8 @@ window.BENCHMARK_DATA = {
           1221.2931780497233,
           636.4818433125814,
           1221.8996298472086,
-          1169.374522481646
+          1169.374522481646,
+          1075.7278292338053
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -22927,6 +23003,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          5152,
           5152,
           5152,
           5152,
@@ -24284,6 +24361,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 18:22:27 2026 \u002B0100",
         "message": "feat: detect AWS CodeBuild as a build server (#2288)"
+      },
+      {
+        "sha": "87017e0d70f25b9a7b3ecfab5ea533d897a263ab",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
+        "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
       }
     ],
     "labels": [
@@ -24478,7 +24561,8 @@ window.BENCHMARK_DATA = {
       "6e08aed1",
       "cdea7495",
       "1a10ce90",
-      "9e1f3b2f"
+      "9e1f3b2f",
+      "87017e0d"
     ],
     "datasets": [
       {
@@ -24676,7 +24760,8 @@ window.BENCHMARK_DATA = {
           2497.488892963954,
           1908.5083950587682,
           2121.5108855111257,
-          2097.728723907471
+          2097.728723907471,
+          2063.8629605429514
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -24726,6 +24811,7 @@ window.BENCHMARK_DATA = {
           3744,
           3744,
           3744,
+          3872,
           3872,
           3872,
           3872,
@@ -25085,7 +25171,8 @@ window.BENCHMARK_DATA = {
           1099.4664147694905,
           700.6410274505615,
           1372.4805351257323,
-          1333.9097789764405
+          1333.9097789764405,
+          1310.5143447875976
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -25097,6 +25184,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          5960,
           5960,
           5960,
           5960,
@@ -26112,6 +26200,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 18:22:27 2026 \u002B0100",
         "message": "feat: detect AWS CodeBuild as a build server (#2288)"
+      },
+      {
+        "sha": "87017e0d70f25b9a7b3ecfab5ea533d897a263ab",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
+        "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
       }
     ],
     "labels": [
@@ -26249,7 +26343,8 @@ window.BENCHMARK_DATA = {
       "6e08aed1",
       "cdea7495",
       "1a10ce90",
-      "9e1f3b2f"
+      "9e1f3b2f",
+      "87017e0d"
     ],
     "datasets": [
       {
@@ -26390,7 +26485,8 @@ window.BENCHMARK_DATA = {
           133139.4377766927,
           102771.90368652344,
           112966.0503540039,
-          112464.8412109375
+          112464.8412109375,
+          112959.52493722098
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -26402,6 +26498,7 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
+          67664,
           67664,
           67664,
           67664,
@@ -26685,7 +26782,8 @@ window.BENCHMARK_DATA = {
           153413.57018103966,
           117149.52016775949,
           137711.00291341144,
-          135454.05493164062
+          135454.05493164062,
+          134553.8262939453
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -26831,6 +26929,7 @@ window.BENCHMARK_DATA = {
           266950,
           266936,
           266882,
+          266883,
           266883
         ],
         "borderColor": "#FF671B",
@@ -27655,6 +27754,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 18:22:27 2026 \u002B0100",
         "message": "feat: detect AWS CodeBuild as a build server (#2288)"
+      },
+      {
+        "sha": "87017e0d70f25b9a7b3ecfab5ea533d897a263ab",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
+        "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
       }
     ],
     "labels": [
@@ -27792,7 +27897,8 @@ window.BENCHMARK_DATA = {
       "6e08aed1",
       "cdea7495",
       "1a10ce90",
-      "9e1f3b2f"
+      "9e1f3b2f",
+      "87017e0d"
     ],
     "datasets": [
       {
@@ -27933,7 +28039,8 @@ window.BENCHMARK_DATA = {
           2086.8911979675295,
           1505.4290936333794,
           1608.2382849375406,
-          1594.6013019561767
+          1594.6013019561767,
+          1585.9776185353596
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -27945,6 +28052,7 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
+          2400,
           2400,
           2400,
           2400,
@@ -28228,7 +28336,8 @@ window.BENCHMARK_DATA = {
           1445.019041188558,
           1101.2257967631022,
           1506.7947757720947,
-          1483.327898534139
+          1483.327898534139,
+          1482.607213719686
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -28240,6 +28349,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          4656,
           4656,
           4656,
           4656,
