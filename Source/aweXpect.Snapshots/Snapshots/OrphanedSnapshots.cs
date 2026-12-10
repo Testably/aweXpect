@@ -22,10 +22,10 @@ public static class OrphanedSnapshots
 	/// <param name="cancellationToken">The cancellation of the check.</param>
 	/// <remarks>
 	///     Call it once after all tests of the test project have run, in the teardown of the test framework.<br />
-	///     It only checks on a build server (when <c>CI</c>, <c>TF_BUILD</c>, <c>JENKINS_URL</c> or
-	///     <c>TEAMCITY_VERSION</c> is set), or when <paramref name="force" /> is <see langword="true" />, as a test run
-	///     that only runs some of the tests, e.g. one test in the IDE, cannot be told apart from a complete one, and would
-	///     report the snapshots of the others.<br />
+	///     It only checks on a build server (when <c>CI</c>, <c>TF_BUILD</c>, <c>JENKINS_URL</c>,
+	///     <c>TEAMCITY_VERSION</c> or <c>CODEBUILD_BUILD_ID</c> is set), or when <paramref name="force" /> is
+	///     <see langword="true" />, as a test run that only runs some of the tests, e.g. one test in the IDE, cannot be
+	///     told apart from a complete one, and would report the snapshots of the others.<br />
 	///     While accepting all changes (<see cref="SnapshotAcceptance.All" /> in
 	///     <c>Customize.aweXpect.Snapshots().Acceptance</c> or the environment variable
 	///     <c>AWEXPECT_ACCEPT_SNAPSHOTS</c>, which is ignored on a build server), the orphaned snapshots are deleted, and

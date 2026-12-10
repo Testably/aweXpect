@@ -16,7 +16,8 @@ internal sealed class TestScope : IDisposable
 {
 	public const string MemberName = "MyTest";
 
-	private static readonly string[] BuildServerVariables = ["CI", "TF_BUILD", "JENKINS_URL", "TEAMCITY_VERSION",];
+	private static readonly string[] BuildServerVariables =
+		["CI", "TF_BUILD", "JENKINS_URL", "TEAMCITY_VERSION", "CODEBUILD_BUILD_ID",];
 
 	private readonly Dictionary<string, string?> _originalValues = new();
 	private readonly CustomizationLifetime? _reporters;

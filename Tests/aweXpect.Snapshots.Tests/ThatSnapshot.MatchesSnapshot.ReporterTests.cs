@@ -52,6 +52,7 @@ public sealed partial class ThatSnapshot
 			[Arguments("TF_BUILD")]
 			[Arguments("JENKINS_URL")]
 			[Arguments("TEAMCITY_VERSION")]
+			[Arguments("CODEBUILD_BUILD_ID")]
 			public async Task OnBuildServer_ShouldNotReport(string buildServerVariable)
 			{
 				using EnvironmentScope environment = new((buildServerVariable, "true"));

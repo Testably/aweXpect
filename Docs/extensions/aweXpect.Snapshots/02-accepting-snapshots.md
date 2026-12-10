@@ -54,8 +54,8 @@ test passes and nothing is written, so that a passing test never changes a snaps
 
 ## On a build server
 
-The environment variable is ignored on a build server (when `CI`, `TF_BUILD`, `JENKINS_URL` or `TEAMCITY_VERSION` is
-set), so that a variable that was forgotten in a pipeline cannot change the snapshots there. To decide it in code
+The environment variable is ignored on a build server (when `CI`, `TF_BUILD`, `JENKINS_URL`, `TEAMCITY_VERSION` or
+`CODEBUILD_BUILD_ID` is set), so that a variable that was forgotten in a pipeline cannot change the snapshots there. To decide it in code
 instead, which also applies on a build server:
 
 ```csharp
