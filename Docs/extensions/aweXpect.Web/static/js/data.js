@@ -1914,6 +1914,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 15:02:42 2026 \u002B0100",
         "message": "chore: Bump System.Text.Json from 11.0.0 to 11.0.1 (#2289)"
+      },
+      {
+        "sha": "9e1f3b2fa6783570010b1d2d6844930f35380aec",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 18:22:27 2026 \u002B0100",
+        "message": "feat: detect AWS CodeBuild as a build server (#2288)"
       }
     ],
     "labels": [
@@ -2235,7 +2241,8 @@ window.BENCHMARK_DATA = {
       "aa67ca72",
       "6e08aed1",
       "cdea7495",
-      "1a10ce90"
+      "1a10ce90",
+      "9e1f3b2f"
     ],
     "datasets": [
       {
@@ -2560,7 +2567,8 @@ window.BENCHMARK_DATA = {
           232.03659982681273,
           537.2051957675388,
           499.9435294696263,
-          463.1845642498561
+          463.1845642498561,
+          495.7549076080322
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2835,6 +2843,7 @@ window.BENCHMARK_DATA = {
           640,
           640,
           640,
+          648,
           648,
           648,
           648,
@@ -3223,7 +3232,8 @@ window.BENCHMARK_DATA = {
           516.0675155639649,
           1048.3319162641253,
           949.7494975603544,
-          1233.1253852844238
+          1233.1253852844238,
+          1049.798722076416
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3235,6 +3245,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          3288,
           3288,
           3288,
           3288,
@@ -5481,6 +5492,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 15:02:42 2026 \u002B0100",
         "message": "chore: Bump System.Text.Json from 11.0.0 to 11.0.1 (#2289)"
+      },
+      {
+        "sha": "9e1f3b2fa6783570010b1d2d6844930f35380aec",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 18:22:27 2026 \u002B0100",
+        "message": "feat: detect AWS CodeBuild as a build server (#2288)"
       }
     ],
     "labels": [
@@ -5802,7 +5819,8 @@ window.BENCHMARK_DATA = {
       "aa67ca72",
       "6e08aed1",
       "cdea7495",
-      "1a10ce90"
+      "1a10ce90",
+      "9e1f3b2f"
     ],
     "datasets": [
       {
@@ -6127,7 +6145,8 @@ window.BENCHMARK_DATA = {
           126.27942446072896,
           269.5935400644938,
           231.16954374313354,
-          238.7114511013031
+          238.7114511013031,
+          284.1772545178731
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6274,6 +6293,7 @@ window.BENCHMARK_DATA = {
           440,
           456,
           456,
+          528,
           528,
           528,
           528,
@@ -6790,7 +6810,8 @@ window.BENCHMARK_DATA = {
           127.90399192060742,
           283.8237617492676,
           241.70186479275043,
-          265.8987132708232
+          265.8987132708232,
+          314.1031638145447
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -6802,6 +6823,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          952,
           952,
           952,
           952,
@@ -8988,6 +9010,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 15:02:42 2026 \u002B0100",
         "message": "chore: Bump System.Text.Json from 11.0.0 to 11.0.1 (#2289)"
+      },
+      {
+        "sha": "9e1f3b2fa6783570010b1d2d6844930f35380aec",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 18:22:27 2026 \u002B0100",
+        "message": "feat: detect AWS CodeBuild as a build server (#2288)"
       }
     ],
     "labels": [
@@ -9299,7 +9327,8 @@ window.BENCHMARK_DATA = {
       "aa67ca72",
       "6e08aed1",
       "cdea7495",
-      "1a10ce90"
+      "1a10ce90",
+      "9e1f3b2f"
     ],
     "datasets": [
       {
@@ -9614,7 +9643,8 @@ window.BENCHMARK_DATA = {
           553.1822700500488,
           1028.5017397744316,
           993.6875214894612,
-          1020.7091061909994
+          1020.7091061909994,
+          1001.9811559041341
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -9806,6 +9836,7 @@ window.BENCHMARK_DATA = {
           1032,
           1032,
           1032,
+          1192,
           1192,
           1192,
           1192,
@@ -10257,7 +10288,8 @@ window.BENCHMARK_DATA = {
           550.2545048849923,
           1028.0293470110212,
           916.4231993130276,
-          968.2011936187744
+          968.2011936187744,
+          990.8807538986206
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -10269,6 +10301,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          3088,
           3088,
           3088,
           3088,
@@ -12445,6 +12478,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 15:02:42 2026 \u002B0100",
         "message": "chore: Bump System.Text.Json from 11.0.0 to 11.0.1 (#2289)"
+      },
+      {
+        "sha": "9e1f3b2fa6783570010b1d2d6844930f35380aec",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 18:22:27 2026 \u002B0100",
+        "message": "feat: detect AWS CodeBuild as a build server (#2288)"
       }
     ],
     "labels": [
@@ -12756,7 +12795,8 @@ window.BENCHMARK_DATA = {
       "aa67ca72",
       "6e08aed1",
       "cdea7495",
-      "1a10ce90"
+      "1a10ce90",
+      "9e1f3b2f"
     ],
     "datasets": [
       {
@@ -13071,7 +13111,8 @@ window.BENCHMARK_DATA = {
           1167.7431989034017,
           2077.4311340332033,
           2007.1320208035982,
-          2070.559457651774
+          2070.559457651774,
+          2111.8474843343097
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -13336,6 +13377,7 @@ window.BENCHMARK_DATA = {
           1592,
           1592,
           1592,
+          1600,
           1600,
           1600,
           1600,
@@ -13714,7 +13756,8 @@ window.BENCHMARK_DATA = {
           9744.935862223307,
           22402.429549153647,
           21497.609615071615,
-          21257.817628987632
+          21257.817628987632,
+          21648.676412729117
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -14027,6 +14070,7 @@ window.BENCHMARK_DATA = {
           34713,
           34712,
           34712,
+          34713,
           34713,
           34713,
           34713,
@@ -15902,6 +15946,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 15:02:42 2026 \u002B0100",
         "message": "chore: Bump System.Text.Json from 11.0.0 to 11.0.1 (#2289)"
+      },
+      {
+        "sha": "9e1f3b2fa6783570010b1d2d6844930f35380aec",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 18:22:27 2026 \u002B0100",
+        "message": "feat: detect AWS CodeBuild as a build server (#2288)"
       }
     ],
     "labels": [
@@ -16213,7 +16263,8 @@ window.BENCHMARK_DATA = {
       "aa67ca72",
       "6e08aed1",
       "cdea7495",
-      "1a10ce90"
+      "1a10ce90",
+      "9e1f3b2f"
     ],
     "datasets": [
       {
@@ -16528,7 +16579,8 @@ window.BENCHMARK_DATA = {
           386.0018261841365,
           785.9793356577555,
           781.5178226062229,
-          800.8711196899415
+          800.8711196899415,
+          860.8331369400024
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -16667,6 +16719,7 @@ window.BENCHMARK_DATA = {
           1120,
           1096,
           1096,
+          1040,
           1040,
           1040,
           1040,
@@ -17171,7 +17224,8 @@ window.BENCHMARK_DATA = {
           657.1309299468994,
           1372.1475387300763,
           1248.890454837254,
-          1344.8019444783529
+          1344.8019444783529,
+          1363.128935623169
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -17183,6 +17237,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          3968,
           3968,
           3968,
           3968,
@@ -19359,6 +19414,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 15:02:42 2026 \u002B0100",
         "message": "chore: Bump System.Text.Json from 11.0.0 to 11.0.1 (#2289)"
+      },
+      {
+        "sha": "9e1f3b2fa6783570010b1d2d6844930f35380aec",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 18:22:27 2026 \u002B0100",
+        "message": "feat: detect AWS CodeBuild as a build server (#2288)"
       }
     ],
     "labels": [
@@ -19670,7 +19731,8 @@ window.BENCHMARK_DATA = {
       "aa67ca72",
       "6e08aed1",
       "cdea7495",
-      "1a10ce90"
+      "1a10ce90",
+      "9e1f3b2f"
     ],
     "datasets": [
       {
@@ -19985,7 +20047,8 @@ window.BENCHMARK_DATA = {
           742.7285217444102,
           1326.7340513865154,
           1312.9692133494787,
-          1348.024323599679
+          1348.024323599679,
+          1388.643839263916
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -20155,6 +20218,7 @@ window.BENCHMARK_DATA = {
           1464,
           1464,
           1464,
+          1440,
           1440,
           1440,
           1440,
@@ -20628,7 +20692,8 @@ window.BENCHMARK_DATA = {
           395.33368253707886,
           827.8231353759766,
           781.0398996898106,
-          759.0148508889334
+          759.0148508889334,
+          777.2687161127726
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -20640,6 +20705,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2768,
           2768,
           2768,
           2768,
