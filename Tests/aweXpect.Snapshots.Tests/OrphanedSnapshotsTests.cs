@@ -311,6 +311,7 @@ public sealed class OrphanedSnapshotsTests
 		[Arguments("TF_BUILD")]
 		[Arguments("JENKINS_URL")]
 		[Arguments("TEAMCITY_VERSION")]
+		[Arguments("CODEBUILD_BUILD_ID")]
 		public async Task WhenNotForced_AndABuildServerIsDetected_ShouldReportWithoutDeleting(string variable)
 		{
 			using EnvironmentScope _ = new((variable, "true"), ("AWEXPECT_ACCEPT_SNAPSHOTS", "1"));

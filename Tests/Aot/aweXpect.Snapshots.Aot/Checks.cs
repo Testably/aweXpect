@@ -297,7 +297,7 @@ internal static class Checks
 	/// </summary>
 	private static async Task WithoutBuildServer(Func<Task> act)
 	{
-		string[] variables = ["CI", "TF_BUILD", "JENKINS_URL", "TEAMCITY_VERSION",];
+		string[] variables = ["CI", "TF_BUILD", "JENKINS_URL", "TEAMCITY_VERSION", "CODEBUILD_BUILD_ID",];
 		string?[] values = variables.Select(Environment.GetEnvironmentVariable).ToArray();
 		try
 		{

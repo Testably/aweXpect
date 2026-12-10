@@ -560,6 +560,7 @@ public sealed partial class ThatSnapshot
 			[Arguments("TF_BUILD")]
 			[Arguments("JENKINS_URL")]
 			[Arguments("TEAMCITY_VERSION")]
+			[Arguments("CODEBUILD_BUILD_ID")]
 			public async Task WhenAcceptingAll_OnBuildServer_ShouldAccept(string buildServerVariable)
 			{
 				using EnvironmentScope environment = new((buildServerVariable, "true"));
@@ -581,6 +582,7 @@ public sealed partial class ThatSnapshot
 			[Arguments("TF_BUILD")]
 			[Arguments("JENKINS_URL")]
 			[Arguments("TEAMCITY_VERSION")]
+			[Arguments("CODEBUILD_BUILD_ID")]
 			public async Task WhenGloballyAcceptingNew_OnBuildServer_ShouldAccept(string buildServerVariable)
 			{
 				using EnvironmentScope environment = new((buildServerVariable, "true"));
@@ -597,6 +599,7 @@ public sealed partial class ThatSnapshot
 			[Arguments("TF_BUILD", "all")]
 			[Arguments("JENKINS_URL", "new")]
 			[Arguments("TEAMCITY_VERSION", "1")]
+			[Arguments("CODEBUILD_BUILD_ID", "all")]
 			[Arguments("CI", "invalid")]
 			public async Task WhenVariableIsSet_OnBuildServer_ShouldNotAccept(string buildServerVariable, string value)
 			{

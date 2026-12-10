@@ -14,7 +14,7 @@ namespace aweXpect.Snapshots.Tests.TestHelpers;
 internal sealed class EnvironmentScope : IDisposable
 {
 	private static readonly string[] Variables =
-		["AWEXPECT_ACCEPT_SNAPSHOTS", "CI", "TF_BUILD", "JENKINS_URL", "TEAMCITY_VERSION",];
+		["AWEXPECT_ACCEPT_SNAPSHOTS", "CI", "TF_BUILD", "JENKINS_URL", "TEAMCITY_VERSION", "CODEBUILD_BUILD_ID",];
 
 	private readonly CustomizationLifetime _acceptance;
 	private readonly Dictionary<string, string?> _originalValues = new();
