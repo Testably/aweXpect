@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Content": {
     "commits": [
       {
-        "sha": "b064da6fb584769f071524fdad4a1fa61dca0805",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 18:54:20 2026 \u002B0100",
-        "message": "feat: keep the concrete collection type after \u0060HasCount\u0060 (#2233)"
-      },
-      {
         "sha": "fdd52f8b55e25444b8794550ad7a51cd14d9a30d",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 09:07:12 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
+      },
+      {
+        "sha": "1a10ce90fbc16edc1965cdc6ab78c87ff2992f77",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 15:02:42 2026 \u002B0100",
+        "message": "chore: Bump System.Text.Json from 11.0.0 to 11.0.1 (#2289)"
       }
     ],
     "labels": [
-      "b064da6f",
       "fdd52f8b",
       "0e33e256",
       "2a62ad86",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "2147f9c8",
       "aa67ca72",
       "6e08aed1",
-      "cdea7495"
+      "cdea7495",
+      "1a10ce90"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          517.0757453782218,
           437.3508473909818,
           455.20010570379407,
           462.3440942764282,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           458.87905332247414,
           232.03659982681273,
           537.2051957675388,
-          499.9435294696263
+          499.9435294696263,
+          463.1845642498561
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1023.6763417380197,
           1109.6727924346924,
           1159.5077466964722,
           1138.531684728769,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           1005.440045674642,
           516.0675155639649,
           1048.3319162641253,
-          949.7494975603544
+          949.7494975603544,
+          1233.1253852844238
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "SuccessStatusCode": {
     "commits": [
       {
-        "sha": "b064da6fb584769f071524fdad4a1fa61dca0805",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 18:54:20 2026 \u002B0100",
-        "message": "feat: keep the concrete collection type after \u0060HasCount\u0060 (#2233)"
-      },
-      {
         "sha": "fdd52f8b55e25444b8794550ad7a51cd14d9a30d",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 09:07:12 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
+      },
+      {
+        "sha": "1a10ce90fbc16edc1965cdc6ab78c87ff2992f77",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 15:02:42 2026 \u002B0100",
+        "message": "chore: Bump System.Text.Json from 11.0.0 to 11.0.1 (#2289)"
       }
     ],
     "labels": [
-      "b064da6f",
       "fdd52f8b",
       "0e33e256",
       "2a62ad86",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "2147f9c8",
       "aa67ca72",
       "6e08aed1",
-      "cdea7495"
+      "cdea7495",
+      "1a10ce90"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          265.40309974125455,
           261.4811875138964,
           259.1669735174913,
           246.48609336217245,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           249.47380148569744,
           126.27942446072896,
           269.5935400644938,
-          231.16954374313354
+          231.16954374313354,
+          238.7114511013031
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          273.7211383672861,
           311.9154626982553,
           318.8561890675471,
           259.97975594202677,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           261.20063175473894,
           127.90399192060742,
           283.8237617492676,
-          241.70186479275043
+          241.70186479275043,
+          265.8987132708232
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "Header": {
     "commits": [
       {
-        "sha": "b064da6fb584769f071524fdad4a1fa61dca0805",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 18:54:20 2026 \u002B0100",
-        "message": "feat: keep the concrete collection type after \u0060HasCount\u0060 (#2233)"
-      },
-      {
         "sha": "fdd52f8b55e25444b8794550ad7a51cd14d9a30d",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 09:07:12 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
+      },
+      {
+        "sha": "1a10ce90fbc16edc1965cdc6ab78c87ff2992f77",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 15:02:42 2026 \u002B0100",
+        "message": "chore: Bump System.Text.Json from 11.0.0 to 11.0.1 (#2289)"
       }
     ],
     "labels": [
-      "b064da6f",
       "fdd52f8b",
       "0e33e256",
       "2a62ad86",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "2147f9c8",
       "aa67ca72",
       "6e08aed1",
-      "cdea7495"
+      "cdea7495",
+      "1a10ce90"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1014.6244319915771,
           926.5320099512736,
           979.5546503067017,
           1028.0884641011555,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           991.8176123301188,
           553.1822700500488,
           1028.5017397744316,
-          993.6875214894612
+          993.6875214894612,
+          1020.7091061909994
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          991.7179220835368,
           1069.379982130868,
           1115.9431325276694,
           1049.2287543370173,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           1002.4573347727458,
           550.2545048849923,
           1028.0293470110212,
-          916.4231993130276
+          916.4231993130276,
+          968.2011936187744
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1826,12 +1826,6 @@ window.BENCHMARK_DATA = {
   "ProblemDetails": {
     "commits": [
       {
-        "sha": "b064da6fb584769f071524fdad4a1fa61dca0805",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 18:54:20 2026 \u002B0100",
-        "message": "feat: keep the concrete collection type after \u0060HasCount\u0060 (#2233)"
-      },
-      {
         "sha": "fdd52f8b55e25444b8794550ad7a51cd14d9a30d",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 09:07:12 2026 \u002B0100",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
+      },
+      {
+        "sha": "1a10ce90fbc16edc1965cdc6ab78c87ff2992f77",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 15:02:42 2026 \u002B0100",
+        "message": "chore: Bump System.Text.Json from 11.0.0 to 11.0.1 (#2289)"
       }
     ],
     "labels": [
-      "b064da6f",
       "fdd52f8b",
       "0e33e256",
       "2a62ad86",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "2147f9c8",
       "aa67ca72",
       "6e08aed1",
-      "cdea7495"
+      "cdea7495",
+      "1a10ce90"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1950.9227373758952,
           1642.974104807927,
           1696.5584613482158,
           1929.689744567871,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           2187.8172233581545,
           1167.7431989034017,
           2077.4311340332033,
-          2007.1320208035982
+          2007.1320208035982,
+          2070.559457651774
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          21438.512998140774,
           16805.591070556642,
           17388.839400071363,
           22305.589117867607,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           21233.07518310547,
           9744.935862223307,
           22402.429549153647,
-          21497.609615071615
+          21497.609615071615,
+          21257.817628987632
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          34713,
           34712,
           34712,
           34713,
@@ -2412,6 +2411,7 @@ window.BENCHMARK_DATA = {
           34713,
           34712,
           34712,
+          34713,
           34713,
           34713,
           34713,
@@ -2433,12 +2433,6 @@ window.BENCHMARK_DATA = {
   },
   "QueryParameter": {
     "commits": [
-      {
-        "sha": "b064da6fb584769f071524fdad4a1fa61dca0805",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 18:54:20 2026 \u002B0100",
-        "message": "feat: keep the concrete collection type after \u0060HasCount\u0060 (#2233)"
-      },
       {
         "sha": "fdd52f8b55e25444b8794550ad7a51cd14d9a30d",
         "author": "Valentin Breu\u00DF",
@@ -2732,10 +2726,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
+      },
+      {
+        "sha": "1a10ce90fbc16edc1965cdc6ab78c87ff2992f77",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 15:02:42 2026 \u002B0100",
+        "message": "chore: Bump System.Text.Json from 11.0.0 to 11.0.1 (#2289)"
       }
     ],
     "labels": [
-      "b064da6f",
       "fdd52f8b",
       "0e33e256",
       "2a62ad86",
@@ -2784,14 +2783,14 @@ window.BENCHMARK_DATA = {
       "2147f9c8",
       "aa67ca72",
       "6e08aed1",
-      "cdea7495"
+      "cdea7495",
+      "1a10ce90"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          817.7940253575642,
           720.1493725776672,
           750.2420880794525,
           769.4332710412832,
@@ -2840,7 +2839,8 @@ window.BENCHMARK_DATA = {
           832.084029897054,
           386.0018261841365,
           785.9793356577555,
-          781.5178226062229
+          781.5178226062229,
+          800.8711196899415
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2916,7 +2916,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1350.5237522125244,
           1432.4226112365723,
           1483.5430296579996,
           1376.347441736857,
@@ -2965,7 +2964,8 @@ window.BENCHMARK_DATA = {
           1369.1682147979736,
           657.1309299468994,
           1372.1475387300763,
-          1248.890454837254
+          1248.890454837254,
+          1344.8019444783529
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3042,12 +3042,6 @@ window.BENCHMARK_DATA = {
   "RequestMessage": {
     "commits": [
       {
-        "sha": "b064da6fb584769f071524fdad4a1fa61dca0805",
-        "author": "Valentin Breu\u00DF",
-        "date": "Fri Nov 13 18:54:20 2026 \u002B0100",
-        "message": "feat: keep the concrete collection type after \u0060HasCount\u0060 (#2233)"
-      },
-      {
         "sha": "fdd52f8b55e25444b8794550ad7a51cd14d9a30d",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 09:07:12 2026 \u002B0100",
@@ -3340,10 +3334,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
+      },
+      {
+        "sha": "1a10ce90fbc16edc1965cdc6ab78c87ff2992f77",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 15:02:42 2026 \u002B0100",
+        "message": "chore: Bump System.Text.Json from 11.0.0 to 11.0.1 (#2289)"
       }
     ],
     "labels": [
-      "b064da6f",
       "fdd52f8b",
       "0e33e256",
       "2a62ad86",
@@ -3392,14 +3391,14 @@ window.BENCHMARK_DATA = {
       "2147f9c8",
       "aa67ca72",
       "6e08aed1",
-      "cdea7495"
+      "cdea7495",
+      "1a10ce90"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1336.8647300402324,
           1110.7660333193267,
           1159.6062160219465,
           1320.7541573842366,
@@ -3448,7 +3447,8 @@ window.BENCHMARK_DATA = {
           1347.0195799509684,
           742.7285217444102,
           1326.7340513865154,
-          1312.9692133494787
+          1312.9692133494787,
+          1348.024323599679
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3524,7 +3524,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          809.0224470774333,
           889.7762633005779,
           921.9958868707929,
           797.1925653457641,
@@ -3573,7 +3572,8 @@ window.BENCHMARK_DATA = {
           765.5407295227051,
           395.33368253707886,
           827.8231353759766,
-          781.0398996898106
+          781.0398996898106,
+          759.0148508889334
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
