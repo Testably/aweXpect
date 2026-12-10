@@ -1884,6 +1884,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
+      },
+      {
+        "sha": "1a10ce90fbc16edc1965cdc6ab78c87ff2992f77",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 15:02:42 2026 \u002B0100",
+        "message": "chore: Bump System.Text.Json from 11.0.0 to 11.0.1 (#2289)"
       }
     ],
     "labels": [
@@ -2200,7 +2206,8 @@ window.BENCHMARK_DATA = {
       "2147f9c8",
       "aa67ca72",
       "6e08aed1",
-      "cdea7495"
+      "cdea7495",
+      "1a10ce90"
     ],
     "datasets": [
       {
@@ -2520,7 +2527,8 @@ window.BENCHMARK_DATA = {
           816.4925971031189,
           854.6106224741254,
           874.6281478064401,
-          683.6529479393593
+          683.6529479393593,
+          652.9005443709237
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2701,6 +2709,7 @@ window.BENCHMARK_DATA = {
           992,
           992,
           992,
+          1000,
           1000,
           1000,
           1000,
@@ -3173,7 +3182,8 @@ window.BENCHMARK_DATA = {
           697.4818462644305,
           670.8032433646066,
           800.818434715271,
-          610.8633272806803
+          610.8633272806803,
+          544.1213463269747
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3185,6 +3195,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2776,
           2776,
           2776,
           2776,
@@ -5396,6 +5407,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
+      },
+      {
+        "sha": "1a10ce90fbc16edc1965cdc6ab78c87ff2992f77",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 15:02:42 2026 \u002B0100",
+        "message": "chore: Bump System.Text.Json from 11.0.0 to 11.0.1 (#2289)"
       }
     ],
     "labels": [
@@ -5712,7 +5729,8 @@ window.BENCHMARK_DATA = {
       "2147f9c8",
       "aa67ca72",
       "6e08aed1",
-      "cdea7495"
+      "cdea7495",
+      "1a10ce90"
     ],
     "datasets": [
       {
@@ -6032,7 +6050,8 @@ window.BENCHMARK_DATA = {
           4342.6253019060405,
           4216.9845387776695,
           5205.19815419515,
-          4257.6844738551545
+          4257.6844738551545,
+          3206.274075644357
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6357,7 +6376,8 @@ window.BENCHMARK_DATA = {
           24178,
           24178,
           24178,
-          24172
+          24172,
+          24178
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6685,7 +6705,8 @@ window.BENCHMARK_DATA = {
           5084.071580614363,
           4994.506567891439,
           5873.87653023856,
-          4665.714819335937
+          4665.714819335937,
+          3823.3145985921224
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -6697,6 +6718,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          25758,
           25758,
           25758,
           25758,
@@ -8848,6 +8870,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
+      },
+      {
+        "sha": "1a10ce90fbc16edc1965cdc6ab78c87ff2992f77",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 15:02:42 2026 \u002B0100",
+        "message": "chore: Bump System.Text.Json from 11.0.0 to 11.0.1 (#2289)"
       }
     ],
     "labels": [
@@ -9154,7 +9182,8 @@ window.BENCHMARK_DATA = {
       "2147f9c8",
       "aa67ca72",
       "6e08aed1",
-      "cdea7495"
+      "cdea7495",
+      "1a10ce90"
     ],
     "datasets": [
       {
@@ -9464,7 +9493,8 @@ window.BENCHMARK_DATA = {
           2445.2605865478517,
           2436.2597155253093,
           2923.8829149882,
-          2439.580002721151
+          2439.580002721151,
+          1907.1793665568034
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -9754,6 +9784,7 @@ window.BENCHMARK_DATA = {
           12654,
           12728,
           12728,
+          12654,
           12654,
           12654,
           12654,
@@ -10097,7 +10128,8 @@ window.BENCHMARK_DATA = {
           3587.601807022095,
           3381.0093906947545,
           3991.506005859375,
-          3218.312434895833
+          3218.312434895833,
+          2688.657949956258
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -10109,6 +10141,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          14443,
           14443,
           14443,
           14443,
@@ -12250,6 +12283,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Wed Dec 9 13:50:45 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 20.8.2 to 21.2.2 (#2285)"
+      },
+      {
+        "sha": "1a10ce90fbc16edc1965cdc6ab78c87ff2992f77",
+        "author": "Valentin Breu\u00DF",
+        "date": "Thu Dec 10 15:02:42 2026 \u002B0100",
+        "message": "chore: Bump System.Text.Json from 11.0.0 to 11.0.1 (#2289)"
       }
     ],
     "labels": [
@@ -12556,7 +12595,8 @@ window.BENCHMARK_DATA = {
       "2147f9c8",
       "aa67ca72",
       "6e08aed1",
-      "cdea7495"
+      "cdea7495",
+      "1a10ce90"
     ],
     "datasets": [
       {
@@ -12866,7 +12906,8 @@ window.BENCHMARK_DATA = {
           13381.811975751605,
           13339.83608681815,
           14672.6384958903,
-          10994.436330522809
+          10994.436330522809,
+          10168.55255991618
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -13156,6 +13197,7 @@ window.BENCHMARK_DATA = {
           25367,
           25440,
           25440,
+          25367,
           25367,
           25367,
           25367,
@@ -13499,7 +13541,8 @@ window.BENCHMARK_DATA = {
           321026.19876302086,
           347077.81461588544,
           384551.15792410716,
-          271704.9315359933
+          271704.9315359933,
+          255080.1251953125
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -13814,6 +13857,7 @@ window.BENCHMARK_DATA = {
           546622,
           546620,
           546622,
+          546620,
           546620
         ],
         "borderColor": "#FF671B",
