@@ -2262,6 +2262,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
@@ -2641,7 +2647,8 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
@@ -3024,7 +3031,8 @@ window.BENCHMARK_DATA = {
           5420.068218231201,
           11242.055203029087,
           5129.210885184152,
-          10611.82950768104
+          10611.82950768104,
+          5921.200338236491
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3260,6 +3268,7 @@ window.BENCHMARK_DATA = {
           1984,
           1984,
           1984,
+          1968,
           1968,
           1968,
           1968,
@@ -3803,7 +3812,8 @@ window.BENCHMARK_DATA = {
           167428.73360501803,
           386963.5083658854,
           162259.0263671875,
-          371228.7060221354
+          371228.7060221354,
+          218653.6638671875
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4191,7 +4201,8 @@ window.BENCHMARK_DATA = {
           590286,
           590287,
           590288,
-          590287
+          590287,
+          590226
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4582,7 +4593,8 @@ window.BENCHMARK_DATA = {
           9810.172728402275,
           20242.485229492188,
           9201.325701904298,
-          19486.961991373697
+          19486.961991373697,
+          13559.250869750977
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -4594,6 +4606,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          15680,
           15680,
           15680,
           15680,
@@ -7204,6 +7217,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
@@ -7576,7 +7595,8 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
@@ -7952,7 +7972,8 @@ window.BENCHMARK_DATA = {
           108.48770014444987,
           225.5298298937934,
           105.69020401579994,
-          221.70208094914753
+          221.70208094914753,
+          179.5572460969289
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -8148,6 +8169,7 @@ window.BENCHMARK_DATA = {
           512,
           512,
           512,
+          384,
           384,
           384,
           384,
@@ -8717,7 +8739,8 @@ window.BENCHMARK_DATA = {
           257.8566014289856,
           475.5873740832011,
           243.39599011739094,
-          493.1892315546672
+          493.1892315546672,
+          462.81089477539064
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -8729,6 +8752,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2008,
           2008,
           2008,
           2008,
@@ -9482,7 +9506,8 @@ window.BENCHMARK_DATA = {
           209.11198010444642,
           377.6024015426636,
           192.12702568372092,
-          381.50431394577026
+          381.50431394577026,
+          331.07210817337034
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -9844,6 +9869,7 @@ window.BENCHMARK_DATA = {
           1064,
           1064,
           1064,
+          1048,
           1048,
           1048,
           1048,
@@ -16717,6 +16743,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
@@ -17859,7 +17891,8 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
@@ -19005,7 +19038,8 @@ window.BENCHMARK_DATA = {
           52.847806700638365,
           103.28802754084269,
           52.8876338326014,
-          101.35079809335562
+          101.35079809335562,
+          77.46369345982869
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -20004,6 +20038,7 @@ window.BENCHMARK_DATA = {
           320,
           320,
           320,
+          272,
           272,
           272,
           272,
@@ -21310,7 +21345,8 @@ window.BENCHMARK_DATA = {
           125.0596752847944,
           248.37382640838624,
           122.68187555899986,
-          238.03236082394918
+          238.03236082394918,
+          240.4166205406189
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -21503,6 +21539,7 @@ window.BENCHMARK_DATA = {
           960,
           960,
           960,
+          1224,
           1224,
           1224,
           1224,
@@ -22896,7 +22933,8 @@ window.BENCHMARK_DATA = {
           122.0717317978541,
           242.6053648630778,
           118.14691812651498,
-          239.8072583357493
+          239.8072583357493,
+          189.23750739097596
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -22908,6 +22946,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          776,
           776,
           776,
           776,
@@ -25604,6 +25643,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
@@ -25983,7 +26028,8 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
@@ -26366,7 +26412,8 @@ window.BENCHMARK_DATA = {
           106.97998433846693,
           202.57097806930543,
           108.80670084953309,
-          202.52927587827045
+          202.52927587827045,
+          153.3088079770406
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -26571,6 +26618,7 @@ window.BENCHMARK_DATA = {
           520,
           392,
           392,
+          344,
           344,
           344,
           344,
@@ -27145,7 +27193,8 @@ window.BENCHMARK_DATA = {
           262.1332303560697,
           517.1035438537598,
           262.2421362059457,
-          507.80276768548146
+          507.80276768548146,
+          558.9968891779582
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -27157,6 +27206,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2304,
           2304,
           2304,
           2304,
@@ -27924,7 +27974,8 @@ window.BENCHMARK_DATA = {
           177.89563706715902,
           324.5405687967936,
           169.102760887146,
-          325.36332317988075
+          325.36332317988075,
+          286.5532347043355
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -27936,6 +27987,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          912,
           912,
           912,
           912,
@@ -35166,6 +35218,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
@@ -36308,7 +36366,8 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
@@ -37454,7 +37513,8 @@ window.BENCHMARK_DATA = {
           352.26926558358326,
           701.5158922195435,
           365.2568274644705,
-          696.3157033186692
+          696.3157033186692,
+          461.0641708691915
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -38441,6 +38501,7 @@ window.BENCHMARK_DATA = {
           600,
           600,
           600,
+          632,
           632,
           632,
           632,
@@ -39759,7 +39820,8 @@ window.BENCHMARK_DATA = {
           711.5294669696262,
           1300.8297415415445,
           668.7806585856846,
-          1340.2132884979249
+          1340.2132884979249,
+          1121.1499609629313
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -39952,6 +40014,7 @@ window.BENCHMARK_DATA = {
           3888,
           3888,
           3888,
+          4152,
           4152,
           4152,
           4152,
@@ -41345,7 +41408,8 @@ window.BENCHMARK_DATA = {
           349.18652252356213,
           670.6738552093506,
           333.80448191960653,
-          629.8158702116746
+          629.8158702116746,
+          495.7757932027181
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -41758,6 +41822,7 @@ window.BENCHMARK_DATA = {
           1264,
           1264,
           1264,
+          1248,
           1248,
           1248,
           1248,
@@ -48631,6 +48696,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
@@ -49773,7 +49844,8 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
@@ -50919,7 +50991,8 @@ window.BENCHMARK_DATA = {
           350.05979603987475,
           683.7017155965169,
           335.53154277801514,
-          679.7599414825439
+          679.7599414825439,
+          453.2859503882272
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -51906,6 +51979,7 @@ window.BENCHMARK_DATA = {
           648,
           648,
           648,
+          680,
           680,
           680,
           680,
@@ -53224,7 +53298,8 @@ window.BENCHMARK_DATA = {
           10971.965726579938,
           27592.91499546596,
           10091.081675938198,
-          27526.795334879556
+          27526.795334879556,
+          14115.135372416178
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -54375,7 +54450,8 @@ window.BENCHMARK_DATA = {
           33367,
           33367,
           33367,
-          33367
+          33367,
+          33361
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -54810,7 +54886,8 @@ window.BENCHMARK_DATA = {
           420.4994584151677,
           784.4051926294962,
           399.35768280710494,
-          790.3474360874721
+          790.3474360874721,
+          593.706658299764
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -55223,6 +55300,7 @@ window.BENCHMARK_DATA = {
           1408,
           1408,
           1408,
+          1392,
           1392,
           1392,
           1392,
@@ -57866,6 +57944,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
@@ -58303,7 +58387,8 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
@@ -58744,7 +58829,8 @@ window.BENCHMARK_DATA = {
           331.13126816068376,
           655.995093536377,
           311.13540495236714,
-          673.1616092046102
+          673.1616092046102,
+          480.7123553276062
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -59038,6 +59124,7 @@ window.BENCHMARK_DATA = {
           1576,
           1576,
           1576,
+          1488,
           1488,
           1488,
           1488,
@@ -59639,7 +59726,8 @@ window.BENCHMARK_DATA = {
           27449.164481026786,
           82993.44081333706,
           28617.152895100913,
-          83183.4884992327
+          83183.4884992327,
+          28857.524338785806
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -60085,7 +60173,8 @@ window.BENCHMARK_DATA = {
           5256,
           5252,
           5256,
-          5252
+          5252,
+          5256
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -62709,6 +62798,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
@@ -63146,7 +63241,8 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
@@ -63587,7 +63683,8 @@ window.BENCHMARK_DATA = {
           67.87980981667836,
           149.49416257540386,
           65.66902628739675,
-          138.54671118940627
+          138.54671118940627,
+          107.51864016907555
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -63881,6 +63978,7 @@ window.BENCHMARK_DATA = {
           320,
           320,
           320,
+          304,
           304,
           304,
           304,
@@ -64482,7 +64580,8 @@ window.BENCHMARK_DATA = {
           10080.427852085659,
           32375.682010904948,
           9581.400846354167,
-          32894.19399414062
+          32894.19399414062,
+          13836.475614420573
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -64928,6 +65027,7 @@ window.BENCHMARK_DATA = {
           5615,
           5614,
           5615,
+          5614,
           5614
         ],
         "borderColor": "#FF671B",
@@ -65363,7 +65463,8 @@ window.BENCHMARK_DATA = {
           120.84074880282084,
           240.3490301767985,
           121.84007055418832,
-          234.4444390296936
+          234.4444390296936,
+          178.8478810787201
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -65375,6 +65476,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          712,
           712,
           712,
           712,
@@ -68071,6 +68173,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
@@ -68450,7 +68558,8 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
@@ -68833,7 +68942,8 @@ window.BENCHMARK_DATA = {
           152.18998185225897,
           303.29281256993613,
           143.90160511221205,
-          302.4622389475505
+          302.4622389475505,
+          211.21239838600158
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -69038,6 +69148,7 @@ window.BENCHMARK_DATA = {
           656,
           528,
           528,
+          480,
           480,
           480,
           480,
@@ -69612,7 +69723,8 @@ window.BENCHMARK_DATA = {
           196.1567792892456,
           388.2132748921712,
           196.1965833077064,
-          372.60639807156156
+          372.60639807156156,
+          335.01633436339245
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -69624,6 +69736,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1608,
           1608,
           1608,
           1608,
@@ -70391,7 +70504,8 @@ window.BENCHMARK_DATA = {
           208.42797101338704,
           405.34074716567994,
           193.73003246386847,
-          391.91984249995306
+          391.91984249995306,
+          298.5898927370707
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -70760,6 +70874,7 @@ window.BENCHMARK_DATA = {
           848,
           848,
           848,
+          832,
           832,
           832,
           832,
@@ -73055,6 +73170,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
@@ -73434,7 +73555,8 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
@@ -73817,7 +73939,8 @@ window.BENCHMARK_DATA = {
           356.57284205300465,
           728.9301319122314,
           337.0086198193686,
-          692.4186604363578
+          692.4186604363578,
+          581.6612959543864
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -74053,6 +74176,7 @@ window.BENCHMARK_DATA = {
           1280,
           1280,
           1280,
+          1232,
           1232,
           1232,
           1232,
@@ -74596,7 +74720,8 @@ window.BENCHMARK_DATA = {
           1005.7563058308193,
           1894.469147491455,
           974.8487359364827,
-          1799.1590348561606
+          1799.1590348561606,
+          1692.2534309387206
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -74608,6 +74733,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          6744,
           6744,
           6744,
           6744,
@@ -75375,7 +75501,8 @@ window.BENCHMARK_DATA = {
           468.3211650689443,
           913.9575882639203,
           447.9823360443115,
-          912.7593485968454
+          912.7593485968454,
+          720.395244661967
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -75387,6 +75514,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          2240,
           2240,
           2240,
           2240,
@@ -78039,6 +78167,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
@@ -78418,7 +78552,8 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
@@ -78801,7 +78936,8 @@ window.BENCHMARK_DATA = {
           5843.4921297345845,
           12155.44367980957,
           5799.643944331578,
-          12106.046825953892
+          12106.046825953892,
+          7401.163419596354
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -79040,6 +79176,7 @@ window.BENCHMARK_DATA = {
           1712,
           1712,
           1712,
+          1720,
           1720,
           1720,
           1720,
@@ -79580,7 +79717,8 @@ window.BENCHMARK_DATA = {
           18804.13570513044,
           39844.235146658764,
           17819.651563371932,
-          41855.20494384765
+          41855.20494384765,
+          24195.014613560266
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -79968,7 +80106,8 @@ window.BENCHMARK_DATA = {
           18609,
           18609,
           18609,
-          18609
+          18609,
+          18608
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -80359,7 +80498,8 @@ window.BENCHMARK_DATA = {
           5617.74110848563,
           10614.978867750902,
           5486.571998596191,
-          10812.595831298828
+          10812.595831298828,
+          6872.307715861002
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -80371,6 +80511,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          1824,
           1824,
           1824,
           1824,
@@ -83023,6 +83164,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
@@ -83402,7 +83549,8 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
@@ -83785,7 +83933,8 @@ window.BENCHMARK_DATA = {
           5632.7319922814,
           11348.616731916156,
           5513.876316070557,
-          11607.53702697754
+          11607.53702697754,
+          6983.780033365885
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -84024,6 +84173,7 @@ window.BENCHMARK_DATA = {
           2192,
           2192,
           2192,
+          2200,
           2200,
           2200,
           2200,
@@ -84564,7 +84714,8 @@ window.BENCHMARK_DATA = {
           26878.25502886091,
           58196.62523193359,
           25988.426985677084,
-          59894.211861165364
+          59894.211861165364,
+          34877.68663330078
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -84897,6 +85048,7 @@ window.BENCHMARK_DATA = {
           23553,
           23553,
           23554,
+          23553,
           23553,
           23553,
           23553,
@@ -85343,7 +85495,8 @@ window.BENCHMARK_DATA = {
           10776.80194561298,
           20995.291127522785,
           10968.67904663086,
-          21094.6093183245
+          21094.6093183245,
+          13549.040436808269
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -85355,6 +85508,7 @@ window.BENCHMARK_DATA = {
         "label": "TUnit memory",
         "unit": "b",
         "data": [
+          2920,
           2920,
           2920,
           2920,
@@ -86087,6 +86241,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
@@ -86146,7 +86306,8 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
@@ -86209,7 +86370,8 @@ window.BENCHMARK_DATA = {
           107.25256298269544,
           191.359629375594,
           107.56431562105814,
-          191.9127478122711
+          191.9127478122711,
+          130.6422770023346
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -86240,6 +86402,7 @@ window.BENCHMARK_DATA = {
           280,
           280,
           280,
+          208,
           208,
           208,
           208,
@@ -86348,7 +86511,8 @@ window.BENCHMARK_DATA = {
           109.29321270783743,
           196.9346995830536,
           107.0128076842853,
-          203.756797177451
+          203.756797177451,
+          204.8221119562785
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -86360,6 +86524,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          928,
           928,
           928,
           928,
@@ -86487,7 +86652,8 @@ window.BENCHMARK_DATA = {
           127.9995529015859,
           353.2022809248704,
           122.62187163035075,
-          349.3789752960205
+          349.3789752960205,
+          311.00543279647826
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -86518,6 +86684,7 @@ window.BENCHMARK_DATA = {
           704,
           704,
           704,
+          488,
           488,
           488,
           488,
