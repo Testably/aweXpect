@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "JsonString": {
     "commits": [
       {
-        "sha": "2a62ad8674b05c417ac1706648ae97ddb626a7a7",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 16:45:19 2026 \u002B0100",
-        "message": "docs: document custom reflection filters with IFilter\u003CT\u003E (#2235)"
-      },
-      {
         "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:17:41 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
-      "2a62ad86",
       "168708ba",
       "165d849c",
       "8d553589",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2058.8478884015763,
           1570.2913469587054,
           1147.9334779103597,
           1558.9935485839844,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           1253.6755475997925,
           1355.192035293579,
           1352.3480644226074,
-          1330.8615505511943
+          1330.8615505511943,
+          1360.1832032521565
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          15816.16332397461,
           10612.792774454752,
           7420.806349618094,
           11256.454472859701,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           7736.966302490235,
           10075.258180745443,
           10053.034471638997,
-          9917.183857218424
+          9917.183857218424,
+          9589.348918660482
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "ParsedJson": {
     "commits": [
       {
-        "sha": "2a62ad8674b05c417ac1706648ae97ddb626a7a7",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 16:45:19 2026 \u002B0100",
-        "message": "docs: document custom reflection filters with IFilter\u003CT\u003E (#2235)"
-      },
-      {
         "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:17:41 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
-      "2a62ad86",
       "168708ba",
       "165d849c",
       "8d553589",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1676.4170036315918,
           1238.1155279795328,
           899.6161713233361,
           1234.330842238206,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           1011.114630154201,
           1054.548059463501,
           1057.786566543579,
-          1048.8366906483968
+          1048.8366906483968,
+          1035.4786572089563
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          14567.960927690778,
           10309.240846761068,
           6374.6357518514,
           10079.915719604493,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           7381.546146138509,
           9350.944090706962,
           9317.325201416015,
-          8908.205393473307
+          8908.205393473307,
+          8853.436485799153
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "JsonArrayElements": {
     "commits": [
       {
-        "sha": "2a62ad8674b05c417ac1706648ae97ddb626a7a7",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 16:45:19 2026 \u002B0100",
-        "message": "docs: document custom reflection filters with IFilter\u003CT\u003E (#2235)"
-      },
-      {
         "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:17:41 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
-      "2a62ad86",
       "168708ba",
       "165d849c",
       "8d553589",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          5598.200395711263,
           3977.255155436198,
           3082.023422241211,
           3930.1094044276647,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           3329.5188811165945,
           3177.6956601460774,
           3197.863909912109,
-          3161.786282602946
+          3161.786282602946,
+          3186.4911374409994
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          47013.649282602164,
           28852.307739257812,
           20037.015616280692,
           29306.658829752603,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           21233.61966596331,
           27987.287240835336,
           27896.45350748698,
-          27696.16341458834
+          27696.16341458834,
+          27279.226953125
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1761,7 +1761,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          61926,
           61926,
           61925,
           61926,
@@ -1810,7 +1809,8 @@ window.BENCHMARK_DATA = {
           61925,
           61925,
           61921,
-          61925
+          61925,
+          61921
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1825,12 +1825,6 @@ window.BENCHMARK_DATA = {
   },
   "JsonArrayInAnyOrder": {
     "commits": [
-      {
-        "sha": "2a62ad8674b05c417ac1706648ae97ddb626a7a7",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 16:45:19 2026 \u002B0100",
-        "message": "docs: document custom reflection filters with IFilter\u003CT\u003E (#2235)"
-      },
       {
         "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
         "author": "Valentin Breu\u00DF",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
-      "2a62ad86",
       "168708ba",
       "165d849c",
       "8d553589",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          9486.64380645752,
           7342.673422749837,
           5257.23058013916,
           7429.273041945237,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           5510.159613389235,
           6446.52994333903,
           6354.137908935547,
-          6371.763154602051
+          6371.763154602051,
+          6290.083246866862
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          305783.7684570312,
           203509.84056803386,
           149832.75021972656,
           209714.65994466146,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           157802.75393880208,
           196948.65885416666,
           193229.73321063703,
-          182302.97762044272
+          182302.97762044272,
+          189387.92306315104
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          521594,
           521594,
           521594,
           521594,
@@ -2418,7 +2417,8 @@ window.BENCHMARK_DATA = {
           521594,
           521542,
           521542,
-          521542
+          521542,
+          521541
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2433,12 +2433,6 @@ window.BENCHMARK_DATA = {
   },
   "JsonEquality": {
     "commits": [
-      {
-        "sha": "2a62ad8674b05c417ac1706648ae97ddb626a7a7",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 16:45:19 2026 \u002B0100",
-        "message": "docs: document custom reflection filters with IFilter\u003CT\u003E (#2235)"
-      },
       {
         "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
         "author": "Valentin Breu\u00DF",
@@ -2732,10 +2726,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
-      "2a62ad86",
       "168708ba",
       "165d849c",
       "8d553589",
@@ -2784,14 +2783,14 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2818.816363408015,
           2225.2072611490885,
           1618.5895068828877,
           2240.683801269531,
@@ -2840,7 +2839,8 @@ window.BENCHMARK_DATA = {
           1798.4768510182698,
           2039.1997203826904,
           2084.2023010253906,
-          2007.278826077779
+          2007.278826077779,
+          2034.7451811570388
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2916,7 +2916,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1924.7826216561455,
           1456.7714762006487,
           1102.2807806559972,
           1480.386786680955,
@@ -2965,7 +2964,8 @@ window.BENCHMARK_DATA = {
           1203.0996972401938,
           1522.4493593851726,
           1519.388937632243,
-          1484.3781036376954
+          1484.3781036376954,
+          1519.571584447225
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3042,12 +3042,6 @@ window.BENCHMARK_DATA = {
   "JsonProperty": {
     "commits": [
       {
-        "sha": "2a62ad8674b05c417ac1706648ae97ddb626a7a7",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 16:45:19 2026 \u002B0100",
-        "message": "docs: document custom reflection filters with IFilter\u003CT\u003E (#2235)"
-      },
-      {
         "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:17:41 2026 \u002B0100",
@@ -3340,10 +3334,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
-      "2a62ad86",
       "168708ba",
       "165d849c",
       "8d553589",
@@ -3392,14 +3391,14 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2885.0640572139196,
           2195.7234739576065,
           1590.5607888148381,
           2188.2631207784016,
@@ -3448,7 +3447,8 @@ window.BENCHMARK_DATA = {
           1694.7950209208898,
           1776.4682613100324,
           1714.2320859273275,
-          1678.7350039164226
+          1678.7350039164226,
+          1695.9404543558755
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3524,7 +3524,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1726.8410040991646,
           1371.4680249140813,
           976.8218225751605,
           1427.9515432993571,
@@ -3573,7 +3572,8 @@ window.BENCHMARK_DATA = {
           1010.5007387797037,
           1644.497996194022,
           1576.246181869507,
-          1508.487572669983
+          1508.487572669983,
+          1512.5425945281982
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3650,12 +3650,6 @@ window.BENCHMARK_DATA = {
   "JsonNestedPropertyChain": {
     "commits": [
       {
-        "sha": "2a62ad8674b05c417ac1706648ae97ddb626a7a7",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 16:45:19 2026 \u002B0100",
-        "message": "docs: document custom reflection filters with IFilter\u003CT\u003E (#2235)"
-      },
-      {
         "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:17:41 2026 \u002B0100",
@@ -3948,10 +3942,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
-      "2a62ad86",
       "168708ba",
       "165d849c",
       "8d553589",
@@ -4000,14 +3999,14 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2309.646298272269,
           1727.4072344853328,
           1406.6673278808594,
           1785.3433166231428,
@@ -4056,7 +4055,8 @@ window.BENCHMARK_DATA = {
           1372.1907426198325,
           1486.9288809458415,
           1439.812059911092,
-          1408.3010692596436
+          1408.3010692596436,
+          1430.2175524393717
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -4132,7 +4132,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1113.685952259944,
           912.6859992980957,
           636.4568579355875,
           983.1928201039632,
@@ -4181,7 +4180,8 @@ window.BENCHMARK_DATA = {
           636.4818433125814,
           1221.8996298472086,
           1169.374522481646,
-          1075.7278292338053
+          1075.7278292338053,
+          1042.2858717600504
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4258,12 +4258,6 @@ window.BENCHMARK_DATA = {
   "JsonPropertyChain": {
     "commits": [
       {
-        "sha": "2a62ad8674b05c417ac1706648ae97ddb626a7a7",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 16:45:19 2026 \u002B0100",
-        "message": "docs: document custom reflection filters with IFilter\u003CT\u003E (#2235)"
-      },
-      {
         "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:17:41 2026 \u002B0100",
@@ -4556,10 +4550,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
-      "2a62ad86",
       "168708ba",
       "165d849c",
       "8d553589",
@@ -4608,14 +4607,14 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          3028.885240827288,
           2308.417560831706,
           1672.5219985521758,
           2279.2019411722817,
@@ -4664,7 +4663,8 @@ window.BENCHMARK_DATA = {
           1908.5083950587682,
           2121.5108855111257,
           2097.728723907471,
-          2063.8629605429514
+          2063.8629605429514,
+          2085.2030614217124
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -4740,7 +4740,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1287.3439084370932,
           1044.5883081876314,
           692.1783562440139,
           1091.299385770162,
@@ -4789,7 +4788,8 @@ window.BENCHMARK_DATA = {
           700.6410274505615,
           1372.4805351257323,
           1333.9097789764405,
-          1310.5143447875976
+          1310.5143447875976,
+          1266.9011850992838
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4866,12 +4866,6 @@ window.BENCHMARK_DATA = {
   "JsonStringCollection": {
     "commits": [
       {
-        "sha": "2a62ad8674b05c417ac1706648ae97ddb626a7a7",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 16:45:19 2026 \u002B0100",
-        "message": "docs: document custom reflection filters with IFilter\u003CT\u003E (#2235)"
-      },
-      {
         "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:17:41 2026 \u002B0100",
@@ -5164,10 +5158,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
-      "2a62ad86",
       "168708ba",
       "165d849c",
       "8d553589",
@@ -5216,14 +5215,14 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          165714.77732496994,
           128654.12287248884,
           95319.93937988281,
           127915.18600027902,
@@ -5272,7 +5271,8 @@ window.BENCHMARK_DATA = {
           102771.90368652344,
           112966.0503540039,
           112464.8412109375,
-          112959.52493722098
+          112959.52493722098,
+          112446.35661097935
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -5348,7 +5348,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          189596.19259440104,
           153259.51948242186,
           107020.64623151507,
           151017.21895345053,
@@ -5397,7 +5396,8 @@ window.BENCHMARK_DATA = {
           117149.52016775949,
           137711.00291341144,
           135454.05493164062,
-          134553.8262939453
+          134553.8262939453,
+          134701.34609375
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -5409,7 +5409,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          266950,
           266950,
           266936,
           266950,
@@ -5458,6 +5457,7 @@ window.BENCHMARK_DATA = {
           266936,
           266882,
           266883,
+          266883,
           266883
         ],
         "borderColor": "#FF671B",
@@ -5473,12 +5473,6 @@ window.BENCHMARK_DATA = {
   },
   "JsonStringExpectations": {
     "commits": [
-      {
-        "sha": "2a62ad8674b05c417ac1706648ae97ddb626a7a7",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 16:45:19 2026 \u002B0100",
-        "message": "docs: document custom reflection filters with IFilter\u003CT\u003E (#2235)"
-      },
       {
         "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
         "author": "Valentin Breu\u00DF",
@@ -5772,10 +5766,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
-      "2a62ad86",
       "168708ba",
       "165d849c",
       "8d553589",
@@ -5824,14 +5823,14 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2623.2672211783274,
           2116.6854934692383,
           1427.6305626460485,
           2089.269470469157,
@@ -5880,7 +5879,8 @@ window.BENCHMARK_DATA = {
           1505.4290936333794,
           1608.2382849375406,
           1594.6013019561767,
-          1585.9776185353596
+          1585.9776185353596,
+          1593.051466533116
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -5956,7 +5956,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1777.9219988505045,
           1504.9581300099692,
           1020.6364558293269,
           1479.5422579901558,
@@ -6005,7 +6004,8 @@ window.BENCHMARK_DATA = {
           1101.2257967631022,
           1506.7947757720947,
           1483.327898534139,
-          1482.607213719686
+          1482.607213719686,
+          1451.458405939738
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
