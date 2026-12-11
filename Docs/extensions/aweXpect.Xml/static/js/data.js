@@ -1902,6 +1902,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
@@ -2221,7 +2227,8 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
@@ -2544,7 +2551,8 @@ window.BENCHMARK_DATA = {
           683.6529479393593,
           652.9005443709237,
           941.5249715805054,
-          441.2102242537907
+          441.2102242537907,
+          788.106758411114
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2725,6 +2733,7 @@ window.BENCHMARK_DATA = {
           992,
           992,
           992,
+          1000,
           1000,
           1000,
           1000,
@@ -3203,7 +3212,8 @@ window.BENCHMARK_DATA = {
           610.8633272806803,
           544.1213463269747,
           662.4126829734215,
-          331.5600162506104
+          331.5600162506104,
+          834.0124972207205
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3215,6 +3225,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2776,
           2776,
           2776,
           2776,
@@ -5447,6 +5458,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
@@ -5766,7 +5783,8 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
@@ -6089,7 +6107,8 @@ window.BENCHMARK_DATA = {
           4257.6844738551545,
           3206.274075644357,
           4219.823767525809,
-          2361.1638990129745
+          2361.1638990129745,
+          5289.831132888794
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6417,7 +6436,8 @@ window.BENCHMARK_DATA = {
           24172,
           24178,
           24172,
-          24178
+          24178,
+          24179
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6748,7 +6768,8 @@ window.BENCHMARK_DATA = {
           4665.714819335937,
           3823.3145985921224,
           5141.25036722819,
-          2670.3864669799805
+          2670.3864669799805,
+          6205.667897033692
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -6760,6 +6781,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          25758,
           25758,
           25758,
           25758,
@@ -8932,6 +8954,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
@@ -9241,7 +9269,8 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
@@ -9554,7 +9583,8 @@ window.BENCHMARK_DATA = {
           2439.580002721151,
           1907.1793665568034,
           2382.187427520752,
-          1313.3387895311628
+          1313.3387895311628,
+          2950.5133961995443
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -9844,6 +9874,7 @@ window.BENCHMARK_DATA = {
           12654,
           12728,
           12728,
+          12654,
           12654,
           12654,
           12654,
@@ -10193,7 +10224,8 @@ window.BENCHMARK_DATA = {
           3218.312434895833,
           2688.657949956258,
           3419.844620513916,
-          1792.0221092224122
+          1792.0221092224122,
+          3934.771928514753
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -10205,6 +10237,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          14443,
           14443,
           14443,
           14443,
@@ -12367,6 +12400,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Thu Dec 10 19:52:55 2026 \u002B0100",
         "message": "feat: add Type overloads to the attribute filters With and Without (#2291)"
+      },
+      {
+        "sha": "182ed682e61654121704f8b38f7801e1e2a81e87",
+        "author": "Valentin Breu\u00DF",
+        "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
+        "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
       }
     ],
     "labels": [
@@ -12676,7 +12715,8 @@ window.BENCHMARK_DATA = {
       "cdea7495",
       "1a10ce90",
       "9e1f3b2f",
-      "87017e0d"
+      "87017e0d",
+      "182ed682"
     ],
     "datasets": [
       {
@@ -12989,7 +13029,8 @@ window.BENCHMARK_DATA = {
           10994.436330522809,
           10168.55255991618,
           13337.198650653545,
-          6860.033586120606
+          6860.033586120606,
+          14128.945608011882
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -13279,6 +13320,7 @@ window.BENCHMARK_DATA = {
           25367,
           25440,
           25440,
+          25367,
           25367,
           25367,
           25367,
@@ -13628,7 +13670,8 @@ window.BENCHMARK_DATA = {
           271704.9315359933,
           255080.1251953125,
           352518.289453125,
-          165551.0497872489
+          165551.0497872489,
+          289410.2672526042
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -13946,7 +13989,8 @@ window.BENCHMARK_DATA = {
           546620,
           546620,
           546622,
-          546629
+          546629,
+          546550
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
