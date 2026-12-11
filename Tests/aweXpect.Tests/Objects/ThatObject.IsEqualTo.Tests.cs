@@ -318,7 +318,7 @@ public sealed partial class ThatObject
 					(float)5.0, 5.0
 				),
 				(
-					(decimal)6.1, (float)6.1
+					6.1m, (float)6.1
 				),
 				(
 					(byte)7, (short)7

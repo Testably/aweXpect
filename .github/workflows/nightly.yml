@@ -52,7 +52,8 @@ jobs:
                 uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
                 with:
                     dotnet-version: |
-                        10.0.3xx
+                        10.0.x
+                    global-json-file: global.json
             -   name: Run mutation tests
                 # The sampler writes into the live job log, because a runner that runs out of memory is torn down
                 # before `if: always()` steps run, so anything it left in an artifact is lost. It has to be reaped
@@ -108,7 +109,8 @@ jobs:
                 uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
                 with:
                     dotnet-version: |
-                        10.0.3xx
+                        10.0.x
+                    global-json-file: global.json
             -   name: Run mutation tests
                 # The sampler writes into the live job log, because a runner that runs out of memory is torn down
                 # before `if: always()` steps run, so anything it left in an artifact is lost. It has to be reaped
@@ -150,7 +152,8 @@ jobs:
                 uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
                 with:
                     dotnet-version: |
-                        10.0.3xx
+                        10.0.x
+                    global-json-file: global.json
             -   name: Run mutation tests
                 run: ./build.sh MutationTestsDashboard
                 env:
