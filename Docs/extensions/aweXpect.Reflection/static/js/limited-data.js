@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "TypeHasAttribute": {
     "commits": [
       {
-        "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 17:17:41 2026 \u002B0100",
-        "message": "test: guard that public APIs take params arrays instead of params collections (#2238)"
-      },
-      {
         "sha": "165d849cf549f5e635f95ce866cffacc10b9a4f2",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:17:50 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
         "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
+      },
+      {
+        "sha": "3d7ec48ae7daf56fa5d78f3daaa3ba49a0863feb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
+        "message": "ci: exclude .github from code coverage (#2293)"
       }
     ],
     "labels": [
-      "168708ba",
       "165d849c",
       "8d553589",
       "fc5718b5",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "1a10ce90",
       "9e1f3b2f",
       "87017e0d",
-      "182ed682"
+      "182ed682",
+      "3d7ec48a"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          399.85945279781635,
           723.69710790194,
           573.8681906920212,
           571.6124097188314,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           697.145377599276,
           604.805812072754,
           747.5008683522542,
-          775.1124651908874
+          775.1124651908874,
+          555.7225580851238
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          465.143413734436,
           906.3112679799398,
           614.8792165347508,
           708.2926327387491,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           853.7454191207886,
           611.8760157903035,
           928.7244104385376,
-          917.7531812667846
+          917.7531812667846,
+          671.8631757100424
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "TypeIsNotStatic": {
     "commits": [
       {
-        "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 17:17:41 2026 \u002B0100",
-        "message": "test: guard that public APIs take params arrays instead of params collections (#2238)"
-      },
-      {
         "sha": "165d849cf549f5e635f95ce866cffacc10b9a4f2",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:17:50 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
         "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
+      },
+      {
+        "sha": "3d7ec48ae7daf56fa5d78f3daaa3ba49a0863feb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
+        "message": "ci: exclude .github from code coverage (#2293)"
       }
     ],
     "labels": [
-      "168708ba",
       "165d849c",
       "8d553589",
       "fc5718b5",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "1a10ce90",
       "9e1f3b2f",
       "87017e0d",
-      "182ed682"
+      "182ed682",
+      "3d7ec48a"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          50.21888511975606,
           100.90533879170052,
           84.19659837086995,
           106.8634962950434,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           102.5105324268341,
           82.75004363059998,
           105.26345615386963,
-          100.9708378485271
+          100.9708378485271,
+          81.19752480302539
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          109.9498834212621,
           220.5630968729655,
           199.92055597305298,
           171.23878921781267,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           234.4580127398173,
           207.1478317896525,
           226.32384654680888,
-          205.34344244003296
+          205.34344244003296,
+          178.99780525479997
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "TypesAreSealed": {
     "commits": [
       {
-        "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 17:17:41 2026 \u002B0100",
-        "message": "test: guard that public APIs take params arrays instead of params collections (#2238)"
-      },
-      {
         "sha": "165d849cf549f5e635f95ce866cffacc10b9a4f2",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:17:50 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
         "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
+      },
+      {
+        "sha": "3d7ec48ae7daf56fa5d78f3daaa3ba49a0863feb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
+        "message": "ci: exclude .github from code coverage (#2293)"
       }
     ],
     "labels": [
-      "168708ba",
       "165d849c",
       "8d553589",
       "fc5718b5",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "1a10ce90",
       "9e1f3b2f",
       "87017e0d",
-      "182ed682"
+      "182ed682",
+      "3d7ec48a"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          863.3431650161743,
           1874.1453161875406,
           1125.719590886434,
           1357.2476061503091,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           1877.5492079808162,
           1125.110948426383,
           1919.417908008282,
-          1814.9904769897462
+          1814.9904769897462,
+          1452.550755773272
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          745.4747371037801,
           1618.4894975026448,
           1003.8068701426188,
           1088.0934505462646,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           1461.01182346344,
           1018.2521480560303,
           1539.995709991455,
-          1478.0727882385254
+          1478.0727882385254,
+          1161.6696873982748
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1762,7 +1762,6 @@ window.BENCHMARK_DATA = {
         "unit": "b",
         "data": [
           1953,
-          1953,
           1864,
           1953,
           1952,
@@ -1810,6 +1809,7 @@ window.BENCHMARK_DATA = {
           1864,
           1864,
           1953,
+          1864,
           1864
         ],
         "borderColor": "#FF671B",
@@ -1825,12 +1825,6 @@ window.BENCHMARK_DATA = {
   },
   "MethodsAreAsync": {
     "commits": [
-      {
-        "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 17:17:41 2026 \u002B0100",
-        "message": "test: guard that public APIs take params arrays instead of params collections (#2238)"
-      },
       {
         "sha": "165d849cf549f5e635f95ce866cffacc10b9a4f2",
         "author": "Valentin Breu\u00DF",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
         "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
+      },
+      {
+        "sha": "3d7ec48ae7daf56fa5d78f3daaa3ba49a0863feb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
+        "message": "ci: exclude .github from code coverage (#2293)"
       }
     ],
     "labels": [
-      "168708ba",
       "165d849c",
       "8d553589",
       "fc5718b5",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "1a10ce90",
       "9e1f3b2f",
       "87017e0d",
-      "182ed682"
+      "182ed682",
+      "3d7ec48a"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1284.0865934916906,
           2833.2230796813965,
           1735.664470799764,
           2041.4147120157877,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           2893.761799131121,
           1723.2127650334285,
           2888.088510660025,
-          2726.0819751194545
+          2726.0819751194545,
+          2162.2920282999676
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1969.9750873859111,
           3923.067861557007,
           2632.2565089634486,
           2910.6271767249473,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           3847.724265234811,
           2666.240417989095,
           3865.222141810826,
-          3816.9320286342077
+          3816.9320286342077,
+          2964.9904747009277
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2370,7 +2370,6 @@ window.BENCHMARK_DATA = {
         "unit": "b",
         "data": [
           3980,
-          3980,
           3977,
           3980,
           3977,
@@ -2417,6 +2416,7 @@ window.BENCHMARK_DATA = {
           3977,
           3981,
           3977,
+          3980,
           3980,
           3980
         ],
@@ -2433,12 +2433,6 @@ window.BENCHMARK_DATA = {
   },
   "TypeNullability": {
     "commits": [
-      {
-        "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 17:17:41 2026 \u002B0100",
-        "message": "test: guard that public APIs take params arrays instead of params collections (#2238)"
-      },
       {
         "sha": "165d849cf549f5e635f95ce866cffacc10b9a4f2",
         "author": "Valentin Breu\u00DF",
@@ -2732,10 +2726,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
         "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
+      },
+      {
+        "sha": "3d7ec48ae7daf56fa5d78f3daaa3ba49a0863feb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
+        "message": "ci: exclude .github from code coverage (#2293)"
       }
     ],
     "labels": [
-      "168708ba",
       "165d849c",
       "8d553589",
       "fc5718b5",
@@ -2784,14 +2783,14 @@ window.BENCHMARK_DATA = {
       "1a10ce90",
       "9e1f3b2f",
       "87017e0d",
-      "182ed682"
+      "182ed682",
+      "3d7ec48a"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          164.98405090400152,
           396.78811791737877,
           272.1361211630014,
           342.1413635889689,
@@ -2840,7 +2839,8 @@ window.BENCHMARK_DATA = {
           359.8294883410136,
           269.52342456181844,
           396.47257299423217,
-          396.5064493247441
+          396.5064493247441,
+          284.70574340820315
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2916,7 +2916,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1171.7686840057372,
           2237.748608525594,
           1557.843075434367,
           1790.6894397735596,
@@ -2965,7 +2964,8 @@ window.BENCHMARK_DATA = {
           2248.8753972734726,
           1585.5686303456625,
           2359.548250579834,
-          2285.8992772783554
+          2285.8992772783554,
+          1886.9408061163765
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3042,12 +3042,6 @@ window.BENCHMARK_DATA = {
   "TypesDoNotDependOn": {
     "commits": [
       {
-        "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 17:17:41 2026 \u002B0100",
-        "message": "test: guard that public APIs take params arrays instead of params collections (#2238)"
-      },
-      {
         "sha": "165d849cf549f5e635f95ce866cffacc10b9a4f2",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:17:50 2026 \u002B0100",
@@ -3340,10 +3334,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
         "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
+      },
+      {
+        "sha": "3d7ec48ae7daf56fa5d78f3daaa3ba49a0863feb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
+        "message": "ci: exclude .github from code coverage (#2293)"
       }
     ],
     "labels": [
-      "168708ba",
       "165d849c",
       "8d553589",
       "fc5718b5",
@@ -3392,14 +3391,14 @@ window.BENCHMARK_DATA = {
       "1a10ce90",
       "9e1f3b2f",
       "87017e0d",
-      "182ed682"
+      "182ed682",
+      "3d7ec48a"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1343.5030736923218,
           2855.3971405029297,
           1688.1252978188652,
           2023.6311663114107,
@@ -3448,7 +3447,8 @@ window.BENCHMARK_DATA = {
           2887.586602783203,
           1715.0998397827148,
           2871.5376118251256,
-          2924.1401184082033
+          2924.1401184082033,
+          2290.9414800916397
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3466,7 +3466,7 @@ window.BENCHMARK_DATA = {
           2752,
           2752,
           2752,
-          2752,
+          2760,
           2760,
           2760,
           2760,
@@ -3524,7 +3524,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          167144.44462890626,
           302272.15218098956,
           189631.54771205358,
           240067.87388392858,
@@ -3573,7 +3572,8 @@ window.BENCHMARK_DATA = {
           302513.6690848214,
           190882.01529947916,
           286014.6981375558,
-          283513.84905133926
+          283513.84905133926,
+          240205.1275390625
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3585,7 +3585,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          17574,
           17577,
           17528,
           17577,
@@ -3633,6 +3632,7 @@ window.BENCHMARK_DATA = {
           17528,
           17577,
           17528,
+          17577,
           17577,
           17577
         ],
