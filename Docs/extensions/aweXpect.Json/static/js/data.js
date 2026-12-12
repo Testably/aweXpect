@@ -1926,6 +1926,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
         "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
+      },
+      {
+        "sha": "3d7ec48ae7daf56fa5d78f3daaa3ba49a0863feb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
+        "message": "ci: exclude .github from code coverage (#2293)"
       }
     ],
     "labels": [
@@ -2249,7 +2255,8 @@ window.BENCHMARK_DATA = {
       "1a10ce90",
       "9e1f3b2f",
       "87017e0d",
-      "182ed682"
+      "182ed682",
+      "3d7ec48a"
     ],
     "datasets": [
       {
@@ -2576,7 +2583,8 @@ window.BENCHMARK_DATA = {
           1355.192035293579,
           1352.3480644226074,
           1330.8615505511943,
-          1360.1832032521565
+          1360.1832032521565,
+          2104.629778289795
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2722,6 +2730,7 @@ window.BENCHMARK_DATA = {
           1264,
           1264,
           1264,
+          1136,
           1136,
           1136,
           1136,
@@ -3243,7 +3252,8 @@ window.BENCHMARK_DATA = {
           10075.258180745443,
           10053.034471638997,
           9917.183857218424,
-          9589.348918660482
+          9589.348918660482,
+          15378.828166416713
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3255,6 +3265,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          26144,
           26144,
           26144,
           26144,
@@ -5515,6 +5526,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
         "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
+      },
+      {
+        "sha": "3d7ec48ae7daf56fa5d78f3daaa3ba49a0863feb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
+        "message": "ci: exclude .github from code coverage (#2293)"
       }
     ],
     "labels": [
@@ -5838,7 +5855,8 @@ window.BENCHMARK_DATA = {
       "1a10ce90",
       "9e1f3b2f",
       "87017e0d",
-      "182ed682"
+      "182ed682",
+      "3d7ec48a"
     ],
     "datasets": [
       {
@@ -6165,7 +6183,8 @@ window.BENCHMARK_DATA = {
           1054.548059463501,
           1057.786566543579,
           1048.8366906483968,
-          1035.4786572089563
+          1035.4786572089563,
+          1737.6581193378993
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6311,6 +6330,7 @@ window.BENCHMARK_DATA = {
           1240,
           1240,
           1240,
+          1112,
           1112,
           1112,
           1112,
@@ -6832,7 +6852,8 @@ window.BENCHMARK_DATA = {
           9350.944090706962,
           9317.325201416015,
           8908.205393473307,
-          8853.436485799153
+          8853.436485799153,
+          14130.229169405424
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -6844,6 +6865,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          25312,
           25312,
           25312,
           25312,
@@ -9044,6 +9066,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
         "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
+      },
+      {
+        "sha": "3d7ec48ae7daf56fa5d78f3daaa3ba49a0863feb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
+        "message": "ci: exclude .github from code coverage (#2293)"
       }
     ],
     "labels": [
@@ -9357,7 +9385,8 @@ window.BENCHMARK_DATA = {
       "1a10ce90",
       "9e1f3b2f",
       "87017e0d",
-      "182ed682"
+      "182ed682",
+      "3d7ec48a"
     ],
     "datasets": [
       {
@@ -9674,7 +9703,8 @@ window.BENCHMARK_DATA = {
           3177.6956601460774,
           3197.863909912109,
           3161.786282602946,
-          3186.4911374409994
+          3186.4911374409994,
+          5501.884503291203
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -9857,6 +9887,7 @@ window.BENCHMARK_DATA = {
           3720,
           3720,
           3720,
+          3704,
           3704,
           3704,
           3704,
@@ -10321,7 +10352,8 @@ window.BENCHMARK_DATA = {
           27987.287240835336,
           27896.45350748698,
           27696.16341458834,
-          27279.226953125
+          27279.226953125,
+          46055.9326578776
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -10643,7 +10675,8 @@ window.BENCHMARK_DATA = {
           61925,
           61921,
           61925,
-          61921
+          61921,
+          61926
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -12523,6 +12556,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
         "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
+      },
+      {
+        "sha": "3d7ec48ae7daf56fa5d78f3daaa3ba49a0863feb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
+        "message": "ci: exclude .github from code coverage (#2293)"
       }
     ],
     "labels": [
@@ -12836,7 +12875,8 @@ window.BENCHMARK_DATA = {
       "1a10ce90",
       "9e1f3b2f",
       "87017e0d",
-      "182ed682"
+      "182ed682",
+      "3d7ec48a"
     ],
     "datasets": [
       {
@@ -13153,7 +13193,8 @@ window.BENCHMARK_DATA = {
           6446.52994333903,
           6354.137908935547,
           6371.763154602051,
-          6290.083246866862
+          6290.083246866862,
+          9410.91461617606
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -13289,6 +13330,7 @@ window.BENCHMARK_DATA = {
           7064,
           7064,
           7064,
+          6936,
           6936,
           6936,
           6936,
@@ -13800,7 +13842,8 @@ window.BENCHMARK_DATA = {
           196948.65885416666,
           193229.73321063703,
           182302.97762044272,
-          189387.92306315104
+          189387.92306315104,
+          296410.47432454425
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -14122,7 +14165,8 @@ window.BENCHMARK_DATA = {
           521542,
           521542,
           521542,
-          521541
+          521541,
+          521594
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -16002,6 +16046,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
         "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
+      },
+      {
+        "sha": "3d7ec48ae7daf56fa5d78f3daaa3ba49a0863feb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
+        "message": "ci: exclude .github from code coverage (#2293)"
       }
     ],
     "labels": [
@@ -16315,7 +16365,8 @@ window.BENCHMARK_DATA = {
       "1a10ce90",
       "9e1f3b2f",
       "87017e0d",
-      "182ed682"
+      "182ed682",
+      "3d7ec48a"
     ],
     "datasets": [
       {
@@ -16632,7 +16683,8 @@ window.BENCHMARK_DATA = {
           2039.1997203826904,
           2084.2023010253906,
           2007.278826077779,
-          2034.7451811570388
+          2034.7451811570388,
+          2995.2365705049956
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -16818,6 +16870,7 @@ window.BENCHMARK_DATA = {
           1288,
           1288,
           1288,
+          1296,
           1296,
           1296,
           1296,
@@ -17279,7 +17332,8 @@ window.BENCHMARK_DATA = {
           1522.4493593851726,
           1519.388937632243,
           1484.3781036376954,
-          1519.571584447225
+          1519.571584447225,
+          2033.2639742533365
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -17291,6 +17345,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2624,
           2624,
           2624,
           2624,
@@ -19481,6 +19536,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
         "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
+      },
+      {
+        "sha": "3d7ec48ae7daf56fa5d78f3daaa3ba49a0863feb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
+        "message": "ci: exclude .github from code coverage (#2293)"
       }
     ],
     "labels": [
@@ -19794,7 +19855,8 @@ window.BENCHMARK_DATA = {
       "1a10ce90",
       "9e1f3b2f",
       "87017e0d",
-      "182ed682"
+      "182ed682",
+      "3d7ec48a"
     ],
     "datasets": [
       {
@@ -20111,7 +20173,8 @@ window.BENCHMARK_DATA = {
           1776.4682613100324,
           1714.2320859273275,
           1678.7350039164226,
-          1695.9404543558755
+          1695.9404543558755,
+          2950.3160520281112
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -20294,6 +20357,7 @@ window.BENCHMARK_DATA = {
           2856,
           2856,
           2856,
+          2904,
           2904,
           2904,
           2904,
@@ -20758,7 +20822,8 @@ window.BENCHMARK_DATA = {
           1644.497996194022,
           1576.246181869507,
           1508.487572669983,
-          1512.5425945281982
+          1512.5425945281982,
+          1753.8595498891978
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -20770,6 +20835,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          6224,
           6224,
           6224,
           6224,
@@ -22258,6 +22324,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
         "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
+      },
+      {
+        "sha": "3d7ec48ae7daf56fa5d78f3daaa3ba49a0863feb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
+        "message": "ci: exclude .github from code coverage (#2293)"
       }
     ],
     "labels": [
@@ -22454,7 +22526,8 @@ window.BENCHMARK_DATA = {
       "1a10ce90",
       "9e1f3b2f",
       "87017e0d",
-      "182ed682"
+      "182ed682",
+      "3d7ec48a"
     ],
     "datasets": [
       {
@@ -22654,7 +22727,8 @@ window.BENCHMARK_DATA = {
           1486.9288809458415,
           1439.812059911092,
           1408.3010692596436,
-          1430.2175524393717
+          1430.2175524393717,
+          2358.2395318349204
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -22720,6 +22794,7 @@ window.BENCHMARK_DATA = {
           3024,
           3024,
           3024,
+          3072,
           3072,
           3072,
           3072,
@@ -23067,7 +23142,8 @@ window.BENCHMARK_DATA = {
           1221.8996298472086,
           1169.374522481646,
           1075.7278292338053,
-          1042.2858717600504
+          1042.2858717600504,
+          1104.9199822289604
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -23079,6 +23155,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          5152,
           5152,
           5152,
           5152,
@@ -24450,6 +24527,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
         "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
+      },
+      {
+        "sha": "3d7ec48ae7daf56fa5d78f3daaa3ba49a0863feb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
+        "message": "ci: exclude .github from code coverage (#2293)"
       }
     ],
     "labels": [
@@ -24646,7 +24729,8 @@ window.BENCHMARK_DATA = {
       "1a10ce90",
       "9e1f3b2f",
       "87017e0d",
-      "182ed682"
+      "182ed682",
+      "3d7ec48a"
     ],
     "datasets": [
       {
@@ -24846,7 +24930,8 @@ window.BENCHMARK_DATA = {
           2121.5108855111257,
           2097.728723907471,
           2063.8629605429514,
-          2085.2030614217124
+          2085.2030614217124,
+          3026.896460669381
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -24896,6 +24981,7 @@ window.BENCHMARK_DATA = {
           3744,
           3744,
           3744,
+          3872,
           3872,
           3872,
           3872,
@@ -25259,7 +25345,8 @@ window.BENCHMARK_DATA = {
           1372.4805351257323,
           1333.9097789764405,
           1310.5143447875976,
-          1266.9011850992838
+          1266.9011850992838,
+          1252.4625274658204
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -25271,6 +25358,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          5960,
           5960,
           5960,
           5960,
@@ -26300,6 +26388,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
         "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
+      },
+      {
+        "sha": "3d7ec48ae7daf56fa5d78f3daaa3ba49a0863feb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
+        "message": "ci: exclude .github from code coverage (#2293)"
       }
     ],
     "labels": [
@@ -26439,7 +26533,8 @@ window.BENCHMARK_DATA = {
       "1a10ce90",
       "9e1f3b2f",
       "87017e0d",
-      "182ed682"
+      "182ed682",
+      "3d7ec48a"
     ],
     "datasets": [
       {
@@ -26582,7 +26677,8 @@ window.BENCHMARK_DATA = {
           112966.0503540039,
           112464.8412109375,
           112959.52493722098,
-          112446.35661097935
+          112446.35661097935,
+          170711.36052058294
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -26594,6 +26690,7 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
+          67664,
           67664,
           67664,
           67664,
@@ -26881,7 +26978,8 @@ window.BENCHMARK_DATA = {
           137711.00291341144,
           135454.05493164062,
           134553.8262939453,
-          134701.34609375
+          134701.34609375,
+          194549.78658854167
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -27029,7 +27127,8 @@ window.BENCHMARK_DATA = {
           266882,
           266883,
           266883,
-          266883
+          266883,
+          266951
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -27865,6 +27964,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Fri Dec 11 21:47:52 2026 \u002B0100",
         "message": "ci: align the build pipeline with Mockolate and Testably.Abstractions (#2292)"
+      },
+      {
+        "sha": "3d7ec48ae7daf56fa5d78f3daaa3ba49a0863feb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
+        "message": "ci: exclude .github from code coverage (#2293)"
       }
     ],
     "labels": [
@@ -28004,7 +28109,8 @@ window.BENCHMARK_DATA = {
       "1a10ce90",
       "9e1f3b2f",
       "87017e0d",
-      "182ed682"
+      "182ed682",
+      "3d7ec48a"
     ],
     "datasets": [
       {
@@ -28147,7 +28253,8 @@ window.BENCHMARK_DATA = {
           1608.2382849375406,
           1594.6013019561767,
           1585.9776185353596,
-          1593.051466533116
+          1593.051466533116,
+          2823.1777053833007
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -28159,6 +28266,7 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
+          2400,
           2400,
           2400,
           2400,
@@ -28446,7 +28554,8 @@ window.BENCHMARK_DATA = {
           1506.7947757720947,
           1483.327898534139,
           1482.607213719686,
-          1451.458405939738
+          1451.458405939738,
+          1847.3686143557231
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -28458,6 +28567,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          4656,
           4656,
           4656,
           4656,
