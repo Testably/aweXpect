@@ -23,6 +23,7 @@ partial class Build
 				.SetProjectKey("Testably_aweXpect")
 				.AddVSTestReports(TestResultsDirectory / "*.trx")
 				.AddGenericCoveragePaths(TestResultsDirectory / "reports" / "SonarQube.xml")
+				.AddCoverageExclusions(".github/**")
 				.SetPullRequestOrBranchName(GitHubActions, BranchName)
 				.SetVersion(SemVer)
 				.SetQualityGateWait(GitHubActions?.IsPullRequest == true)
