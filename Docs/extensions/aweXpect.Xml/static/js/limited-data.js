@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Attribute": {
     "commits": [
       {
-        "sha": "165d849cf549f5e635f95ce866cffacc10b9a4f2",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 17:17:50 2026 \u002B0100",
-        "message": "feat: make the constructors of \u0060SnapshotMatch\u0060 and \u0060SnapshotMismatch\u0060 public (#2237)"
-      },
-      {
         "sha": "8d553589c74e106134d670fed039c90b982d9a2d",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:34:56 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
-      "165d849c",
       "8d553589",
       "fc5718b5",
       "5d0d05da",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          646.170018641154,
           752.7962532777053,
           470.07111568450927,
           533.9656011141263,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           441.2102242537907,
           788.106758411114,
           646.2230799538748,
-          469.0910066604614
+          469.0910066604614,
+          749.9906283158523
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          596.6469285147531,
           813.8868272145589,
           362.4126643400926,
           654.3925535837809,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           331.5600162506104,
           834.0124972207205,
           595.5295389720371,
-          359.03609929765975
+          359.03609929765975,
+          819.2223410924275
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "XmlString": {
     "commits": [
       {
-        "sha": "165d849cf549f5e635f95ce866cffacc10b9a4f2",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 17:17:50 2026 \u002B0100",
-        "message": "feat: make the constructors of \u0060SnapshotMatch\u0060 and \u0060SnapshotMismatch\u0060 public (#2237)"
-      },
-      {
         "sha": "8d553589c74e106134d670fed039c90b982d9a2d",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:34:56 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
-      "165d849c",
       "8d553589",
       "fc5718b5",
       "5d0d05da",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          3401.1106572469075,
           5076.69371693929,
           2735.976405588786,
           4032.9640670776366,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           2361.1638990129745,
           5289.831132888794,
           3423.1492078145343,
-          2637.2769388834636
+          2637.2769388834636,
+          5091.83118387858
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1029,7 +1029,6 @@ window.BENCHMARK_DATA = {
         "unit": "b",
         "data": [
           24179,
-          24179,
           24178,
           24179,
           24178,
@@ -1077,7 +1076,8 @@ window.BENCHMARK_DATA = {
           24178,
           24179,
           24178,
-          24179
+          24179,
+          24172
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          4029.8369710286456,
           5970.327434285482,
           2958.4171180725098,
           4462.370715332031,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           2670.3864669799805,
           6205.667897033692,
           4327.865326436361,
-          2885.1906359354657
+          2885.1906359354657,
+          5960.79625429426
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "ElementMatches": {
     "commits": [
       {
-        "sha": "165d849cf549f5e635f95ce866cffacc10b9a4f2",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 17:17:50 2026 \u002B0100",
-        "message": "feat: make the constructors of \u0060SnapshotMatch\u0060 and \u0060SnapshotMismatch\u0060 public (#2237)"
-      },
-      {
         "sha": "8d553589c74e106134d670fed039c90b982d9a2d",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:34:56 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
-      "165d849c",
       "8d553589",
       "fc5718b5",
       "5d0d05da",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1892.0608515058245,
           2808.840386904203,
           1423.7171019236246,
           2241.473960876465,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           1313.3387895311628,
           2950.5133961995443,
           2092.9033925374347,
-          1371.9955083211264
+          1371.9955083211264,
+          2857.0292485555015
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1651,7 +1651,6 @@ window.BENCHMARK_DATA = {
           12654,
           12654,
           12654,
-          12654,
           12728,
           12728,
           12654,
@@ -1685,7 +1684,8 @@ window.BENCHMARK_DATA = {
           12654,
           12654,
           12654,
-          12728
+          12728,
+          12654
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          2643.6571708092324,
           3832.8056579589843,
           2079.591823577881,
           3067.744758333479,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           1792.0221092224122,
           3934.771928514753,
           3015.6663237253824,
-          1981.7551737467447
+          1981.7551737467447,
+          3788.896615600586
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1826,12 +1826,6 @@ window.BENCHMARK_DATA = {
   "ElementOrder": {
     "commits": [
       {
-        "sha": "165d849cf549f5e635f95ce866cffacc10b9a4f2",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 17:17:50 2026 \u002B0100",
-        "message": "feat: make the constructors of \u0060SnapshotMatch\u0060 and \u0060SnapshotMismatch\u0060 public (#2237)"
-      },
-      {
         "sha": "8d553589c74e106134d670fed039c90b982d9a2d",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:34:56 2026 \u002B0100",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
-      "165d849c",
       "8d553589",
       "fc5718b5",
       "5d0d05da",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          10889.912614186605,
           14056.498024495442,
           7517.447546822684,
           10814.076622517903,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           6860.033586120606,
           14128.945608011882,
           10569.300564575195,
-          7612.064468129476
+          7612.064468129476,
+          14043.15941292899
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2259,7 +2259,6 @@ window.BENCHMARK_DATA = {
           25367,
           25367,
           25367,
-          25367,
           25440,
           25440,
           25367,
@@ -2293,7 +2292,8 @@ window.BENCHMARK_DATA = {
           25367,
           25367,
           25367,
-          25440
+          25440,
+          25367
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          221374.94620186943,
           289444.7764718192,
           178826.03356119792,
           215421.46290940506,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           165551.0497872489,
           289410.2672526042,
           257073.73629557292,
-          169457.9618389423
+          169457.9618389423,
+          287762.4452799479
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          544245,
           544246,
           544329,
           544246,
@@ -2418,7 +2417,8 @@ window.BENCHMARK_DATA = {
           546629,
           546550,
           546620,
-          546629
+          546629,
+          546550
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
