@@ -2280,6 +2280,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
@@ -2662,7 +2668,8 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
@@ -3048,7 +3055,8 @@ window.BENCHMARK_DATA = {
           10611.82950768104,
           5921.200338236491,
           5592.29392191569,
-          7950.745371500651
+          7950.745371500651,
+          7988.918689434345
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3284,6 +3292,7 @@ window.BENCHMARK_DATA = {
           1984,
           1984,
           1984,
+          1968,
           1968,
           1968,
           1968,
@@ -3833,7 +3842,8 @@ window.BENCHMARK_DATA = {
           371228.7060221354,
           218653.6638671875,
           181846.7142578125,
-          243808.6156575521
+          243808.6156575521,
+          242242.30078125
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4224,7 +4234,8 @@ window.BENCHMARK_DATA = {
           590287,
           590226,
           590288,
-          590287
+          590287,
+          590288
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4618,7 +4629,8 @@ window.BENCHMARK_DATA = {
           19486.961991373697,
           13559.250869750977,
           10442.542740885418,
-          13836.020574297223
+          13836.020574297223,
+          13756.53676546537
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -5009,7 +5021,8 @@ window.BENCHMARK_DATA = {
           15680,
           15680,
           15680,
-          15680
+          15680,
+          15712
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -7261,6 +7274,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
@@ -7636,7 +7655,8 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
@@ -8015,7 +8035,8 @@ window.BENCHMARK_DATA = {
           221.70208094914753,
           179.5572460969289,
           112.08540710608165,
-          159.88651893933613
+          159.88651893933613,
+          161.81860349575678
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -8211,6 +8232,7 @@ window.BENCHMARK_DATA = {
           512,
           512,
           512,
+          384,
           384,
           384,
           384,
@@ -8786,7 +8808,8 @@ window.BENCHMARK_DATA = {
           493.1892315546672,
           462.81089477539064,
           265.02162412234713,
-          406.0832815851484
+          406.0832815851484,
+          395.7744136810303
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -8798,6 +8821,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2008,
           2008,
           2008,
           2008,
@@ -9557,7 +9581,8 @@ window.BENCHMARK_DATA = {
           381.50431394577026,
           331.07210817337034,
           208.18430075645446,
-          283.4532669703166
+          283.4532669703166,
+          293.1421337808882
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -9941,7 +9966,8 @@ window.BENCHMARK_DATA = {
           1048,
           1048,
           1048,
-          1048
+          1048,
+          1080
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -16813,6 +16839,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
@@ -17958,7 +17990,8 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
@@ -19107,7 +19140,8 @@ window.BENCHMARK_DATA = {
           101.35079809335562,
           77.46369345982869,
           54.99443846515247,
-          77.6362209870265
+          77.6362209870265,
+          78.13316120420184
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -20106,6 +20140,7 @@ window.BENCHMARK_DATA = {
           320,
           320,
           320,
+          272,
           272,
           272,
           272,
@@ -21418,7 +21453,8 @@ window.BENCHMARK_DATA = {
           238.03236082394918,
           240.4166205406189,
           132.25597836290086,
-          209.14103013674418
+          209.14103013674418,
+          196.79535803000132
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -21611,6 +21647,7 @@ window.BENCHMARK_DATA = {
           960,
           960,
           960,
+          1224,
           1224,
           1224,
           1224,
@@ -23010,7 +23047,8 @@ window.BENCHMARK_DATA = {
           239.8072583357493,
           189.23750739097596,
           127.00589990615845,
-          179.16996283531188
+          179.16996283531188,
+          183.56337503286508
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -23445,7 +23483,8 @@ window.BENCHMARK_DATA = {
           776,
           776,
           776,
-          776
+          776,
+          808
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -25739,6 +25778,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
@@ -26121,7 +26166,8 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
@@ -26507,7 +26553,8 @@ window.BENCHMARK_DATA = {
           202.52927587827045,
           153.3088079770406,
           110.81533129215241,
-          152.79167249997457
+          152.79167249997457,
+          156.60034086023057
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -26712,6 +26759,7 @@ window.BENCHMARK_DATA = {
           520,
           392,
           392,
+          344,
           344,
           344,
           344,
@@ -27292,7 +27340,8 @@ window.BENCHMARK_DATA = {
           507.80276768548146,
           558.9968891779582,
           274.754754952022,
-          413.0579889161246
+          413.0579889161246,
+          404.6440652211507
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -27304,6 +27353,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2304,
           2304,
           2304,
           2304,
@@ -28077,7 +28127,8 @@ window.BENCHMARK_DATA = {
           325.36332317988075,
           286.5532347043355,
           181.0110911812101,
-          245.59503034182958
+          245.59503034182958,
+          246.14649651600763
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -28468,7 +28519,8 @@ window.BENCHMARK_DATA = {
           912,
           912,
           912,
-          912
+          912,
+          944
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -35340,6 +35392,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
@@ -36485,7 +36543,8 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
@@ -37634,7 +37693,8 @@ window.BENCHMARK_DATA = {
           696.3157033186692,
           461.0641708691915,
           343.6548101220812,
-          532.9283347811017
+          532.9283347811017,
+          532.0664396286011
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -38621,6 +38681,7 @@ window.BENCHMARK_DATA = {
           600,
           600,
           600,
+          632,
           632,
           632,
           632,
@@ -39945,7 +40006,8 @@ window.BENCHMARK_DATA = {
           1340.2132884979249,
           1121.1499609629313,
           656.9575370152792,
-          1087.409496943156
+          1087.409496943156,
+          1060.028570175171
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -40138,6 +40200,7 @@ window.BENCHMARK_DATA = {
           3888,
           3888,
           3888,
+          4152,
           4152,
           4152,
           4152,
@@ -41537,7 +41600,8 @@ window.BENCHMARK_DATA = {
           629.8158702116746,
           495.7757932027181,
           319.14946943918864,
-          473.8493735949198
+          473.8493735949198,
+          505.2412336894444
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -41972,7 +42036,8 @@ window.BENCHMARK_DATA = {
           1248,
           1248,
           1248,
-          1248
+          1248,
+          1280
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -48844,6 +48909,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
@@ -49989,7 +50060,8 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
@@ -51138,7 +51210,8 @@ window.BENCHMARK_DATA = {
           679.7599414825439,
           453.2859503882272,
           337.91585569381715,
-          535.7564551671346
+          535.7564551671346,
+          517.57529296875
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -52125,6 +52198,7 @@ window.BENCHMARK_DATA = {
           648,
           648,
           648,
+          680,
           680,
           680,
           680,
@@ -53449,7 +53523,8 @@ window.BENCHMARK_DATA = {
           27526.795334879556,
           14115.135372416178,
           10858.886346435547,
-          15675.631435139974
+          15675.631435139974,
+          15612.163018798828
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -54603,6 +54678,7 @@ window.BENCHMARK_DATA = {
           33367,
           33361,
           33367,
+          33367,
           33367
         ],
         "borderColor": "#FF671B",
@@ -55041,7 +55117,8 @@ window.BENCHMARK_DATA = {
           790.3474360874721,
           593.706658299764,
           432.27042229358966,
-          565.9331790924073
+          565.9331790924073,
+          617.8147447586059
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -55476,7 +55553,8 @@ window.BENCHMARK_DATA = {
           1392,
           1392,
           1392,
-          1392
+          1392,
+          1424
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -58118,6 +58196,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
@@ -58558,7 +58642,8 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
@@ -59002,7 +59087,8 @@ window.BENCHMARK_DATA = {
           673.1616092046102,
           480.7123553276062,
           351.8259525299072,
-          476.71650794836194
+          476.71650794836194,
+          479.5402695792062
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -59296,6 +59382,7 @@ window.BENCHMARK_DATA = {
           1576,
           1576,
           1576,
+          1488,
           1488,
           1488,
           1488,
@@ -59903,7 +59990,8 @@ window.BENCHMARK_DATA = {
           83183.4884992327,
           28857.524338785806,
           28793.799283854165,
-          53590.403332519534
+          53590.403332519534,
+          53393.584781901045
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -60350,6 +60438,7 @@ window.BENCHMARK_DATA = {
           5252,
           5256,
           5252,
+          5256,
           5256,
           5256,
           5256
@@ -62994,6 +63083,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
@@ -63434,7 +63529,8 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
@@ -63878,7 +63974,8 @@ window.BENCHMARK_DATA = {
           138.54671118940627,
           107.51864016907555,
           68.90336151633944,
-          110.1803985675176
+          110.1803985675176,
+          98.46957757075627
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -64172,6 +64269,7 @@ window.BENCHMARK_DATA = {
           320,
           320,
           320,
+          304,
           304,
           304,
           304,
@@ -64779,7 +64877,8 @@ window.BENCHMARK_DATA = {
           32894.19399414062,
           13836.475614420573,
           9738.235532488141,
-          14749.02962137858
+          14749.02962137858,
+          14708.729273114886
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -65228,6 +65327,7 @@ window.BENCHMARK_DATA = {
           5614,
           5614,
           5615,
+          5615,
           5615
         ],
         "borderColor": "#FF671B",
@@ -65666,7 +65766,8 @@ window.BENCHMARK_DATA = {
           234.4444390296936,
           178.8478810787201,
           127.58924314975738,
-          178.1931303660075
+          178.1931303660075,
+          190.13616218933691
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -66101,7 +66202,8 @@ window.BENCHMARK_DATA = {
           712,
           712,
           712,
-          712
+          712,
+          744
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -68395,6 +68497,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
@@ -68777,7 +68885,8 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
@@ -69163,7 +69272,8 @@ window.BENCHMARK_DATA = {
           302.4622389475505,
           211.21239838600158,
           164.9760935817446,
-          223.30444933573406
+          223.30444933573406,
+          223.3874961596269
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -69368,6 +69478,7 @@ window.BENCHMARK_DATA = {
           656,
           528,
           528,
+          480,
           480,
           480,
           480,
@@ -69948,7 +70059,8 @@ window.BENCHMARK_DATA = {
           372.60639807156156,
           335.01633436339245,
           223.25044320310866,
-          321.718018023173
+          321.718018023173,
+          305.6583860397339
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -69960,6 +70072,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1608,
           1608,
           1608,
           1608,
@@ -70733,7 +70846,8 @@ window.BENCHMARK_DATA = {
           391.91984249995306,
           298.5898927370707,
           221.4173672835032,
-          320.35105663935343
+          320.35105663935343,
+          311.40348580678307
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -71124,7 +71238,8 @@ window.BENCHMARK_DATA = {
           832,
           832,
           832,
-          832
+          832,
+          864
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -73418,6 +73533,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
@@ -73800,7 +73921,8 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
@@ -74186,7 +74308,8 @@ window.BENCHMARK_DATA = {
           692.4186604363578,
           581.6612959543864,
           368.79473873547147,
-          537.8440486363003
+          537.8440486363003,
+          540.5782371520996
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -74422,6 +74545,7 @@ window.BENCHMARK_DATA = {
           1280,
           1280,
           1280,
+          1232,
           1232,
           1232,
           1232,
@@ -74971,7 +75095,8 @@ window.BENCHMARK_DATA = {
           1799.1590348561606,
           1692.2534309387206,
           1034.9999165168176,
-          1501.5984298161097
+          1501.5984298161097,
+          1442.0720734914144
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -74983,6 +75108,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          6744,
           6744,
           6744,
           6744,
@@ -75756,7 +75882,8 @@ window.BENCHMARK_DATA = {
           912.7593485968454,
           720.395244661967,
           472.4045556953975,
-          732.4126846949259
+          732.4126846949259,
+          915.93656762441
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -76147,7 +76274,8 @@ window.BENCHMARK_DATA = {
           2240,
           2240,
           2240,
-          2240
+          2240,
+          3008
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -78441,6 +78569,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
@@ -78823,7 +78957,8 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
@@ -79209,7 +79344,8 @@ window.BENCHMARK_DATA = {
           12106.046825953892,
           7401.163419596354,
           5816.965325491769,
-          8586.49585723877
+          8586.49585723877,
+          8385.856273651123
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -79448,6 +79584,7 @@ window.BENCHMARK_DATA = {
           1712,
           1712,
           1712,
+          1720,
           1720,
           1720,
           1720,
@@ -79994,7 +80131,8 @@ window.BENCHMARK_DATA = {
           41855.20494384765,
           24195.014613560266,
           18211.712180001396,
-          26689.05132838658
+          26689.05132838658,
+          26072.077364095054
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -80384,6 +80522,7 @@ window.BENCHMARK_DATA = {
           18609,
           18609,
           18608,
+          18609,
           18609,
           18609
         ],
@@ -80779,7 +80918,8 @@ window.BENCHMARK_DATA = {
           10812.595831298828,
           6872.307715861002,
           5354.719203313191,
-          7862.609771728516
+          7862.609771728516,
+          7820.316035679409
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -81170,7 +81310,8 @@ window.BENCHMARK_DATA = {
           1824,
           1824,
           1824,
-          1824
+          1824,
+          1888
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -83464,6 +83605,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
@@ -83846,7 +83993,8 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
@@ -84232,7 +84380,8 @@ window.BENCHMARK_DATA = {
           11607.53702697754,
           6983.780033365885,
           5369.844565073649,
-          7959.932896540715
+          7959.932896540715,
+          7923.046938069661
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -84471,6 +84620,7 @@ window.BENCHMARK_DATA = {
           2192,
           2192,
           2192,
+          2200,
           2200,
           2200,
           2200,
@@ -85017,7 +85167,8 @@ window.BENCHMARK_DATA = {
           59894.211861165364,
           34877.68663330078,
           25057.19618007115,
-          38084.85899135045
+          38084.85899135045,
+          37818.83251014123
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -85350,6 +85501,7 @@ window.BENCHMARK_DATA = {
           23553,
           23553,
           23554,
+          23553,
           23553,
           23553,
           23553,
@@ -85802,7 +85954,8 @@ window.BENCHMARK_DATA = {
           21094.6093183245,
           13549.040436808269,
           10629.3927961077,
-          15448.295946393695
+          15448.295946393695,
+          15219.109638759068
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -86193,7 +86346,8 @@ window.BENCHMARK_DATA = {
           2920,
           2920,
           2920,
-          2920
+          2920,
+          2992
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -86567,6 +86721,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
@@ -86629,7 +86789,8 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
@@ -86695,7 +86856,8 @@ window.BENCHMARK_DATA = {
           191.9127478122711,
           130.6422770023346,
           113.22234638532002,
-          152.1303501862746
+          152.1303501862746,
+          176.8452607154846
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -86726,6 +86888,7 @@ window.BENCHMARK_DATA = {
           280,
           280,
           280,
+          208,
           208,
           208,
           208,
@@ -86840,7 +87003,8 @@ window.BENCHMARK_DATA = {
           203.756797177451,
           204.8221119562785,
           114.63229756355285,
-          178.21925417014532
+          178.21925417014532,
+          167.66821614333563
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -86852,6 +87016,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          928,
           928,
           928,
           928,
@@ -86985,7 +87150,8 @@ window.BENCHMARK_DATA = {
           349.3789752960205,
           311.00543279647826,
           134.5740237077077,
-          186.3423830072085
+          186.3423830072085,
+          192.56333794593812
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -87056,7 +87222,8 @@ window.BENCHMARK_DATA = {
           488,
           488,
           488,
-          488
+          488,
+          520
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
