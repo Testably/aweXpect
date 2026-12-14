@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Attribute": {
     "commits": [
       {
-        "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 17:17:41 2026 \u002B0100",
-        "message": "test: guard that public APIs take params arrays instead of params collections (#2238)"
-      },
-      {
         "sha": "165d849cf549f5e635f95ce866cffacc10b9a4f2",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:17:50 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
         "message": "ci: exclude .github from code coverage (#2293)"
+      },
+      {
+        "sha": "70d0c268d0c425dc21376433087d65db3c041fd2",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
+        "message": "chore: Bump the fallout group with 2 updates (#2294)"
       }
     ],
     "labels": [
-      "168708ba",
       "165d849c",
       "8d553589",
       "fc5718b5",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "9e1f3b2f",
       "87017e0d",
       "182ed682",
-      "3d7ec48a"
+      "3d7ec48a",
+      "70d0c268"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1000.5146808624268,
           646.170018641154,
           752.7962532777053,
           470.07111568450927,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           941.5249715805054,
           441.2102242537907,
           788.106758411114,
-          646.2230799538748
+          646.2230799538748,
+          469.0910066604614
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          748.040504528926,
           596.6469285147531,
           813.8868272145589,
           362.4126643400926,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           662.4126829734215,
           331.5600162506104,
           834.0124972207205,
-          595.5295389720371
+          595.5295389720371,
+          359.03609929765975
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "XmlString": {
     "commits": [
       {
-        "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 17:17:41 2026 \u002B0100",
-        "message": "test: guard that public APIs take params arrays instead of params collections (#2238)"
-      },
-      {
         "sha": "165d849cf549f5e635f95ce866cffacc10b9a4f2",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:17:50 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
         "message": "ci: exclude .github from code coverage (#2293)"
+      },
+      {
+        "sha": "70d0c268d0c425dc21376433087d65db3c041fd2",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
+        "message": "chore: Bump the fallout group with 2 updates (#2294)"
       }
     ],
     "labels": [
-      "168708ba",
       "165d849c",
       "8d553589",
       "fc5718b5",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "9e1f3b2f",
       "87017e0d",
       "182ed682",
-      "3d7ec48a"
+      "3d7ec48a",
+      "70d0c268"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          4293.4506419255185,
           3401.1106572469075,
           5076.69371693929,
           2735.976405588786,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           4219.823767525809,
           2361.1638990129745,
           5289.831132888794,
-          3423.1492078145343
+          3423.1492078145343,
+          2637.2769388834636
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1028,7 +1028,6 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
-          24178,
           24179,
           24179,
           24178,
@@ -1077,7 +1076,8 @@ window.BENCHMARK_DATA = {
           24172,
           24178,
           24179,
-          24178
+          24178,
+          24179
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          5133.991272989909,
           4029.8369710286456,
           5970.327434285482,
           2958.4171180725098,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           5141.25036722819,
           2670.3864669799805,
           6205.667897033692,
-          4327.865326436361
+          4327.865326436361,
+          2885.1906359354657
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "ElementMatches": {
     "commits": [
       {
-        "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 17:17:41 2026 \u002B0100",
-        "message": "test: guard that public APIs take params arrays instead of params collections (#2238)"
-      },
-      {
         "sha": "165d849cf549f5e635f95ce866cffacc10b9a4f2",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:17:50 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
         "message": "ci: exclude .github from code coverage (#2293)"
+      },
+      {
+        "sha": "70d0c268d0c425dc21376433087d65db3c041fd2",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
+        "message": "chore: Bump the fallout group with 2 updates (#2294)"
       }
     ],
     "labels": [
-      "168708ba",
       "165d849c",
       "8d553589",
       "fc5718b5",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "9e1f3b2f",
       "87017e0d",
       "182ed682",
-      "3d7ec48a"
+      "3d7ec48a",
+      "70d0c268"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2469.821453348796,
           1892.0608515058245,
           2808.840386904203,
           1423.7171019236246,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           2382.187427520752,
           1313.3387895311628,
           2950.5133961995443,
-          2092.9033925374347
+          2092.9033925374347,
+          1371.9955083211264
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1652,7 +1652,6 @@ window.BENCHMARK_DATA = {
           12654,
           12654,
           12654,
-          12654,
           12728,
           12728,
           12654,
@@ -1685,7 +1684,8 @@ window.BENCHMARK_DATA = {
           12654,
           12654,
           12654,
-          12654
+          12654,
+          12728
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          3382.002095903669,
           2643.6571708092324,
           3832.8056579589843,
           2079.591823577881,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           3419.844620513916,
           1792.0221092224122,
           3934.771928514753,
-          3015.6663237253824
+          3015.6663237253824,
+          1981.7551737467447
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1826,12 +1826,6 @@ window.BENCHMARK_DATA = {
   "ElementOrder": {
     "commits": [
       {
-        "sha": "168708bae1f674de51bd473bfa633251ee2fa589",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 17:17:41 2026 \u002B0100",
-        "message": "test: guard that public APIs take params arrays instead of params collections (#2238)"
-      },
-      {
         "sha": "165d849cf549f5e635f95ce866cffacc10b9a4f2",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 17:17:50 2026 \u002B0100",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 12 16:03:25 2026 \u002B0100",
         "message": "ci: exclude .github from code coverage (#2293)"
+      },
+      {
+        "sha": "70d0c268d0c425dc21376433087d65db3c041fd2",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
+        "message": "chore: Bump the fallout group with 2 updates (#2294)"
       }
     ],
     "labels": [
-      "168708ba",
       "165d849c",
       "8d553589",
       "fc5718b5",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "9e1f3b2f",
       "87017e0d",
       "182ed682",
-      "3d7ec48a"
+      "3d7ec48a",
+      "70d0c268"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          13412.121715291341,
           10889.912614186605,
           14056.498024495442,
           7517.447546822684,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           13337.198650653545,
           6860.033586120606,
           14128.945608011882,
-          10569.300564575195
+          10569.300564575195,
+          7612.064468129476
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2260,7 +2260,6 @@ window.BENCHMARK_DATA = {
           25367,
           25367,
           25367,
-          25367,
           25440,
           25440,
           25367,
@@ -2293,7 +2292,8 @@ window.BENCHMARK_DATA = {
           25367,
           25367,
           25367,
-          25367
+          25367,
+          25440
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          358470.5582682292,
           221374.94620186943,
           289444.7764718192,
           178826.03356119792,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           352518.289453125,
           165551.0497872489,
           289410.2672526042,
-          257073.73629557292
+          257073.73629557292,
+          169457.9618389423
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          544335,
           544245,
           544246,
           544329,
@@ -2418,7 +2417,8 @@ window.BENCHMARK_DATA = {
           546622,
           546629,
           546550,
-          546620
+          546620,
+          546629
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
