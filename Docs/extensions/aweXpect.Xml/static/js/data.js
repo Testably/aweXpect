@@ -1920,6 +1920,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
@@ -2242,7 +2248,8 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
@@ -2568,7 +2575,8 @@ window.BENCHMARK_DATA = {
           441.2102242537907,
           788.106758411114,
           646.2230799538748,
-          469.0910066604614
+          469.0910066604614,
+          749.9906283158523
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2749,6 +2757,7 @@ window.BENCHMARK_DATA = {
           992,
           992,
           992,
+          1000,
           1000,
           1000,
           1000,
@@ -3233,7 +3242,8 @@ window.BENCHMARK_DATA = {
           331.5600162506104,
           834.0124972207205,
           595.5295389720371,
-          359.03609929765975
+          359.03609929765975,
+          819.2223410924275
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3245,6 +3255,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2776,
           2776,
           2776,
           2776,
@@ -5498,6 +5509,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
@@ -5820,7 +5837,8 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
@@ -6146,7 +6164,8 @@ window.BENCHMARK_DATA = {
           2361.1638990129745,
           5289.831132888794,
           3423.1492078145343,
-          2637.2769388834636
+          2637.2769388834636,
+          5091.83118387858
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6477,7 +6496,8 @@ window.BENCHMARK_DATA = {
           24178,
           24179,
           24178,
-          24179
+          24179,
+          24172
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6811,7 +6831,8 @@ window.BENCHMARK_DATA = {
           2670.3864669799805,
           6205.667897033692,
           4327.865326436361,
-          2885.1906359354657
+          2885.1906359354657,
+          5960.79625429426
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -6823,6 +6844,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          25758,
           25758,
           25758,
           25758,
@@ -9016,6 +9038,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
@@ -9328,7 +9356,8 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
@@ -9644,7 +9673,8 @@ window.BENCHMARK_DATA = {
           1313.3387895311628,
           2950.5133961995443,
           2092.9033925374347,
-          1371.9955083211264
+          1371.9955083211264,
+          2857.0292485555015
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -9965,7 +9995,8 @@ window.BENCHMARK_DATA = {
           12654,
           12654,
           12654,
-          12728
+          12728,
+          12654
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -10289,7 +10320,8 @@ window.BENCHMARK_DATA = {
           1792.0221092224122,
           3934.771928514753,
           3015.6663237253824,
-          1981.7551737467447
+          1981.7551737467447,
+          3788.896615600586
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -10301,6 +10333,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          14443,
           14443,
           14443,
           14443,
@@ -12484,6 +12517,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 22:48:24 2026 \u002B0000",
         "message": "chore: Bump the fallout group with 2 updates (#2294)"
+      },
+      {
+        "sha": "11a7e4d2ba16eee6c420fddca21d62e072c100bf",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2295)"
       }
     ],
     "labels": [
@@ -12796,7 +12835,8 @@ window.BENCHMARK_DATA = {
       "87017e0d",
       "182ed682",
       "3d7ec48a",
-      "70d0c268"
+      "70d0c268",
+      "11a7e4d2"
     ],
     "datasets": [
       {
@@ -13112,7 +13152,8 @@ window.BENCHMARK_DATA = {
           6860.033586120606,
           14128.945608011882,
           10569.300564575195,
-          7612.064468129476
+          7612.064468129476,
+          14043.15941292899
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -13433,7 +13474,8 @@ window.BENCHMARK_DATA = {
           25367,
           25367,
           25367,
-          25440
+          25440,
+          25367
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -13757,7 +13799,8 @@ window.BENCHMARK_DATA = {
           165551.0497872489,
           289410.2672526042,
           257073.73629557292,
-          169457.9618389423
+          169457.9618389423,
+          287762.4452799479
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -14078,7 +14121,8 @@ window.BENCHMARK_DATA = {
           546629,
           546550,
           546620,
-          546629
+          546629,
+          546550
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
