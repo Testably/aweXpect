@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Attribute": {
     "commits": [
       {
-        "sha": "8d553589c74e106134d670fed039c90b982d9a2d",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 17:34:56 2026 \u002B0100",
-        "message": "docs: shorten the long line in the custom Reflection filter example (#2240)"
-      },
-      {
         "sha": "fc5718b5269b22db01e97e3cbe3538e3d0e89639",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 18:05:44 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2295)"
+      },
+      {
+        "sha": "1945c0e5f0fbc0a1692b1a1a1970e890dbdb6f9a",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
+        "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
       }
     ],
     "labels": [
-      "8d553589",
       "fc5718b5",
       "5d0d05da",
       "3db03066",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "182ed682",
       "3d7ec48a",
       "70d0c268",
-      "11a7e4d2"
+      "11a7e4d2",
+      "1945c0e5"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          752.7962532777053,
           470.07111568450927,
           533.9656011141263,
           928.203790297875,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           788.106758411114,
           646.2230799538748,
           469.0910066604614,
-          749.9906283158523
+          749.9906283158523,
+          551.0390098571777
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          813.8868272145589,
           362.4126643400926,
           654.3925535837809,
           682.2438536961873,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           834.0124972207205,
           595.5295389720371,
           359.03609929765975,
-          819.2223410924275
+          819.2223410924275,
+          537.4431524276733
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "XmlString": {
     "commits": [
       {
-        "sha": "8d553589c74e106134d670fed039c90b982d9a2d",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 17:34:56 2026 \u002B0100",
-        "message": "docs: shorten the long line in the custom Reflection filter example (#2240)"
-      },
-      {
         "sha": "fc5718b5269b22db01e97e3cbe3538e3d0e89639",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 18:05:44 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2295)"
+      },
+      {
+        "sha": "1945c0e5f0fbc0a1692b1a1a1970e890dbdb6f9a",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
+        "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
       }
     ],
     "labels": [
-      "8d553589",
       "fc5718b5",
       "5d0d05da",
       "3db03066",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "182ed682",
       "3d7ec48a",
       "70d0c268",
-      "11a7e4d2"
+      "11a7e4d2",
+      "1945c0e5"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          5076.69371693929,
           2735.976405588786,
           4032.9640670776366,
           4456.637746429444,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           5289.831132888794,
           3423.1492078145343,
           2637.2769388834636,
-          5091.83118387858
+          5091.83118387858,
+          3848.423765563965
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1028,7 +1028,6 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
-          24179,
           24178,
           24179,
           24178,
@@ -1077,7 +1076,8 @@ window.BENCHMARK_DATA = {
           24179,
           24178,
           24179,
-          24172
+          24172,
+          24179
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          5970.327434285482,
           2958.4171180725098,
           4462.370715332031,
           5199.623377873348,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           6205.667897033692,
           4327.865326436361,
           2885.1906359354657,
-          5960.79625429426
+          5960.79625429426,
+          4829.627887471517
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "ElementMatches": {
     "commits": [
       {
-        "sha": "8d553589c74e106134d670fed039c90b982d9a2d",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 17:34:56 2026 \u002B0100",
-        "message": "docs: shorten the long line in the custom Reflection filter example (#2240)"
-      },
-      {
         "sha": "fc5718b5269b22db01e97e3cbe3538e3d0e89639",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 18:05:44 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2295)"
+      },
+      {
+        "sha": "1945c0e5f0fbc0a1692b1a1a1970e890dbdb6f9a",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
+        "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
       }
     ],
     "labels": [
-      "8d553589",
       "fc5718b5",
       "5d0d05da",
       "3db03066",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "182ed682",
       "3d7ec48a",
       "70d0c268",
-      "11a7e4d2"
+      "11a7e4d2",
+      "1945c0e5"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2808.840386904203,
           1423.7171019236246,
           2241.473960876465,
           2587.8544573102677,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           2950.5133961995443,
           2092.9033925374347,
           1371.9955083211264,
-          2857.0292485555015
+          2857.0292485555015,
+          1854.4405796868461
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1650,7 +1650,6 @@ window.BENCHMARK_DATA = {
           12654,
           12654,
           12654,
-          12654,
           12728,
           12728,
           12654,
@@ -1685,6 +1684,7 @@ window.BENCHMARK_DATA = {
           12654,
           12654,
           12728,
+          12654,
           12654
         ],
         "borderColor": "#63A2AC",
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          3832.8056579589843,
           2079.591823577881,
           3067.744758333479,
           3552.9059364318846,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           3934.771928514753,
           3015.6663237253824,
           1981.7551737467447,
-          3788.896615600586
+          3788.896615600586,
+          2512.681914011637
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1826,12 +1826,6 @@ window.BENCHMARK_DATA = {
   "ElementOrder": {
     "commits": [
       {
-        "sha": "8d553589c74e106134d670fed039c90b982d9a2d",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 17:34:56 2026 \u002B0100",
-        "message": "docs: shorten the long line in the custom Reflection filter example (#2240)"
-      },
-      {
         "sha": "fc5718b5269b22db01e97e3cbe3538e3d0e89639",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 18:05:44 2026 \u002B0100",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2295)"
+      },
+      {
+        "sha": "1945c0e5f0fbc0a1692b1a1a1970e890dbdb6f9a",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
+        "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
       }
     ],
     "labels": [
-      "8d553589",
       "fc5718b5",
       "5d0d05da",
       "3db03066",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "182ed682",
       "3d7ec48a",
       "70d0c268",
-      "11a7e4d2"
+      "11a7e4d2",
+      "1945c0e5"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          14056.498024495442,
           7517.447546822684,
           10814.076622517903,
           14262.294637044271,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           14128.945608011882,
           10569.300564575195,
           7612.064468129476,
-          14043.15941292899
+          14043.15941292899,
+          10678.809506225585
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2258,7 +2258,6 @@ window.BENCHMARK_DATA = {
           25367,
           25367,
           25367,
-          25367,
           25440,
           25440,
           25367,
@@ -2293,6 +2292,7 @@ window.BENCHMARK_DATA = {
           25367,
           25367,
           25440,
+          25367,
           25367
         ],
         "borderColor": "#63A2AC",
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          289444.7764718192,
           178826.03356119792,
           215421.46290940506,
           371704.8115234375,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           289410.2672526042,
           257073.73629557292,
           169457.9618389423,
-          287762.4452799479
+          287762.4452799479,
+          221630.8138078962
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          544246,
           544329,
           544246,
           544335,
@@ -2418,7 +2417,8 @@ window.BENCHMARK_DATA = {
           546550,
           546620,
           546629,
-          546550
+          546550,
+          546549
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
