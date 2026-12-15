@@ -1944,6 +1944,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2295)"
+      },
+      {
+        "sha": "1945c0e5f0fbc0a1692b1a1a1970e890dbdb6f9a",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
+        "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
       }
     ],
     "labels": [
@@ -2270,7 +2276,8 @@ window.BENCHMARK_DATA = {
       "182ed682",
       "3d7ec48a",
       "70d0c268",
-      "11a7e4d2"
+      "11a7e4d2",
+      "1945c0e5"
     ],
     "datasets": [
       {
@@ -2600,7 +2607,8 @@ window.BENCHMARK_DATA = {
           1360.1832032521565,
           2104.629778289795,
           1215.3331380571638,
-          1106.9182531992594
+          1106.9182531992594,
+          1658.2061207635063
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2746,6 +2754,7 @@ window.BENCHMARK_DATA = {
           1264,
           1264,
           1264,
+          1136,
           1136,
           1136,
           1136,
@@ -3273,7 +3282,8 @@ window.BENCHMARK_DATA = {
           9589.348918660482,
           15378.828166416713,
           6834.172991943359,
-          6772.098584493001
+          6772.098584493001,
+          10448.111389160156
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3285,6 +3295,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          26144,
           26144,
           26144,
           26144,
@@ -5566,6 +5577,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2295)"
+      },
+      {
+        "sha": "1945c0e5f0fbc0a1692b1a1a1970e890dbdb6f9a",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
+        "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
       }
     ],
     "labels": [
@@ -5892,7 +5909,8 @@ window.BENCHMARK_DATA = {
       "182ed682",
       "3d7ec48a",
       "70d0c268",
-      "11a7e4d2"
+      "11a7e4d2",
+      "1945c0e5"
     ],
     "datasets": [
       {
@@ -6222,7 +6240,8 @@ window.BENCHMARK_DATA = {
           1035.4786572089563,
           1737.6581193378993,
           990.8300521033151,
-          901.5969350814819
+          901.5969350814819,
+          1340.9599308286395
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6368,6 +6387,7 @@ window.BENCHMARK_DATA = {
           1240,
           1240,
           1240,
+          1112,
           1112,
           1112,
           1112,
@@ -6895,7 +6915,8 @@ window.BENCHMARK_DATA = {
           8853.436485799153,
           14130.229169405424,
           6677.851482097919,
-          6240.143463134766
+          6240.143463134766,
+          11405.236399332682
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -6907,6 +6928,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          25312,
           25312,
           25312,
           25312,
@@ -9128,6 +9150,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2295)"
+      },
+      {
+        "sha": "1945c0e5f0fbc0a1692b1a1a1970e890dbdb6f9a",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
+        "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
       }
     ],
     "labels": [
@@ -9444,7 +9472,8 @@ window.BENCHMARK_DATA = {
       "182ed682",
       "3d7ec48a",
       "70d0c268",
-      "11a7e4d2"
+      "11a7e4d2",
+      "1945c0e5"
     ],
     "datasets": [
       {
@@ -9764,7 +9793,8 @@ window.BENCHMARK_DATA = {
           3186.4911374409994,
           5501.884503291203,
           3079.609365081787,
-          2879.154038020543
+          2879.154038020543,
+          4038.613527738131
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -9947,6 +9977,7 @@ window.BENCHMARK_DATA = {
           3720,
           3720,
           3720,
+          3704,
           3704,
           3704,
           3704,
@@ -10417,7 +10448,8 @@ window.BENCHMARK_DATA = {
           27279.226953125,
           46055.9326578776,
           18979.712162272135,
-          18161.01618840144
+          18161.01618840144,
+          28800.804109700523
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -10742,7 +10774,8 @@ window.BENCHMARK_DATA = {
           61921,
           61926,
           61925,
-          61925
+          61925,
+          61926
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -12640,6 +12673,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2295)"
+      },
+      {
+        "sha": "1945c0e5f0fbc0a1692b1a1a1970e890dbdb6f9a",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
+        "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
       }
     ],
     "labels": [
@@ -12956,7 +12995,8 @@ window.BENCHMARK_DATA = {
       "182ed682",
       "3d7ec48a",
       "70d0c268",
-      "11a7e4d2"
+      "11a7e4d2",
+      "1945c0e5"
     ],
     "datasets": [
       {
@@ -13276,7 +13316,8 @@ window.BENCHMARK_DATA = {
           6290.083246866862,
           9410.91461617606,
           5101.4255937848775,
-          4805.280181884766
+          4805.280181884766,
+          7435.471624646868
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -13412,6 +13453,7 @@ window.BENCHMARK_DATA = {
           7064,
           7064,
           7064,
+          6936,
           6936,
           6936,
           6936,
@@ -13929,7 +13971,8 @@ window.BENCHMARK_DATA = {
           189387.92306315104,
           296410.47432454425,
           134431.9294921875,
-          132968.49431501116
+          132968.49431501116,
+          204492.9155110677
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -14252,6 +14295,7 @@ window.BENCHMARK_DATA = {
           521542,
           521542,
           521541,
+          521594,
           521594,
           521594,
           521594
@@ -16152,6 +16196,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2295)"
+      },
+      {
+        "sha": "1945c0e5f0fbc0a1692b1a1a1970e890dbdb6f9a",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
+        "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
       }
     ],
     "labels": [
@@ -16468,7 +16518,8 @@ window.BENCHMARK_DATA = {
       "182ed682",
       "3d7ec48a",
       "70d0c268",
-      "11a7e4d2"
+      "11a7e4d2",
+      "1945c0e5"
     ],
     "datasets": [
       {
@@ -16788,7 +16839,8 @@ window.BENCHMARK_DATA = {
           2034.7451811570388,
           2995.2365705049956,
           1699.6831523895264,
-          1539.270993746244
+          1539.270993746244,
+          2314.08224432809
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -16974,6 +17026,7 @@ window.BENCHMARK_DATA = {
           1288,
           1288,
           1288,
+          1296,
           1296,
           1296,
           1296,
@@ -17441,7 +17494,8 @@ window.BENCHMARK_DATA = {
           1519.571584447225,
           2033.2639742533365,
           1184.999888556344,
-          1064.1132361548287
+          1064.1132361548287,
+          1574.7557928902763
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -17453,6 +17507,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2624,
           2624,
           2624,
           2624,
@@ -19664,6 +19719,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2295)"
+      },
+      {
+        "sha": "1945c0e5f0fbc0a1692b1a1a1970e890dbdb6f9a",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
+        "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
       }
     ],
     "labels": [
@@ -19980,7 +20041,8 @@ window.BENCHMARK_DATA = {
       "182ed682",
       "3d7ec48a",
       "70d0c268",
-      "11a7e4d2"
+      "11a7e4d2",
+      "1945c0e5"
     ],
     "datasets": [
       {
@@ -20300,7 +20362,8 @@ window.BENCHMARK_DATA = {
           1695.9404543558755,
           2950.3160520281112,
           1529.9248958315168,
-          1419.8279019991558
+          1419.8279019991558,
+          2165.1537590026855
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -20483,6 +20546,7 @@ window.BENCHMARK_DATA = {
           2856,
           2856,
           2856,
+          2904,
           2904,
           2904,
           2904,
@@ -20953,7 +21017,8 @@ window.BENCHMARK_DATA = {
           1512.5425945281982,
           1753.8595498891978,
           899.9894142832075,
-          918.1461458524068
+          918.1461458524068,
+          1356.8454105670635
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -20965,6 +21030,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          6224,
           6224,
           6224,
           6224,
@@ -22474,6 +22540,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2295)"
+      },
+      {
+        "sha": "1945c0e5f0fbc0a1692b1a1a1970e890dbdb6f9a",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
+        "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
       }
     ],
     "labels": [
@@ -22673,7 +22745,8 @@ window.BENCHMARK_DATA = {
       "182ed682",
       "3d7ec48a",
       "70d0c268",
-      "11a7e4d2"
+      "11a7e4d2",
+      "1945c0e5"
     ],
     "datasets": [
       {
@@ -22876,7 +22949,8 @@ window.BENCHMARK_DATA = {
           1430.2175524393717,
           2358.2395318349204,
           1319.1710291544596,
-          1195.5066521508354
+          1195.5066521508354,
+          1748.2431873321534
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -22942,6 +23016,7 @@ window.BENCHMARK_DATA = {
           3024,
           3024,
           3024,
+          3072,
           3072,
           3072,
           3072,
@@ -23295,7 +23370,8 @@ window.BENCHMARK_DATA = {
           1042.2858717600504,
           1104.9199822289604,
           605.6081047058105,
-          548.8864540735881
+          548.8864540735881,
+          919.2234610148838
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -23307,6 +23383,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          5152,
           5152,
           5152,
           5152,
@@ -24699,6 +24776,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2295)"
+      },
+      {
+        "sha": "1945c0e5f0fbc0a1692b1a1a1970e890dbdb6f9a",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
+        "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
       }
     ],
     "labels": [
@@ -24898,7 +24981,8 @@ window.BENCHMARK_DATA = {
       "182ed682",
       "3d7ec48a",
       "70d0c268",
-      "11a7e4d2"
+      "11a7e4d2",
+      "1945c0e5"
     ],
     "datasets": [
       {
@@ -25101,7 +25185,8 @@ window.BENCHMARK_DATA = {
           2085.2030614217124,
           3026.896460669381,
           1706.6242895762125,
-          1573.0811869303386
+          1573.0811869303386,
+          2402.644421641032
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -25151,6 +25236,7 @@ window.BENCHMARK_DATA = {
           3744,
           3744,
           3744,
+          3872,
           3872,
           3872,
           3872,
@@ -25520,7 +25606,8 @@ window.BENCHMARK_DATA = {
           1266.9011850992838,
           1252.4625274658204,
           662.3915187290737,
-          627.85870997111
+          627.85870997111,
+          1028.9740769312932
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -25532,6 +25619,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          5960,
           5960,
           5960,
           5960,
@@ -26582,6 +26670,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2295)"
+      },
+      {
+        "sha": "1945c0e5f0fbc0a1692b1a1a1970e890dbdb6f9a",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
+        "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
       }
     ],
     "labels": [
@@ -26724,7 +26818,8 @@ window.BENCHMARK_DATA = {
       "182ed682",
       "3d7ec48a",
       "70d0c268",
-      "11a7e4d2"
+      "11a7e4d2",
+      "1945c0e5"
     ],
     "datasets": [
       {
@@ -26870,7 +26965,8 @@ window.BENCHMARK_DATA = {
           112446.35661097935,
           170711.36052058294,
           99864.2356282552,
-          90896.4365234375
+          90896.4365234375,
+          136280.9720110212
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -26882,6 +26978,7 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
+          67664,
           67664,
           67664,
           67664,
@@ -27175,7 +27272,8 @@ window.BENCHMARK_DATA = {
           134701.34609375,
           194549.78658854167,
           107315.13365071615,
-          103193.20733173077
+          103193.20733173077,
+          154373.66676548548
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -27326,7 +27424,8 @@ window.BENCHMARK_DATA = {
           266883,
           266951,
           266936,
-          266936
+          266936,
+          266950
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -28180,6 +28279,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 14 23:08:46 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2295)"
+      },
+      {
+        "sha": "1945c0e5f0fbc0a1692b1a1a1970e890dbdb6f9a",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
+        "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
       }
     ],
     "labels": [
@@ -28322,7 +28427,8 @@ window.BENCHMARK_DATA = {
       "182ed682",
       "3d7ec48a",
       "70d0c268",
-      "11a7e4d2"
+      "11a7e4d2",
+      "1945c0e5"
     ],
     "datasets": [
       {
@@ -28468,7 +28574,8 @@ window.BENCHMARK_DATA = {
           1593.051466533116,
           2823.1777053833007,
           1504.4021925245013,
-          1384.8537581125895
+          1384.8537581125895,
+          2094.40767733256
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -28480,6 +28587,7 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
+          2400,
           2400,
           2400,
           2400,
@@ -28773,7 +28881,8 @@ window.BENCHMARK_DATA = {
           1451.458405939738,
           1847.3686143557231,
           1060.8514554341634,
-          986.1998256683349
+          986.1998256683349,
+          1403.4483248392742
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -28785,6 +28894,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          4656,
           4656,
           4656,
           4656,
