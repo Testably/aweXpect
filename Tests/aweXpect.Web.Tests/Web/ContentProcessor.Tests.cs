@@ -47,6 +47,36 @@ public sealed partial class ContentProcessor
 		}
 
 		[Test]
+		public async Task WhenProcessorThrowsExceptionWithThrowingMessage_ShouldNotHideTheFailure()
+		{
+			HttpResponseMessage httpResponse = new HttpResponseBuilder()
+				.WithContent("foo")
+				.WithContentType("text/csv");
+
+			async Task Act()
+				=> await That(httpResponse).HasStatusCode().EqualTo(HttpStatusCode.Accepted);
+
+			using (Customize.aweXpect.Web().ContentProcessors.Set([
+				       new ThrowingContentProcessor(new ThrowingMessageException()),
+			       ]))
+			{
+				await That(Act).Throws<FailException>()
+					.WithMessage("""
+					             Expected that httpResponse
+					             has status code equal to 202 Accepted,
+					             but it had status code 200 OK
+
+					             HTTP-Response:
+					               200 OK HTTP/1.1
+					                 Content-Type: text/csv
+					                 Content-Length: 3
+					               *Content (text/csv) with length 3, but the content processor ContentProcessor.Tests.ThrowingContentProcessor did throw a ContentProcessor.Tests.ThrowingMessageException: [Message of ContentProcessor.Tests.ThrowingMessageException did throw an InvalidOperationException]*
+					             """)
+					.Because("reading the message of the exception of a processor can throw as well, which must not hide the failure");
+			}
+		}
+
+		[Test]
 		public async Task WhenProcessorThrowsOperationCanceledExceptionWithoutCancellation_ShouldShowTheException()
 		{
 			HttpResponseMessage httpResponse = new HttpResponseBuilder()
@@ -161,6 +191,11 @@ public sealed partial class ContentProcessor
 				messageBuilder.Append("partial output");
 				throw exception;
 			}
+		}
+
+		private sealed class ThrowingMessageException : Exception
+		{
+			public override string Message => throw new InvalidOperationException();
 		}
 
 		private sealed class UncheckedReadingContentProcessor : IContentProcessor

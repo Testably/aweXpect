@@ -95,12 +95,12 @@ internal static class HttpFormatter
 					return;
 				}
 			}
-			catch (Exception exception) when (!IsCancellation(exception, cancellationToken))
+			catch (Exception exception) when (!exception.IsCancellationOf(cancellationToken))
 			{
 				messageBuilder.Length = startLength;
 				AppendFallback(messageBuilder, httpContent, indentation,
 					$", but the content processor {Formatter.Format(contentProcessor.GetType())} did throw " +
-					$"{Formatter.Format(exception.GetType()).PrependAOrAn()}: {exception.Message}");
+					$"{Formatter.Format(exception.GetType()).PrependAOrAn()}: {exception.GetMessage()}");
 				return;
 			}
 		}
@@ -122,9 +122,6 @@ internal static class HttpFormatter
 				? $"*Content {length}{suffix}*"
 				: $"*Content ({contentType}) {length}{suffix}*");
 	}
-
-	private static bool IsCancellation(Exception exception, CancellationToken cancellationToken)
-		=> exception is OperationCanceledException && cancellationToken.IsCancellationRequested;
 
 	/// <remarks>
 	///     Reading the content length adds the computed <c>Content-Length</c> header, and processing the content can buffer

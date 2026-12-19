@@ -33,7 +33,7 @@ internal static class ExceptionExtensions
 	/// <remarks>
 	///     Reading the message of an exception of the caller can throw as well, which must not hide the failure.
 	/// </remarks>
-	private static string GetMessage(Exception exception)
+	public static string GetMessage(this Exception exception)
 	{
 		try
 		{
