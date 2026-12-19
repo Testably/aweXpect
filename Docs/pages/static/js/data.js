@@ -2298,6 +2298,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
@@ -2683,7 +2689,8 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
@@ -3072,7 +3079,8 @@ window.BENCHMARK_DATA = {
           7950.745371500651,
           7988.918689434345,
           5362.122933607835,
-          10505.142819213866
+          10505.142819213866,
+          5309.004283905029
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3308,6 +3316,7 @@ window.BENCHMARK_DATA = {
           1984,
           1984,
           1984,
+          1968,
           1968,
           1968,
           1968,
@@ -3863,7 +3872,8 @@ window.BENCHMARK_DATA = {
           243808.6156575521,
           242242.30078125,
           183599.31479116587,
-          392878.49166666664
+          392878.49166666664,
+          167228.77701822916
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4257,7 +4267,8 @@ window.BENCHMARK_DATA = {
           590287,
           590288,
           590288,
-          590290
+          590290,
+          590287
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4654,7 +4665,8 @@ window.BENCHMARK_DATA = {
           13836.020574297223,
           13756.53676546537,
           9882.683776855469,
-          20091.053017171223
+          20091.053017171223,
+          9316.328999445988
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -5046,6 +5058,7 @@ window.BENCHMARK_DATA = {
           15680,
           15680,
           15680,
+          15712,
           15712,
           15712,
           15712
@@ -7318,6 +7331,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
@@ -7696,7 +7715,8 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
@@ -8078,7 +8098,8 @@ window.BENCHMARK_DATA = {
           159.88651893933613,
           161.81860349575678,
           106.71625566482544,
-          235.39128599848067
+          235.39128599848067,
+          114.82867518266042
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -8274,6 +8295,7 @@ window.BENCHMARK_DATA = {
           512,
           512,
           512,
+          384,
           384,
           384,
           384,
@@ -8855,7 +8877,8 @@ window.BENCHMARK_DATA = {
           406.0832815851484,
           395.7744136810303,
           254.85182242393495,
-          493.820858446757
+          493.820858446757,
+          293.6749154159001
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -8867,6 +8890,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2008,
           2008,
           2008,
           2008,
@@ -9632,7 +9656,8 @@ window.BENCHMARK_DATA = {
           283.4532669703166,
           293.1421337808882,
           210.67415503355173,
-          393.82960380826677
+          393.82960380826677,
+          226.81998485785263
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -10017,6 +10042,7 @@ window.BENCHMARK_DATA = {
           1048,
           1048,
           1048,
+          1080,
           1080,
           1080,
           1080
@@ -16909,6 +16935,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
@@ -18057,7 +18089,8 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
@@ -19209,7 +19242,8 @@ window.BENCHMARK_DATA = {
           77.6362209870265,
           78.13316120420184,
           52.550072169303895,
-          103.69328951040903
+          103.69328951040903,
+          54.02998835699899
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -20208,6 +20242,7 @@ window.BENCHMARK_DATA = {
           320,
           320,
           320,
+          272,
           272,
           272,
           272,
@@ -21526,7 +21561,8 @@ window.BENCHMARK_DATA = {
           209.14103013674418,
           196.79535803000132,
           126.01631081104279,
-          255.49330132802328
+          255.49330132802328,
+          133.92948748384202
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -21719,6 +21755,7 @@ window.BENCHMARK_DATA = {
           960,
           960,
           960,
+          1224,
           1224,
           1224,
           1224,
@@ -23124,7 +23161,8 @@ window.BENCHMARK_DATA = {
           179.16996283531188,
           183.56337503286508,
           125.14786699612935,
-          248.33406483332317
+          248.33406483332317,
+          138.17596497535706
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -23560,6 +23598,7 @@ window.BENCHMARK_DATA = {
           776,
           776,
           776,
+          808,
           808,
           808,
           808
@@ -25874,6 +25913,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
@@ -26259,7 +26304,8 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
@@ -26648,7 +26694,8 @@ window.BENCHMARK_DATA = {
           152.79167249997457,
           156.60034086023057,
           104.03533606018338,
-          214.47776741981505
+          214.47776741981505,
+          113.47279003688267
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -26853,6 +26900,7 @@ window.BENCHMARK_DATA = {
           520,
           392,
           392,
+          344,
           344,
           344,
           344,
@@ -27439,7 +27487,8 @@ window.BENCHMARK_DATA = {
           413.0579889161246,
           404.6440652211507,
           258.8765550000327,
-          531.2249413808187
+          531.2249413808187,
+          276.91646869977313
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -27451,6 +27500,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2304,
           2304,
           2304,
           2304,
@@ -28230,7 +28280,8 @@ window.BENCHMARK_DATA = {
           245.59503034182958,
           246.14649651600763,
           175.00751813252768,
-          352.742507648468
+          352.742507648468,
+          191.1082183122635
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -28622,6 +28673,7 @@ window.BENCHMARK_DATA = {
           912,
           912,
           912,
+          944,
           944,
           944,
           944
@@ -35514,6 +35566,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
@@ -36662,7 +36720,8 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
@@ -37814,7 +37873,8 @@ window.BENCHMARK_DATA = {
           532.9283347811017,
           532.0664396286011,
           351.097931543986,
-          686.3041991551717
+          686.3041991551717,
+          386.08234748840334
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -38801,6 +38861,7 @@ window.BENCHMARK_DATA = {
           600,
           600,
           600,
+          632,
           632,
           632,
           632,
@@ -40131,7 +40192,8 @@ window.BENCHMARK_DATA = {
           1087.409496943156,
           1060.028570175171,
           686.5227246602376,
-          1414.082491938273
+          1414.082491938273,
+          692.5790970666068
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -40324,6 +40386,7 @@ window.BENCHMARK_DATA = {
           3888,
           3888,
           3888,
+          4152,
           4152,
           4152,
           4152,
@@ -41729,7 +41792,8 @@ window.BENCHMARK_DATA = {
           473.8493735949198,
           505.2412336894444,
           364.9910966237386,
-          680.5357559204101
+          680.5357559204101,
+          353.618727684021
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -42165,6 +42229,7 @@ window.BENCHMARK_DATA = {
           1248,
           1248,
           1248,
+          1280,
           1280,
           1280,
           1280
@@ -49057,6 +49122,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
@@ -50205,7 +50276,8 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
@@ -51357,7 +51429,8 @@ window.BENCHMARK_DATA = {
           535.7564551671346,
           517.57529296875,
           365.59581057230633,
-          691.0876234054565
+          691.0876234054565,
+          380.10988548823764
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -52344,6 +52417,7 @@ window.BENCHMARK_DATA = {
           648,
           648,
           648,
+          680,
           680,
           680,
           680,
@@ -53674,7 +53748,8 @@ window.BENCHMARK_DATA = {
           15675.631435139974,
           15612.163018798828,
           10164.383991495768,
-          26609.6532816569
+          26609.6532816569,
+          10951.83209330241
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -54831,6 +54906,7 @@ window.BENCHMARK_DATA = {
           33367,
           33367,
           33367,
+          33367,
           33367
         ],
         "borderColor": "#FF671B",
@@ -55272,7 +55348,8 @@ window.BENCHMARK_DATA = {
           565.9331790924073,
           617.8147447586059,
           416.24773966471355,
-          866.2926208496094
+          866.2926208496094,
+          462.2622239112854
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -55708,6 +55785,7 @@ window.BENCHMARK_DATA = {
           1392,
           1392,
           1392,
+          1424,
           1424,
           1424,
           1424
@@ -58370,6 +58448,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
@@ -58813,7 +58897,8 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
@@ -59260,7 +59345,8 @@ window.BENCHMARK_DATA = {
           476.71650794836194,
           479.5402695792062,
           339.85530735896185,
-          786.7843185152326
+          786.7843185152326,
+          338.7225167910258
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -59554,6 +59640,7 @@ window.BENCHMARK_DATA = {
           1576,
           1576,
           1576,
+          1488,
           1488,
           1488,
           1488,
@@ -60167,7 +60254,8 @@ window.BENCHMARK_DATA = {
           53590.403332519534,
           53393.584781901045,
           28977.970583234513,
-          83976.2430826823
+          83976.2430826823,
+          28943.982674153645
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -60619,7 +60707,8 @@ window.BENCHMARK_DATA = {
           5256,
           5256,
           5256,
-          5252
+          5252,
+          5256
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -63279,6 +63368,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
@@ -63722,7 +63817,8 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
@@ -64169,7 +64265,8 @@ window.BENCHMARK_DATA = {
           110.1803985675176,
           98.46957757075627,
           65.58609968821207,
-          148.60973003705342
+          148.60973003705342,
+          70.7146094640096
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -64463,6 +64560,7 @@ window.BENCHMARK_DATA = {
           320,
           320,
           320,
+          304,
           304,
           304,
           304,
@@ -65076,7 +65174,8 @@ window.BENCHMARK_DATA = {
           14749.02962137858,
           14708.729273114886,
           9598.991911824543,
-          32406.402010091148
+          32406.402010091148,
+          10710.493543352399
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -65528,7 +65627,8 @@ window.BENCHMARK_DATA = {
           5615,
           5615,
           5615,
-          5614
+          5614,
+          5615
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -65969,7 +66069,8 @@ window.BENCHMARK_DATA = {
           178.1931303660075,
           190.13616218933691,
           123.6464935030256,
-          252.19292266552264
+          252.19292266552264,
+          136.8339725274306
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -66405,6 +66506,7 @@ window.BENCHMARK_DATA = {
           712,
           712,
           712,
+          744,
           744,
           744,
           744
@@ -68719,6 +68821,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
@@ -69104,7 +69212,8 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
@@ -69493,7 +69602,8 @@ window.BENCHMARK_DATA = {
           223.30444933573406,
           223.3874961596269,
           154.64528646835913,
-          334.46175479888916
+          334.46175479888916,
+          151.02598148584366
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -69698,6 +69808,7 @@ window.BENCHMARK_DATA = {
           656,
           528,
           528,
+          480,
           480,
           480,
           480,
@@ -70284,7 +70395,8 @@ window.BENCHMARK_DATA = {
           321.718018023173,
           305.6583860397339,
           200.70643337567648,
-          379.4978187424796
+          379.4978187424796,
+          221.90177202224731
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -70296,6 +70408,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1608,
           1608,
           1608,
           1608,
@@ -71075,7 +71188,8 @@ window.BENCHMARK_DATA = {
           320.35105663935343,
           311.40348580678307,
           207.00863471825917,
-          440.99072217941284
+          440.99072217941284,
+          207.29849231243134
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -71467,6 +71581,7 @@ window.BENCHMARK_DATA = {
           832,
           832,
           832,
+          864,
           864,
           864,
           864
@@ -73781,6 +73896,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
@@ -74166,7 +74287,8 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
@@ -74555,7 +74677,8 @@ window.BENCHMARK_DATA = {
           537.8440486363003,
           540.5782371520996,
           347.26393200556436,
-          724.1226466496786
+          724.1226466496786,
+          382.9781172434489
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -74791,6 +74914,7 @@ window.BENCHMARK_DATA = {
           1280,
           1280,
           1280,
+          1232,
           1232,
           1232,
           1232,
@@ -75346,7 +75470,8 @@ window.BENCHMARK_DATA = {
           1501.5984298161097,
           1442.0720734914144,
           1017.9761225382487,
-          2102.017507680257
+          2102.017507680257,
+          1145.930948638916
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -75358,6 +75483,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          6744,
           6744,
           6744,
           6744,
@@ -76137,7 +76263,8 @@ window.BENCHMARK_DATA = {
           732.4126846949259,
           915.93656762441,
           621.3894993237087,
-          1333.8507503509522
+          1333.8507503509522,
+          685.0919632230487
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -76529,6 +76656,7 @@ window.BENCHMARK_DATA = {
           2240,
           2240,
           2240,
+          3008,
           3008,
           3008,
           3008
@@ -78843,6 +78971,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
@@ -79228,7 +79362,8 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
@@ -79617,7 +79752,8 @@ window.BENCHMARK_DATA = {
           8586.49585723877,
           8385.856273651123,
           5814.7707862854,
-          11939.532963344029
+          11939.532963344029,
+          6005.690511263334
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -79856,6 +79992,7 @@ window.BENCHMARK_DATA = {
           1712,
           1712,
           1712,
+          1720,
           1720,
           1720,
           1720,
@@ -80408,7 +80545,8 @@ window.BENCHMARK_DATA = {
           26689.05132838658,
           26072.077364095054,
           18033.23658316476,
-          41327.3514444987
+          41327.3514444987,
+          18796.88504464286
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -80798,6 +80936,7 @@ window.BENCHMARK_DATA = {
           18609,
           18609,
           18608,
+          18609,
           18609,
           18609,
           18609,
@@ -81199,7 +81338,8 @@ window.BENCHMARK_DATA = {
           7862.609771728516,
           7820.316035679409,
           5498.800432840983,
-          10578.607348850795
+          10578.607348850795,
+          5746.465143643893
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -81591,6 +81731,7 @@ window.BENCHMARK_DATA = {
           1824,
           1824,
           1824,
+          1888,
           1888,
           1888,
           1888
@@ -83905,6 +84046,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
@@ -84290,7 +84437,8 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
@@ -84679,7 +84827,8 @@ window.BENCHMARK_DATA = {
           7959.932896540715,
           7923.046938069661,
           5380.2996972891,
-          11189.647673543293
+          11189.647673543293,
+          5912.147093636649
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -84918,6 +85067,7 @@ window.BENCHMARK_DATA = {
           2192,
           2192,
           2192,
+          2200,
           2200,
           2200,
           2200,
@@ -85470,7 +85620,8 @@ window.BENCHMARK_DATA = {
           38084.85899135045,
           37818.83251014123,
           26263.961238316126,
-          59506.04734700521
+          59506.04734700521,
+          27398.289188929968
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -85803,6 +85954,7 @@ window.BENCHMARK_DATA = {
           23553,
           23553,
           23554,
+          23553,
           23553,
           23553,
           23553,
@@ -86261,7 +86413,8 @@ window.BENCHMARK_DATA = {
           15448.295946393695,
           15219.109638759068,
           10806.152857462564,
-          20906.8555462177
+          20906.8555462177,
+          11569.859233601888
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -86653,6 +86806,7 @@ window.BENCHMARK_DATA = {
           2920,
           2920,
           2920,
+          2992,
           2992,
           2992,
           2992
@@ -87047,6 +87201,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
@@ -87112,7 +87272,8 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
@@ -87181,7 +87342,8 @@ window.BENCHMARK_DATA = {
           152.1303501862746,
           176.8452607154846,
           108.17251689434052,
-          204.07960869471233
+          204.07960869471233,
+          113.66355141003926
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -87212,6 +87374,7 @@ window.BENCHMARK_DATA = {
           280,
           280,
           280,
+          208,
           208,
           208,
           208,
@@ -87332,7 +87495,8 @@ window.BENCHMARK_DATA = {
           178.21925417014532,
           167.66821614333563,
           111.52220123154777,
-          209.98222863674164
+          209.98222863674164,
+          116.68485306104024
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -87344,6 +87508,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          928,
           928,
           928,
           928,
@@ -87483,7 +87648,8 @@ window.BENCHMARK_DATA = {
           186.3423830072085,
           192.56333794593812,
           130.2659944097201,
-          352.6736681461334
+          352.6736681461334,
+          135.51871422358923
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -87555,6 +87721,7 @@ window.BENCHMARK_DATA = {
           488,
           488,
           488,
+          520,
           520,
           520,
           520
