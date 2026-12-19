@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "JsonString": {
     "commits": [
       {
-        "sha": "055703d4ec438657490065a7b31b2e269d23f0ba",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:21:28 2026 \u002B0100",
-        "message": "feat: add \u0060IsOnlyUsedBy\u0060 and \u0060AreOnlyUsedBy\u0060 dependency rules for types (#2242)"
-      },
-      {
         "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
-      "055703d4",
       "c9f9d7b3",
       "8fdcab14",
       "4300826c",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2062.5178270339966,
           2014.6671559260442,
           1207.2798188073295,
           1561.0619543711343,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           1658.2061207635063,
           1345.7084421430316,
           1218.6630328251765,
-          2165.380695088704
+          2165.380695088704,
+          1240.2233514785767
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          16416.962329101563,
           17252.24414469401,
           8562.969096883138,
           10746.93864847819,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           10448.111389160156,
           9525.20881245931,
           7591.22409769694,
-          13355.423780314128
+          13355.423780314128,
+          7630.122981770834
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "ParsedJson": {
     "commits": [
       {
-        "sha": "055703d4ec438657490065a7b31b2e269d23f0ba",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:21:28 2026 \u002B0100",
-        "message": "feat: add \u0060IsOnlyUsedBy\u0060 and \u0060AreOnlyUsedBy\u0060 dependency rules for types (#2242)"
-      },
-      {
         "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
-      "055703d4",
       "c9f9d7b3",
       "8fdcab14",
       "4300826c",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1624.1022524515788,
           1663.9608253751483,
           925.0626365116665,
           1246.3335219791957,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           1340.9599308286395,
           1058.445192200797,
           1000.0227696555002,
-          1689.4315219606672
+          1689.4315219606672,
+          1045.8690517425537
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          14887.131168619791,
           14502.29665222168,
           8000.706430053711,
           9471.08405303955,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           11405.236399332682,
           9406.733482869466,
           6908.028954060873,
-          12159.046501159668
+          12159.046501159668,
+          7090.5657632010325
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "JsonArrayElements": {
     "commits": [
       {
-        "sha": "055703d4ec438657490065a7b31b2e269d23f0ba",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:21:28 2026 \u002B0100",
-        "message": "feat: add \u0060IsOnlyUsedBy\u0060 and \u0060AreOnlyUsedBy\u0060 dependency rules for types (#2242)"
-      },
-      {
         "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
-      "055703d4",
       "c9f9d7b3",
       "8fdcab14",
       "4300826c",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          5513.235642569406,
           5538.940173012869,
           3088.533816019694,
           4042.284175109863,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           4038.613527738131,
           3211.3114354269846,
           3165.2020149230957,
-          5119.4337801252095
+          5119.4337801252095,
+          3191.465779622396
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          47658.06896565755,
           47053.026041666664,
           27251.773559570312,
           29410.467388916015,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           28800.804109700523,
           27251.659611002604,
           20316.011432354266,
-          36631.4641011556
+          36631.4641011556,
+          20580.57090657552
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1761,7 +1761,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          61926,
           61926,
           61925,
           61925,
@@ -1810,6 +1809,7 @@ window.BENCHMARK_DATA = {
           61926,
           61921,
           61926,
+          61926,
           61926
         ],
         "borderColor": "#FF671B",
@@ -1825,12 +1825,6 @@ window.BENCHMARK_DATA = {
   },
   "JsonArrayInAnyOrder": {
     "commits": [
-      {
-        "sha": "055703d4ec438657490065a7b31b2e269d23f0ba",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:21:28 2026 \u002B0100",
-        "message": "feat: add \u0060IsOnlyUsedBy\u0060 and \u0060AreOnlyUsedBy\u0060 dependency rules for types (#2242)"
-      },
       {
         "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
         "author": "Valentin Breu\u00DF",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
-      "055703d4",
       "c9f9d7b3",
       "8fdcab14",
       "4300826c",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          9446.183248901367,
           9604.193771362305,
           5897.20330282358,
           7692.123990885417,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           7435.471624646868,
           6471.620772298177,
           5416.234858703613,
-          9618.287056556115
+          9618.287056556115,
+          5358.3951890128
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          310522.6944335938,
           303969.5940880409,
           183684.59622395833,
           209520.20885416667,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           204492.9155110677,
           184953.37366536458,
           140655.20122821516,
-          256502.81663411457
+          256502.81663411457,
+          158618.1675292969
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          521594,
           521594,
           521542,
           521594,
@@ -2418,6 +2417,7 @@ window.BENCHMARK_DATA = {
           521594,
           521542,
           521594,
+          521594,
           521594
         ],
         "borderColor": "#FF671B",
@@ -2433,12 +2433,6 @@ window.BENCHMARK_DATA = {
   },
   "JsonEquality": {
     "commits": [
-      {
-        "sha": "055703d4ec438657490065a7b31b2e269d23f0ba",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:21:28 2026 \u002B0100",
-        "message": "feat: add \u0060IsOnlyUsedBy\u0060 and \u0060AreOnlyUsedBy\u0060 dependency rules for types (#2242)"
-      },
       {
         "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
         "author": "Valentin Breu\u00DF",
@@ -2732,10 +2726,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
-      "055703d4",
       "c9f9d7b3",
       "8fdcab14",
       "4300826c",
@@ -2784,14 +2783,14 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2972.1003247774565,
           2862.427579561869,
           1910.5332903180804,
           2207.076309712728,
@@ -2840,7 +2839,8 @@ window.BENCHMARK_DATA = {
           2314.08224432809,
           2050.350611277989,
           1681.4422012056623,
-          2997.3568739209854
+          2997.3568739209854,
+          1719.8632750193278
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2916,7 +2916,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1983.7181704203288,
           2022.4644214923565,
           1405.500081722553,
           1613.1645071665446,
@@ -2965,7 +2964,8 @@ window.BENCHMARK_DATA = {
           1574.7557928902763,
           1508.3007850646973,
           1149.8042223612467,
-          2030.8876863207136
+          2030.8876863207136,
+          1178.7961369923182
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3042,12 +3042,6 @@ window.BENCHMARK_DATA = {
   "JsonProperty": {
     "commits": [
       {
-        "sha": "055703d4ec438657490065a7b31b2e269d23f0ba",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:21:28 2026 \u002B0100",
-        "message": "feat: add \u0060IsOnlyUsedBy\u0060 and \u0060AreOnlyUsedBy\u0060 dependency rules for types (#2242)"
-      },
-      {
         "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
@@ -3340,10 +3334,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
-      "055703d4",
       "c9f9d7b3",
       "8fdcab14",
       "4300826c",
@@ -3392,14 +3391,14 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2836.38228225708,
           2936.633266155536,
           1655.4944248199463,
           2298.4846872965495,
@@ -3448,7 +3447,8 @@ window.BENCHMARK_DATA = {
           2165.1537590026855,
           1737.5900403431483,
           1607.139687674386,
-          2749.5063761197603
+          2749.5063761197603,
+          1690.1036282948085
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3524,7 +3524,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          2046.2266629536946,
           2137.7652834574383,
           1364.263887814113,
           1546.6974910736085,
@@ -3573,7 +3572,8 @@ window.BENCHMARK_DATA = {
           1356.8454105670635,
           1462.3428367614747,
           943.7157941545759,
-          1722.5805819193522
+          1722.5805819193522,
+          1029.9526377360025
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3650,12 +3650,6 @@ window.BENCHMARK_DATA = {
   "JsonNestedPropertyChain": {
     "commits": [
       {
-        "sha": "055703d4ec438657490065a7b31b2e269d23f0ba",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:21:28 2026 \u002B0100",
-        "message": "feat: add \u0060IsOnlyUsedBy\u0060 and \u0060AreOnlyUsedBy\u0060 dependency rules for types (#2242)"
-      },
-      {
         "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
@@ -3948,10 +3942,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
-      "055703d4",
       "c9f9d7b3",
       "8fdcab14",
       "4300826c",
@@ -4000,14 +3999,14 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2377.400690205892,
           2441.891252077543,
           1406.6858350208827,
           1836.317422720102,
@@ -4056,7 +4055,8 @@ window.BENCHMARK_DATA = {
           1748.2431873321534,
           1461.3820573261805,
           1334.7805313110352,
-          2208.977599007743
+          2208.977599007743,
+          1399.7109458105904
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -4132,7 +4132,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1234.321753365653,
           1527.9197633107503,
           994.0796783447265,
           961.1719090779623,
@@ -4181,7 +4180,8 @@ window.BENCHMARK_DATA = {
           919.2234610148838,
           1014.6383664449056,
           624.1853116989136,
-          1185.2553387324015
+          1185.2553387324015,
+          631.3588479359945
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4258,12 +4258,6 @@ window.BENCHMARK_DATA = {
   "JsonPropertyChain": {
     "commits": [
       {
-        "sha": "055703d4ec438657490065a7b31b2e269d23f0ba",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:21:28 2026 \u002B0100",
-        "message": "feat: add \u0060IsOnlyUsedBy\u0060 and \u0060AreOnlyUsedBy\u0060 dependency rules for types (#2242)"
-      },
-      {
         "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
@@ -4556,10 +4550,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
-      "055703d4",
       "c9f9d7b3",
       "8fdcab14",
       "4300826c",
@@ -4608,14 +4607,14 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          3052.6751759847007,
           3008.089215596517,
           1848.7032053629557,
           2368.890586344401,
@@ -4664,7 +4663,8 @@ window.BENCHMARK_DATA = {
           2402.644421641032,
           2086.3468419392902,
           1877.6058560780116,
-          3019.180703970102
+          3019.180703970102,
+          1915.7814840952556
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -4740,7 +4740,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1483.1400707244873,
           1809.0921651204428,
           989.0630373954773,
           1107.0960784912108,
@@ -4789,7 +4788,8 @@ window.BENCHMARK_DATA = {
           1028.9740769312932,
           1127.5056091308593,
           700.0354025363922,
-          1335.7949352264404
+          1335.7949352264404,
+          727.6192123730978
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4866,12 +4866,6 @@ window.BENCHMARK_DATA = {
   "JsonStringCollection": {
     "commits": [
       {
-        "sha": "055703d4ec438657490065a7b31b2e269d23f0ba",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:21:28 2026 \u002B0100",
-        "message": "feat: add \u0060IsOnlyUsedBy\u0060 and \u0060AreOnlyUsedBy\u0060 dependency rules for types (#2242)"
-      },
-      {
         "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
@@ -5164,10 +5158,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
-      "055703d4",
       "c9f9d7b3",
       "8fdcab14",
       "4300826c",
@@ -5216,14 +5215,14 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          172843.83370535713,
           168333.08583170574,
           104199.9702336238,
           127238.4463266226,
@@ -5272,7 +5271,8 @@ window.BENCHMARK_DATA = {
           136280.9720110212,
           112662.30663248697,
           98553.08531901041,
-          174741.70408278244
+          174741.70408278244,
+          104921.66632080078
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -5348,7 +5348,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          196260.8642752511,
           202999.62709263392,
           113572.12916782925,
           150241.09264322917,
@@ -5397,7 +5396,8 @@ window.BENCHMARK_DATA = {
           154373.66676548548,
           134171.10667317707,
           107990.1157038762,
-          190027.67701822918
+          190027.67701822918,
+          117488.93560384115
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -5409,7 +5409,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          266950,
           266950,
           266882,
           266950,
@@ -5458,7 +5457,8 @@ window.BENCHMARK_DATA = {
           266950,
           266883,
           266936,
-          266950
+          266950,
+          266936
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -5473,12 +5473,6 @@ window.BENCHMARK_DATA = {
   },
   "JsonStringExpectations": {
     "commits": [
-      {
-        "sha": "055703d4ec438657490065a7b31b2e269d23f0ba",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:21:28 2026 \u002B0100",
-        "message": "feat: add \u0060IsOnlyUsedBy\u0060 and \u0060AreOnlyUsedBy\u0060 dependency rules for types (#2242)"
-      },
       {
         "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
         "author": "Valentin Breu\u00DF",
@@ -5772,10 +5766,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
-      "055703d4",
       "c9f9d7b3",
       "8fdcab14",
       "4300826c",
@@ -5824,14 +5823,14 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2789.6617146809895,
           2806.5896311442057,
           1486.5438902537028,
           2083.640441385905,
@@ -5880,7 +5879,8 @@ window.BENCHMARK_DATA = {
           2094.40767733256,
           1600.5775787353516,
           1476.403555425008,
-          2647.7218915499175
+          2647.7218915499175,
+          1535.710222752889
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -5956,7 +5956,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1936.5626621246338,
           2032.0862533569336,
           1196.1116711752754,
           1389.9287302652995,
@@ -6005,7 +6004,8 @@ window.BENCHMARK_DATA = {
           1403.4483248392742,
           1484.261045328776,
           1063.3249744415284,
-          1843.4745469774518
+          1843.4745469774518,
+          1120.3615877787272
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
