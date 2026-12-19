@@ -1980,6 +1980,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
@@ -2312,7 +2318,8 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
@@ -2648,7 +2655,8 @@ window.BENCHMARK_DATA = {
           461.6934481007712,
           322.42189524968467,
           316.0831866900126,
-          389.1365750176566
+          389.1365750176566,
+          446.213662147522
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2923,6 +2931,7 @@ window.BENCHMARK_DATA = {
           640,
           640,
           640,
+          648,
           648,
           648,
           648,
@@ -3333,7 +3342,8 @@ window.BENCHMARK_DATA = {
           1163.7648826326642,
           747.108377011617,
           740.17337172372,
-          909.4852869669596
+          909.4852869669596,
+          1119.5196564992268
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3345,6 +3355,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          3288,
           3288,
           3288,
           3288,
@@ -5668,6 +5679,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
@@ -6000,7 +6017,8 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
@@ -6336,7 +6354,8 @@ window.BENCHMARK_DATA = {
           266.834312470754,
           176.2411412511553,
           171.97522393862405,
-          222.34790625572205
+          222.34790625572205,
+          257.137242380778
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6483,6 +6502,7 @@ window.BENCHMARK_DATA = {
           440,
           456,
           456,
+          528,
           528,
           528,
           528,
@@ -7021,7 +7041,8 @@ window.BENCHMARK_DATA = {
           319.78447784696306,
           198.51938824994224,
           192.1590947508812,
-          241.15643501281738
+          241.15643501281738,
+          304.1652230580648
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -7033,6 +7054,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          952,
           952,
           952,
           952,
@@ -9296,6 +9318,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
@@ -9618,7 +9646,8 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
@@ -9944,7 +9973,8 @@ window.BENCHMARK_DATA = {
           986.1801118117112,
           706.9441113154094,
           705.331128056844,
-          842.5614258221218
+          842.5614258221218,
+          937.8154860224042
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -10136,6 +10166,7 @@ window.BENCHMARK_DATA = {
           1032,
           1032,
           1032,
+          1192,
           1192,
           1192,
           1192,
@@ -10609,7 +10640,8 @@ window.BENCHMARK_DATA = {
           1122.3468610127768,
           748.6492357254028,
           714.5790354655339,
-          904.6338207880656
+          904.6338207880656,
+          1080.0898173195976
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -10621,6 +10653,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          3088,
           3088,
           3088,
           3088,
@@ -12874,6 +12907,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
@@ -13196,7 +13235,8 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
@@ -13522,7 +13562,8 @@ window.BENCHMARK_DATA = {
           1826.3570358276368,
           1294.9256713867187,
           1301.1594153086344,
-          1499.7977315266928
+          1499.7977315266928,
+          1754.0156602223715
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -13787,6 +13828,7 @@ window.BENCHMARK_DATA = {
           1592,
           1592,
           1592,
+          1600,
           1600,
           1600,
           1600,
@@ -14187,7 +14229,8 @@ window.BENCHMARK_DATA = {
           17549.992335728235,
           12993.146763102213,
           12417.159526570638,
-          14353.832682291666
+          14353.832682291666,
+          17264.5164449056
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -14515,6 +14558,7 @@ window.BENCHMARK_DATA = {
           34713,
           34712,
           34713,
+          34712,
           34712,
           34712,
           34712,
@@ -16452,6 +16496,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
@@ -16774,7 +16824,8 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
@@ -17100,7 +17151,8 @@ window.BENCHMARK_DATA = {
           758.6297582898821,
           536.5528737386068,
           526.5642119089763,
-          633.7517048971994
+          633.7517048971994,
+          731.2183232307434
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -17239,6 +17291,7 @@ window.BENCHMARK_DATA = {
           1120,
           1096,
           1096,
+          1040,
           1040,
           1040,
           1040,
@@ -17765,7 +17818,8 @@ window.BENCHMARK_DATA = {
           1530.6007517496744,
           999.6510991414387,
           952.3541399637858,
-          1244.2945889790853
+          1244.2945889790853,
+          1446.6403535207112
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -17777,6 +17831,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          3968,
           3968,
           3968,
           3968,
@@ -20030,6 +20085,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
@@ -20352,7 +20413,8 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
@@ -20678,7 +20740,8 @@ window.BENCHMARK_DATA = {
           1163.0955374581474,
           824.3138628641765,
           817.9100438435872,
-          992.2509238379342
+          992.2509238379342,
+          1137.3454703013101
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -20848,6 +20911,7 @@ window.BENCHMARK_DATA = {
           1464,
           1464,
           1464,
+          1440,
           1440,
           1440,
           1440,
@@ -21343,7 +21407,8 @@ window.BENCHMARK_DATA = {
           933.4996574401855,
           641.3896362304688,
           639.9258932113647,
-          694.8797204153879
+          694.8797204153879,
+          900.3433368682861
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -21355,6 +21420,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2768,
           2768,
           2768,
           2768,
