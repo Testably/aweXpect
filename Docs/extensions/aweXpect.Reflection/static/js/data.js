@@ -1956,6 +1956,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
         "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
+      },
+      {
+        "sha": "e4c36fff320919a6eff57879ff2c555e363b5ed2",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
+        "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
       }
     ],
     "labels": [
@@ -2284,7 +2290,8 @@ window.BENCHMARK_DATA = {
       "3d7ec48a",
       "70d0c268",
       "11a7e4d2",
-      "1945c0e5"
+      "1945c0e5",
+      "e4c36fff"
     ],
     "datasets": [
       {
@@ -2616,7 +2623,8 @@ window.BENCHMARK_DATA = {
           555.7225580851238,
           524.3654359181722,
           584.0326654570443,
-          654.3000841140747
+          654.3000841140747,
+          783.1665647370475
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2840,6 +2848,7 @@ window.BENCHMARK_DATA = {
           368,
           368,
           368,
+          544,
           544,
           544,
           544,
@@ -3293,7 +3302,8 @@ window.BENCHMARK_DATA = {
           671.8631757100424,
           661.9633873621623,
           614.8925291061402,
-          691.6395795186361
+          691.6395795186361,
+          817.3723276683262
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3305,6 +3315,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1248,
           1248,
           1248,
           1248,
@@ -5600,6 +5611,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
         "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
+      },
+      {
+        "sha": "e4c36fff320919a6eff57879ff2c555e363b5ed2",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
+        "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
       }
     ],
     "labels": [
@@ -5928,7 +5945,8 @@ window.BENCHMARK_DATA = {
       "3d7ec48a",
       "70d0c268",
       "11a7e4d2",
-      "1945c0e5"
+      "1945c0e5",
+      "e4c36fff"
     ],
     "datasets": [
       {
@@ -6260,7 +6278,8 @@ window.BENCHMARK_DATA = {
           81.19752480302539,
           83.6760240976627,
           83.11776235898336,
-          92.96001530488333
+          92.96001530488333,
+          111.322682706515
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6407,6 +6426,7 @@ window.BENCHMARK_DATA = {
           296,
           296,
           296,
+          168,
           168,
           168,
           168,
@@ -6937,7 +6957,8 @@ window.BENCHMARK_DATA = {
           178.99780525479997,
           166.4766105413437,
           217.5341029802958,
-          183.74800738266535
+          183.74800738266535,
+          262.4340630531311
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -6949,6 +6970,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1032,
           1032,
           1032,
           1032,
@@ -9244,6 +9266,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
         "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
+      },
+      {
+        "sha": "e4c36fff320919a6eff57879ff2c555e363b5ed2",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
+        "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
       }
     ],
     "labels": [
@@ -9572,7 +9600,8 @@ window.BENCHMARK_DATA = {
       "3d7ec48a",
       "70d0c268",
       "11a7e4d2",
-      "1945c0e5"
+      "1945c0e5",
+      "e4c36fff"
     ],
     "datasets": [
       {
@@ -9904,7 +9933,8 @@ window.BENCHMARK_DATA = {
           1452.550755773272,
           1341.656281691331,
           1139.5788857777914,
-          1274.5264673868814
+          1274.5264673868814,
+          1557.3567714691162
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -10099,6 +10129,7 @@ window.BENCHMARK_DATA = {
           1808,
           1808,
           1808,
+          1856,
           1856,
           1856,
           1856,
@@ -10581,7 +10612,8 @@ window.BENCHMARK_DATA = {
           1161.6696873982748,
           1121.489700158437,
           1028.261878077189,
-          1131.0048445383707
+          1131.0048445383707,
+          1376.2834641592842
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -10917,6 +10949,7 @@ window.BENCHMARK_DATA = {
           1864,
           1864,
           1953,
+          1864,
           1864,
           1864
         ],
@@ -12828,6 +12861,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
         "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
+      },
+      {
+        "sha": "e4c36fff320919a6eff57879ff2c555e363b5ed2",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
+        "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
       }
     ],
     "labels": [
@@ -13146,7 +13185,8 @@ window.BENCHMARK_DATA = {
       "3d7ec48a",
       "70d0c268",
       "11a7e4d2",
-      "1945c0e5"
+      "1945c0e5",
+      "e4c36fff"
     ],
     "datasets": [
       {
@@ -13468,7 +13508,8 @@ window.BENCHMARK_DATA = {
           2162.2920282999676,
           2094.377281697591,
           1753.7224825450353,
-          1942.1758829752605
+          1942.1758829752605,
+          2252.3017232259112
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -13653,6 +13694,7 @@ window.BENCHMARK_DATA = {
           3104,
           3104,
           3104,
+          3152,
           3152,
           3152,
           3152,
@@ -14125,7 +14167,8 @@ window.BENCHMARK_DATA = {
           2964.9904747009277,
           3004.913069407145,
           2696.8549357096354,
-          2968.057573171762
+          2968.057573171762,
+          3481.8564286913193
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -14451,6 +14494,7 @@ window.BENCHMARK_DATA = {
           3980,
           3980,
           3980,
+          3977,
           3977,
           3977
         ],
@@ -16362,6 +16406,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
         "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
+      },
+      {
+        "sha": "e4c36fff320919a6eff57879ff2c555e363b5ed2",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
+        "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
       }
     ],
     "labels": [
@@ -16680,7 +16730,8 @@ window.BENCHMARK_DATA = {
       "3d7ec48a",
       "70d0c268",
       "11a7e4d2",
-      "1945c0e5"
+      "1945c0e5",
+      "e4c36fff"
     ],
     "datasets": [
       {
@@ -17002,7 +17053,8 @@ window.BENCHMARK_DATA = {
           284.70574340820315,
           271.0633672396342,
           278.20635377443756,
-          293.5223149152902
+          293.5223149152902,
+          362.5133964538574
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -17139,6 +17191,7 @@ window.BENCHMARK_DATA = {
           696,
           696,
           696,
+          568,
           568,
           568,
           568,
@@ -17659,7 +17712,8 @@ window.BENCHMARK_DATA = {
           1886.9408061163765,
           1664.7108305613199,
           1585.5376335144042,
-          1648.1729090372721
+          1648.1729090372721,
+          2050.544541495187
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -17671,6 +17725,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          3288,
           3288,
           3288,
           3288,
@@ -19896,6 +19951,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
         "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
+      },
+      {
+        "sha": "e4c36fff320919a6eff57879ff2c555e363b5ed2",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
+        "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
       }
     ],
     "labels": [
@@ -20214,7 +20275,8 @@ window.BENCHMARK_DATA = {
       "3d7ec48a",
       "70d0c268",
       "11a7e4d2",
-      "1945c0e5"
+      "1945c0e5",
+      "e4c36fff"
     ],
     "datasets": [
       {
@@ -20536,7 +20598,8 @@ window.BENCHMARK_DATA = {
           2290.9414800916397,
           2172.1997777498686,
           1707.7626647949219,
-          1944.2849260965984
+          1944.2849260965984,
+          2259.1771408081054
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -20817,6 +20880,7 @@ window.BENCHMARK_DATA = {
           2752,
           2752,
           2752,
+          2760,
           2760,
           2760,
           2760,
@@ -21193,7 +21257,8 @@ window.BENCHMARK_DATA = {
           240205.1275390625,
           240476.68635441706,
           192340.39728655134,
-          228371.47220052083
+          228371.47220052083,
+          262351.157296317
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -21520,6 +21585,7 @@ window.BENCHMARK_DATA = {
           17577,
           17577,
           17831,
+          17528,
           17528
         ],
         "borderColor": "#FF671B",
