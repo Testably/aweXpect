@@ -2,13 +2,10 @@
 using System.Collections.Generic;
 using System.Diagnostics.CodeAnalysis;
 using System.Globalization;
+using aweXpect.Helpers;
 using aweXpect.Options;
 #if NET8_0_OR_GREATER
 using System.Runtime.InteropServices;
-#endif
-
-#if !NET8_0_OR_GREATER
-using aweXpect.Helpers;
 #endif
 
 namespace aweXpect;
@@ -172,23 +169,6 @@ public static partial class ThatNumber
 		_ => true,
 	};
 
-	/// <remarks>
-	///     The generated negated overloads name the parameter <c>unexpected</c>, so the exception names it as well.
-	/// </remarks>
-	private static void ThrowIfNaN<TNumber>(TNumber? expected, bool negated)
-		where TNumber : struct, IComparable<TNumber>
-	{
-		if (negated)
-		{
-			TNumber? unexpected = expected;
-			unexpected.ThrowIfNaN("unexpected value");
-		}
-		else
-		{
-			expected.ThrowIfNaN("expected value");
-		}
-	}
-
 	/// <summary>
 	///     Appends the difference to the bound of the range that <paramref name="actual" /> lies outside of, if any.
 	/// </summary>
@@ -325,6 +305,27 @@ public static partial class ThatNumber
 			_ => null,
 		};
 #endif
+
+	/// <remarks>
+	///     The negated overloads name the parameter <c>unexpected</c>, so the exception names it as well.
+	/// </remarks>
+	private static void ThrowIfNaN<TNumber>(TNumber? expected, bool negated)
+#if NET8_0_OR_GREATER
+		where TNumber : struct, INumber<TNumber>
+#else
+		where TNumber : struct, IComparable<TNumber>
+#endif
+	{
+		if (negated)
+		{
+			TNumber? unexpected = expected;
+			unexpected.ThrowIfNaN("unexpected value");
+		}
+		else
+		{
+			expected.ThrowIfNaN("expected value");
+		}
+	}
 
 	private static void AppendWideDifference(StringBuilder stringBuilder, object? difference, string? reference)
 	{
