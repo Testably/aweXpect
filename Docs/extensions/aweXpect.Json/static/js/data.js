@@ -1962,6 +1962,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
         "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
+      },
+      {
+        "sha": "d03cf4ddaaf0e75f180c1ed201a928b5a60e8e0d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
+        "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
       }
     ],
     "labels": [
@@ -2291,7 +2297,8 @@ window.BENCHMARK_DATA = {
       "11a7e4d2",
       "1945c0e5",
       "e4c36fff",
-      "ae38274b"
+      "ae38274b",
+      "d03cf4dd"
     ],
     "datasets": [
       {
@@ -2624,7 +2631,8 @@ window.BENCHMARK_DATA = {
           1106.9182531992594,
           1658.2061207635063,
           1345.7084421430316,
-          1218.6630328251765
+          1218.6630328251765,
+          2165.380695088704
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2770,6 +2778,7 @@ window.BENCHMARK_DATA = {
           1264,
           1264,
           1264,
+          1136,
           1136,
           1136,
           1136,
@@ -3303,7 +3312,8 @@ window.BENCHMARK_DATA = {
           6772.098584493001,
           10448.111389160156,
           9525.20881245931,
-          7591.22409769694
+          7591.22409769694,
+          13355.423780314128
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3315,6 +3325,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          26144,
           26144,
           26144,
           26144,
@@ -5617,6 +5628,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
         "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
+      },
+      {
+        "sha": "d03cf4ddaaf0e75f180c1ed201a928b5a60e8e0d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
+        "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
       }
     ],
     "labels": [
@@ -5946,7 +5963,8 @@ window.BENCHMARK_DATA = {
       "11a7e4d2",
       "1945c0e5",
       "e4c36fff",
-      "ae38274b"
+      "ae38274b",
+      "d03cf4dd"
     ],
     "datasets": [
       {
@@ -6279,7 +6297,8 @@ window.BENCHMARK_DATA = {
           901.5969350814819,
           1340.9599308286395,
           1058.445192200797,
-          1000.0227696555002
+          1000.0227696555002,
+          1689.4315219606672
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6425,6 +6444,7 @@ window.BENCHMARK_DATA = {
           1240,
           1240,
           1240,
+          1112,
           1112,
           1112,
           1112,
@@ -6958,7 +6978,8 @@ window.BENCHMARK_DATA = {
           6240.143463134766,
           11405.236399332682,
           9406.733482869466,
-          6908.028954060873
+          6908.028954060873,
+          12159.046501159668
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -6970,6 +6991,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          25312,
           25312,
           25312,
           25312,
@@ -9212,6 +9234,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
         "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
+      },
+      {
+        "sha": "d03cf4ddaaf0e75f180c1ed201a928b5a60e8e0d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
+        "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
       }
     ],
     "labels": [
@@ -9531,7 +9559,8 @@ window.BENCHMARK_DATA = {
       "11a7e4d2",
       "1945c0e5",
       "e4c36fff",
-      "ae38274b"
+      "ae38274b",
+      "d03cf4dd"
     ],
     "datasets": [
       {
@@ -9854,7 +9883,8 @@ window.BENCHMARK_DATA = {
           2879.154038020543,
           4038.613527738131,
           3211.3114354269846,
-          3165.2020149230957
+          3165.2020149230957,
+          5119.4337801252095
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -10037,6 +10067,7 @@ window.BENCHMARK_DATA = {
           3720,
           3720,
           3720,
+          3704,
           3704,
           3704,
           3704,
@@ -10513,7 +10544,8 @@ window.BENCHMARK_DATA = {
           18161.01618840144,
           28800.804109700523,
           27251.659611002604,
-          20316.011432354266
+          20316.011432354266,
+          36631.4641011556
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -10841,6 +10873,7 @@ window.BENCHMARK_DATA = {
           61925,
           61926,
           61921,
+          61926,
           61926
         ],
         "borderColor": "#FF671B",
@@ -12757,6 +12790,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
         "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
+      },
+      {
+        "sha": "d03cf4ddaaf0e75f180c1ed201a928b5a60e8e0d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
+        "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
       }
     ],
     "labels": [
@@ -13076,7 +13115,8 @@ window.BENCHMARK_DATA = {
       "11a7e4d2",
       "1945c0e5",
       "e4c36fff",
-      "ae38274b"
+      "ae38274b",
+      "d03cf4dd"
     ],
     "datasets": [
       {
@@ -13399,7 +13439,8 @@ window.BENCHMARK_DATA = {
           4805.280181884766,
           7435.471624646868,
           6471.620772298177,
-          5416.234858703613
+          5416.234858703613,
+          9618.287056556115
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -13535,6 +13576,7 @@ window.BENCHMARK_DATA = {
           7064,
           7064,
           7064,
+          6936,
           6936,
           6936,
           6936,
@@ -14058,7 +14100,8 @@ window.BENCHMARK_DATA = {
           132968.49431501116,
           204492.9155110677,
           184953.37366536458,
-          140655.20122821516
+          140655.20122821516,
+          256502.81663411457
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -14386,6 +14429,7 @@ window.BENCHMARK_DATA = {
           521594,
           521594,
           521542,
+          521594,
           521594
         ],
         "borderColor": "#FF671B",
@@ -16302,6 +16346,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
         "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
+      },
+      {
+        "sha": "d03cf4ddaaf0e75f180c1ed201a928b5a60e8e0d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
+        "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
       }
     ],
     "labels": [
@@ -16621,7 +16671,8 @@ window.BENCHMARK_DATA = {
       "11a7e4d2",
       "1945c0e5",
       "e4c36fff",
-      "ae38274b"
+      "ae38274b",
+      "d03cf4dd"
     ],
     "datasets": [
       {
@@ -16944,7 +16995,8 @@ window.BENCHMARK_DATA = {
           1539.270993746244,
           2314.08224432809,
           2050.350611277989,
-          1681.4422012056623
+          1681.4422012056623,
+          2997.3568739209854
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -17130,6 +17182,7 @@ window.BENCHMARK_DATA = {
           1288,
           1288,
           1288,
+          1296,
           1296,
           1296,
           1296,
@@ -17603,7 +17656,8 @@ window.BENCHMARK_DATA = {
           1064.1132361548287,
           1574.7557928902763,
           1508.3007850646973,
-          1149.8042223612467
+          1149.8042223612467,
+          2030.8876863207136
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -17615,6 +17669,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2624,
           2624,
           2624,
           2624,
@@ -19847,6 +19902,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
         "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
+      },
+      {
+        "sha": "d03cf4ddaaf0e75f180c1ed201a928b5a60e8e0d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
+        "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
       }
     ],
     "labels": [
@@ -20166,7 +20227,8 @@ window.BENCHMARK_DATA = {
       "11a7e4d2",
       "1945c0e5",
       "e4c36fff",
-      "ae38274b"
+      "ae38274b",
+      "d03cf4dd"
     ],
     "datasets": [
       {
@@ -20489,7 +20551,8 @@ window.BENCHMARK_DATA = {
           1419.8279019991558,
           2165.1537590026855,
           1737.5900403431483,
-          1607.139687674386
+          1607.139687674386,
+          2749.5063761197603
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -20672,6 +20735,7 @@ window.BENCHMARK_DATA = {
           2856,
           2856,
           2856,
+          2904,
           2904,
           2904,
           2904,
@@ -21148,7 +21212,8 @@ window.BENCHMARK_DATA = {
           918.1461458524068,
           1356.8454105670635,
           1462.3428367614747,
-          943.7157941545759
+          943.7157941545759,
+          1722.5805819193522
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -21160,6 +21225,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          6224,
           6224,
           6224,
           6224,
@@ -22690,6 +22756,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
         "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
+      },
+      {
+        "sha": "d03cf4ddaaf0e75f180c1ed201a928b5a60e8e0d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
+        "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
       }
     ],
     "labels": [
@@ -22892,7 +22964,8 @@ window.BENCHMARK_DATA = {
       "11a7e4d2",
       "1945c0e5",
       "e4c36fff",
-      "ae38274b"
+      "ae38274b",
+      "d03cf4dd"
     ],
     "datasets": [
       {
@@ -23098,7 +23171,8 @@ window.BENCHMARK_DATA = {
           1195.5066521508354,
           1748.2431873321534,
           1461.3820573261805,
-          1334.7805313110352
+          1334.7805313110352,
+          2208.977599007743
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -23164,6 +23238,7 @@ window.BENCHMARK_DATA = {
           3024,
           3024,
           3024,
+          3072,
           3072,
           3072,
           3072,
@@ -23523,7 +23598,8 @@ window.BENCHMARK_DATA = {
           548.8864540735881,
           919.2234610148838,
           1014.6383664449056,
-          624.1853116989136
+          624.1853116989136,
+          1185.2553387324015
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -23535,6 +23611,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          5152,
           5152,
           5152,
           5152,
@@ -24948,6 +25025,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
         "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
+      },
+      {
+        "sha": "d03cf4ddaaf0e75f180c1ed201a928b5a60e8e0d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
+        "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
       }
     ],
     "labels": [
@@ -25150,7 +25233,8 @@ window.BENCHMARK_DATA = {
       "11a7e4d2",
       "1945c0e5",
       "e4c36fff",
-      "ae38274b"
+      "ae38274b",
+      "d03cf4dd"
     ],
     "datasets": [
       {
@@ -25356,7 +25440,8 @@ window.BENCHMARK_DATA = {
           1573.0811869303386,
           2402.644421641032,
           2086.3468419392902,
-          1877.6058560780116
+          1877.6058560780116,
+          3019.180703970102
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -25406,6 +25491,7 @@ window.BENCHMARK_DATA = {
           3744,
           3744,
           3744,
+          3872,
           3872,
           3872,
           3872,
@@ -25781,7 +25867,8 @@ window.BENCHMARK_DATA = {
           627.85870997111,
           1028.9740769312932,
           1127.5056091308593,
-          700.0354025363922
+          700.0354025363922,
+          1335.7949352264404
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -25793,6 +25880,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          5960,
           5960,
           5960,
           5960,
@@ -26864,6 +26952,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
         "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
+      },
+      {
+        "sha": "d03cf4ddaaf0e75f180c1ed201a928b5a60e8e0d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
+        "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
       }
     ],
     "labels": [
@@ -27009,7 +27103,8 @@ window.BENCHMARK_DATA = {
       "11a7e4d2",
       "1945c0e5",
       "e4c36fff",
-      "ae38274b"
+      "ae38274b",
+      "d03cf4dd"
     ],
     "datasets": [
       {
@@ -27158,7 +27253,8 @@ window.BENCHMARK_DATA = {
           90896.4365234375,
           136280.9720110212,
           112662.30663248697,
-          98553.08531901041
+          98553.08531901041,
+          174741.70408278244
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -27170,6 +27266,7 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
+          67664,
           67664,
           67664,
           67664,
@@ -27469,7 +27566,8 @@ window.BENCHMARK_DATA = {
           103193.20733173077,
           154373.66676548548,
           134171.10667317707,
-          107990.1157038762
+          107990.1157038762,
+          190027.67701822918
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -27623,7 +27721,8 @@ window.BENCHMARK_DATA = {
           266936,
           266950,
           266883,
-          266936
+          266936,
+          266950
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -28495,6 +28594,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
         "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
+      },
+      {
+        "sha": "d03cf4ddaaf0e75f180c1ed201a928b5a60e8e0d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
+        "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
       }
     ],
     "labels": [
@@ -28640,7 +28745,8 @@ window.BENCHMARK_DATA = {
       "11a7e4d2",
       "1945c0e5",
       "e4c36fff",
-      "ae38274b"
+      "ae38274b",
+      "d03cf4dd"
     ],
     "datasets": [
       {
@@ -28789,7 +28895,8 @@ window.BENCHMARK_DATA = {
           1384.8537581125895,
           2094.40767733256,
           1600.5775787353516,
-          1476.403555425008
+          1476.403555425008,
+          2647.7218915499175
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -28801,6 +28908,7 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
+          2400,
           2400,
           2400,
           2400,
@@ -29100,7 +29208,8 @@ window.BENCHMARK_DATA = {
           986.1998256683349,
           1403.4483248392742,
           1484.261045328776,
-          1063.3249744415284
+          1063.3249744415284,
+          1843.4745469774518
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -29112,6 +29221,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          4656,
           4656,
           4656,
           4656,
