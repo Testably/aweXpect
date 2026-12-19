@@ -32,7 +32,8 @@ internal sealed record ExpectationModel(
 	bool ReturnsPredicateResult,
 	EquatableArray<ParameterModel> Parameters,
 	ResultModel? Result,
-	EquatableArray<OverloadModel> Overloads)
+	EquatableArray<OverloadModel> Overloads,
+	PredicateAttributes Attributes)
 {
 	public bool PassesCancellationToken => CancellationTokenIndex >= 0;
 }
@@ -100,7 +101,21 @@ internal sealed record ClassModel(
 	string MethodAccessibility,
 	string HintName,
 	string PredicateName,
-	EquatableArray<ParameterModel> Parameters);
+	EquatableArray<ParameterModel> Parameters,
+	PredicateAttributes Attributes);
+
+/// <summary>
+///     The attributes of the marked method that the generated expectations repeat, so that their callers are warned like
+///     callers of the method, each as source or <see langword="null" /> when the method has none.
+/// </summary>
+/// <remarks>
+///     The constraints, which call the method, are marked obsolete as well and suppress the trimming and AOT warnings
+///     that the expectations already pass on to their callers.
+/// </remarks>
+internal readonly record struct PredicateAttributes(
+	string? Obsolete,
+	string? RequiresUnreferencedCode,
+	string? RequiresDynamicCode);
 
 /// <summary>
 ///     How the marked method returns its result.

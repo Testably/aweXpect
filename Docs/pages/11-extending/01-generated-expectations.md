@@ -54,6 +54,8 @@ await That(track).IsNotLongerThan(TimeSpan.FromMinutes(3));
   ```
 - It is declared in a top-level, non-generic, `static partial` class that is not `file`-local, which receives the
   generated extension methods. The method itself can be `private`.
+- `[Obsolete]`, `[RequiresUnreferencedCode]` and `[RequiresDynamicCode]` on the method are repeated on the generated
+  extension methods, so that their callers are warned, e.g. when an expectation is retired.
 
 <details>
 <summary>Accessibility of the generated methods</summary>

@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Linq;
 using aweXpect.Core.Generators;
 using Microsoft.CodeAnalysis;
@@ -604,6 +605,57 @@ public sealed class CoreExpectationGeneratorTests
 	}
 
 	[Test]
+	public async Task Obsolete_ShouldBeForwardedToTheExpectations()
+	{
+		GeneratorRunner.GeneratorResult result = RunOn(
+			"""
+			[GenerateExpectation("Is{Not}Zero", "is {not} zero")]
+			[Obsolete("Use \"IsNil\" instead.", DiagnosticId = "LIB001", UrlFormat = "https://example.com/{0}")]
+			private static bool IsZero(int value) => value == 0;
+			""");
+
+		await ThatCompiles(result);
+		await ThatContainsLines(result,
+			"""
+				/// </summary>
+				[global::System.ObsoleteAttribute("Use \"IsNil\" instead.", DiagnosticId = "LIB001", UrlFormat = "https://example.com/{0}")]
+				public static global::aweXpect.Results.AndOrResult<int, global::aweXpect.Core.IThat<int>> IsNotZero(this global::aweXpect.Core.IThat<int> subject)
+			""");
+		await That(result.Generated).Contains("[global::System.ObsoleteAttribute(").Exactly(6)
+			.Because("the four expectations and the two constraints that call the predicate are obsolete");
+	}
+
+	[Test]
+	public async Task ObsoleteAsError_ShouldOnlyFailTheCaller()
+	{
+		GeneratorRunner.GeneratorResult result = Run(
+			"""
+			using System;
+			using aweXpect.Core;
+			using aweXpect.Core.Extending;
+
+			namespace Lib;
+
+			public static partial class ThatSample
+			{
+				[GenerateExpectation("Is{Not}Zero", "is {not} zero")]
+				[Obsolete("Use IsNil instead.", true)]
+				private static bool IsZero(int value) => value == 0;
+			}
+
+			public static class Caller
+			{
+				public static void Call(IThat<int> subject) => subject.IsZero();
+			}
+			""");
+
+		await That(result.GeneratorDiagnostics).IsEmpty();
+		await That(result.Errors.Select(x => $"{x.Id}: {x.GetMessage(CultureInfo.InvariantCulture)}"))
+			.IsEqualTo(["CS0619: 'ThatSample.IsZero(IThat<int>)' is obsolete: 'Use IsNil instead.'",])
+			.Because("the declaring library has to build, while the caller of the retired expectation fails");
+	}
+
+	[Test]
 	public async Task OverloadedPredicates_ShouldGenerateDistinctConstraints()
 	{
 		GeneratorRunner.GeneratorResult result = RunOn(
@@ -810,6 +862,34 @@ public sealed class CoreExpectationGeneratorTests
 				.Select(x => x.ToString()))
 			.IsEmpty()
 			.Because("the references in the documentation have to resolve like in the declaring file");
+	}
+
+	[Test]
+	public async Task RequiresUnreferencedAndDynamicCode_ShouldBeForwardedToTheExpectations()
+	{
+		GeneratorRunner.GeneratorResult result = RunOn(
+			"""
+			[GenerateExpectation("Is{Not}Zero", "is {not} zero", NullableOverload = false)]
+			[RequiresUnreferencedCode("Reads \"members\".", Url = "https://example.com/trim")]
+			[RequiresDynamicCode("Emits code.")]
+			private static bool IsZero(int value) => value == 0;
+			""");
+
+		await ThatCompiles(result);
+		await ThatContainsLines(result,
+			"""
+				[global::System.Diagnostics.CodeAnalysis.RequiresUnreferencedCodeAttribute("Reads \"members\".", Url = "https://example.com/trim")]
+				[global::System.Diagnostics.CodeAnalysis.RequiresDynamicCodeAttribute("Emits code.")]
+				public static global::aweXpect.Results.AndOrResult<int, global::aweXpect.Core.IThat<int>> IsNotZero(this global::aweXpect.Core.IThat<int> subject)
+			""");
+		await ThatContainsLines(result,
+			"""
+			#if NET5_0_OR_GREATER
+				[global::System.Diagnostics.CodeAnalysis.UnconditionalSuppressMessage("Trimming", "IL2026", Justification = "The expectations require unreferenced code like the predicate.")]
+				[global::System.Diagnostics.CodeAnalysis.UnconditionalSuppressMessage("AOT", "IL3050", Justification = "The expectations require dynamic code like the predicate.")]
+			#endif
+				private sealed class IsZero_GeneratedConstraint
+			""");
 	}
 
 	[Test]

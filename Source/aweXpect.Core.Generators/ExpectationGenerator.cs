@@ -184,7 +184,8 @@ public class ExpectationGenerator : IIncrementalGenerator
 			classModel.Parameters,
 			result,
 			GetOverloads(signature.Subject, signature.ConstraintPrefix,
-				GetNamedArgument<bool?>(attribute, "NullableOverload") ?? true)), null);
+				GetNamedArgument<bool?>(attribute, "NullableOverload") ?? true),
+			classModel.Attributes), null);
 	}
 
 	private static CollectionExpectationResult GetCollectionExpectation(GeneratorAttributeSyntaxContext context)
@@ -1064,7 +1065,8 @@ public class ExpectationGenerator : IIncrementalGenerator
 					.Select(p => new ParameterModel(Escape(p.Name), Escape(GetNegatedParameterName(p) ?? p.Name),
 						p.Type.ToDisplayString(TypeFormat), p.IsParams,
 						p.Type.IsReferenceType && p.NullableAnnotation == NullableAnnotation.NotAnnotated))
-					.ToImmutableArray()));
+					.ToImmutableArray()),
+				GetPredicateAttributes(Method));
 
 		/// <remarks>
 		///     The extension methods are public, unless the class or a type in their signature is only internal, which a
@@ -1076,5 +1078,21 @@ public class ExpectationGenerator : IIncrementalGenerator
 			   parameters.All(p => GetAccessibility(p.Type) == Accessibility.Public)
 				? "public"
 				: "internal";
+
+		private static PredicateAttributes GetPredicateAttributes(IMethodSymbol method)
+		{
+			ImmutableArray<AttributeData> attributes = method.GetAttributes();
+			return new PredicateAttributes(
+				ToSource(attributes.FirstOrDefault(a => a.AttributeClass?.ToDisplayString() == "System.ObsoleteAttribute")),
+				ToSource(attributes.FirstOrDefault(a => IsCodeAnalysisAttribute(a, "RequiresUnreferencedCodeAttribute"))),
+				ToSource(attributes.FirstOrDefault(a => IsCodeAnalysisAttribute(a, "RequiresDynamicCodeAttribute"))));
+		}
+
+		private static string? ToSource(AttributeData? attribute)
+			=> attribute?.AttributeClass is { } attributeClass
+				? $"[global::{attributeClass.ToDisplayString()}({string.Join(", ", attribute.ConstructorArguments
+					.Select(argument => argument.ToCSharpString())
+					.Concat(attribute.NamedArguments.Select(argument => $"{argument.Key} = {argument.Value.ToCSharpString()}")))})]"
+				: null;
 	}
 }

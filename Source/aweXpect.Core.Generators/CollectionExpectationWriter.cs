@@ -182,6 +182,7 @@ internal static class CollectionExpectationWriter
 			sb.AppendLine("\t/// </remarks>");
 		}
 
+		AppendExpectationAttributes(sb, classModel.Attributes);
 		sb.AppendLine("\t[global::aweXpect.Core.GuaranteesNotNull]");
 		sb.Append('\t').Append(classModel.MethodAccessibility).Append(" static ").Append(resultType).Append(' ')
 			.Append(name).Append(TypeParameters(model, null))
@@ -284,6 +285,7 @@ internal static class CollectionExpectationWriter
 			sb.AppendLine("\t/// </remarks>");
 		}
 
+		AppendExpectationAttributes(sb, classModel.Attributes);
 		sb.Append('\t').Append(classModel.MethodAccessibility).Append(" static ").Append(resultType).Append(' ')
 			.Append(model.Name).Append(TypeParameters(model, structConstraint is null ? null : "TCollection"))
 			.Append("(this ").Append(items).Append(' ').Append(receiver);
@@ -378,6 +380,7 @@ internal static class CollectionExpectationWriter
 	{
 		ClassModel classModel = model.Class;
 		StringBuilder sb = new();
+		AppendConstraintAttributes(sb, classModel.Attributes);
 		sb.Append("\tprivate sealed class ").Append(constraintName).Append(typeParameters).Append(" : ")
 			.AppendLine(baseType);
 		if (collectionConstraint is not null)
