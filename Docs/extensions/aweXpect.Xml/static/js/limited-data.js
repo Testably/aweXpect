@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Attribute": {
     "commits": [
       {
-        "sha": "fc5718b5269b22db01e97e3cbe3538e3d0e89639",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 18:05:44 2026 \u002B0100",
-        "message": "test: guard the namespaces, nested subjects, result constructors and dependencies of the packages (#2239)"
-      },
-      {
         "sha": "5d0d05daad23f202ed1f187f8f73d73ab9e24b3e",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 18:49:29 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
         "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
+      },
+      {
+        "sha": "e4c36fff320919a6eff57879ff2c555e363b5ed2",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
+        "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
       }
     ],
     "labels": [
-      "fc5718b5",
       "5d0d05da",
       "3db03066",
       "055703d4",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "3d7ec48a",
       "70d0c268",
       "11a7e4d2",
-      "1945c0e5"
+      "1945c0e5",
+      "e4c36fff"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          470.07111568450927,
           533.9656011141263,
           928.203790297875,
           633.8864799817403,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           646.2230799538748,
           469.0910066604614,
           749.9906283158523,
-          551.0390098571777
+          551.0390098571777,
+          739.3017556850726
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          362.4126643400926,
           654.3925535837809,
           682.2438536961873,
           538.4036912236895,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           595.5295389720371,
           359.03609929765975,
           819.2223410924275,
-          537.4431524276733
+          537.4431524276733,
+          825.2525577545166
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "XmlString": {
     "commits": [
       {
-        "sha": "fc5718b5269b22db01e97e3cbe3538e3d0e89639",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 18:05:44 2026 \u002B0100",
-        "message": "test: guard the namespaces, nested subjects, result constructors and dependencies of the packages (#2239)"
-      },
-      {
         "sha": "5d0d05daad23f202ed1f187f8f73d73ab9e24b3e",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 18:49:29 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
         "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
+      },
+      {
+        "sha": "e4c36fff320919a6eff57879ff2c555e363b5ed2",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
+        "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
       }
     ],
     "labels": [
-      "fc5718b5",
       "5d0d05da",
       "3db03066",
       "055703d4",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "3d7ec48a",
       "70d0c268",
       "11a7e4d2",
-      "1945c0e5"
+      "1945c0e5",
+      "e4c36fff"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2735.976405588786,
           4032.9640670776366,
           4456.637746429444,
           3240.6863000052317,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           3423.1492078145343,
           2637.2769388834636,
           5091.83118387858,
-          3848.423765563965
+          3848.423765563965,
+          5232.806237357004
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1028,7 +1028,6 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
-          24178,
           24179,
           24178,
           24178,
@@ -1077,6 +1076,7 @@ window.BENCHMARK_DATA = {
           24178,
           24179,
           24172,
+          24179,
           24179
         ],
         "borderColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          2958.4171180725098,
           4462.370715332031,
           5199.623377873348,
           3769.455213001796,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           4327.865326436361,
           2885.1906359354657,
           5960.79625429426,
-          4829.627887471517
+          4829.627887471517,
+          6190.775849914551
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "ElementMatches": {
     "commits": [
       {
-        "sha": "fc5718b5269b22db01e97e3cbe3538e3d0e89639",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 18:05:44 2026 \u002B0100",
-        "message": "test: guard the namespaces, nested subjects, result constructors and dependencies of the packages (#2239)"
-      },
-      {
         "sha": "5d0d05daad23f202ed1f187f8f73d73ab9e24b3e",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 18:49:29 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
         "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
+      },
+      {
+        "sha": "e4c36fff320919a6eff57879ff2c555e363b5ed2",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
+        "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
       }
     ],
     "labels": [
-      "fc5718b5",
       "5d0d05da",
       "3db03066",
       "055703d4",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "3d7ec48a",
       "70d0c268",
       "11a7e4d2",
-      "1945c0e5"
+      "1945c0e5",
+      "e4c36fff"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1423.7171019236246,
           2241.473960876465,
           2587.8544573102677,
           1860.0127792358398,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           2092.9033925374347,
           1371.9955083211264,
           2857.0292485555015,
-          1854.4405796868461
+          1854.4405796868461,
+          2874.8244631631032
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1649,7 +1649,6 @@ window.BENCHMARK_DATA = {
           12654,
           12654,
           12654,
-          12654,
           12728,
           12728,
           12654,
@@ -1684,6 +1683,7 @@ window.BENCHMARK_DATA = {
           12654,
           12654,
           12728,
+          12654,
           12654,
           12654
         ],
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          2079.591823577881,
           3067.744758333479,
           3552.9059364318846,
           2622.4513268103965,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           3015.6663237253824,
           1981.7551737467447,
           3788.896615600586,
-          2512.681914011637
+          2512.681914011637,
+          3859.1484252929686
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1826,12 +1826,6 @@ window.BENCHMARK_DATA = {
   "ElementOrder": {
     "commits": [
       {
-        "sha": "fc5718b5269b22db01e97e3cbe3538e3d0e89639",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sat Nov 14 18:05:44 2026 \u002B0100",
-        "message": "test: guard the namespaces, nested subjects, result constructors and dependencies of the packages (#2239)"
-      },
-      {
         "sha": "5d0d05daad23f202ed1f187f8f73d73ab9e24b3e",
         "author": "Valentin Breu\u00DF",
         "date": "Sat Nov 14 18:49:29 2026 \u002B0100",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 15 00:16:23 2026 \u002B0000",
         "message": "chore: Bump xunit.runner.visualstudio and 3 others (#2296)"
+      },
+      {
+        "sha": "e4c36fff320919a6eff57879ff2c555e363b5ed2",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
+        "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
       }
     ],
     "labels": [
-      "fc5718b5",
       "5d0d05da",
       "3db03066",
       "055703d4",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "3d7ec48a",
       "70d0c268",
       "11a7e4d2",
-      "1945c0e5"
+      "1945c0e5",
+      "e4c36fff"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          7517.447546822684,
           10814.076622517903,
           14262.294637044271,
           9968.521857706706,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           10569.300564575195,
           7612.064468129476,
           14043.15941292899,
-          10678.809506225585
+          10678.809506225585,
+          13976.24228995187
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2257,7 +2257,6 @@ window.BENCHMARK_DATA = {
           25367,
           25367,
           25367,
-          25367,
           25440,
           25440,
           25367,
@@ -2292,6 +2291,7 @@ window.BENCHMARK_DATA = {
           25367,
           25367,
           25440,
+          25367,
           25367,
           25367
         ],
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          178826.03356119792,
           215421.46290940506,
           371704.8115234375,
           239287.15946451822,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           257073.73629557292,
           169457.9618389423,
           287762.4452799479,
-          221630.8138078962
+          221630.8138078962,
+          286862.464054988
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          544329,
           544246,
           544335,
           544335,
@@ -2418,7 +2417,8 @@ window.BENCHMARK_DATA = {
           546620,
           546629,
           546550,
-          546549
+          546549,
+          546550
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
