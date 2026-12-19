@@ -166,8 +166,9 @@ internal static partial class ThatLuckyNumber
 	private static bool IsPrime(int value) => value is 2 or 3 or 5 or 7;
 
 	[GenerateCollectionExpectation("AreSingleDigits", "is a single digit", "are single digits")]
+	[GenerateExpectation("Is{Not}ASingleDigit", "is {not} a single digit")]
 	private static bool IsSingleDigit(int value)
-		=> value >= 0 ? value < 10 : throw new ArgumentOutOfRangeException(nameof(value));
+		=> value >= 0 ? value < 10 : throw new ArgumentOutOfRangeException(nameof(value), "must not be negative");
 }
 
 internal static partial class ThatWord

@@ -185,6 +185,36 @@ public sealed partial class ThatDelegateTests
 		}
 
 		[Test]
+		public async Task Is_WhenFollowedByAnExpectationOnTheValue_ShouldReevaluateTheSubject()
+		{
+			Counter counter = new(2);
+			object Subject() => counter.Value > 0 ? 5 : 0;
+
+			async Task Act()
+				=> await That(Subject).Eventually().OnVirtualTime().Within(SuccessTimeout).Is<int>()
+					.And.IsEqualTo(5);
+
+			await That(Act).DoesNotThrow()
+				.Because("each attempt must read the subject again, not only re-check the first value");
+			await That(counter.EvaluationCount).IsEqualTo(3);
+		}
+
+		[Test]
+		public async Task Is_WhenFollowedByWhose_ShouldReevaluateTheSubject()
+		{
+			Counter counter = new(2);
+			object Subject() => new Order(counter.Value > 0 ? "ready" : "starting");
+
+			async Task Act()
+				=> await That(Subject).Eventually().OnVirtualTime().Within(SuccessTimeout).Is<Order>()
+					.Whose(o => o.Status, status => status.IsEqualTo("ready"));
+
+			await That(Act).DoesNotThrow()
+				.Because("each attempt must read the subject again, not only access the member of the first value");
+			await That(counter.EvaluationCount).IsEqualTo(3);
+		}
+
+		[Test]
 		public async Task Is_WhenTheSubjectNeverHasTheType_ShouldFail()
 		{
 			async Task Act()
@@ -1819,5 +1849,10 @@ public sealed partial class ThatDelegateTests
 		}
 
 		private sealed class MyException(string message) : Exception(message);
+
+		private sealed class Order(string status)
+		{
+			public string Status { get; } = status;
+		}
 	}
 }

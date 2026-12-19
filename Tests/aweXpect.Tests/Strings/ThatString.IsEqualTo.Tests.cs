@@ -23,6 +23,41 @@ public sealed partial class ThatString
 			}
 
 			[Test]
+			public async Task WhenActualIsEmptyAndExpectedIsNull_ShouldFail()
+			{
+				string subject = "";
+				string? expected = null;
+
+				async Task Act()
+					=> await That(subject).IsEqualTo(expected);
+
+				await That(Act).Throws<FailException>()
+					.WithMessage("""
+					             Expected that subject
+					             is equal to <null>,
+					             but it was ""
+					             """)
+					.Because("an empty string must be distinguishable from null in the failure message");
+			}
+
+			[Test]
+			public async Task WhenActualIsNullAndExpectedIsEmpty_ShouldFail()
+			{
+				string? subject = null;
+
+				async Task Act()
+					=> await That(subject).IsEqualTo("");
+
+				await That(Act).Throws<FailException>()
+					.WithMessage("""
+					             Expected that subject
+					             is equal to "",
+					             but it was <null>
+					             """)
+					.Because("null must be distinguishable from an empty string in the failure message");
+			}
+
+			[Test]
 			public async Task WhenActualIsNull_ShouldFail()
 			{
 				string? subject = null;
