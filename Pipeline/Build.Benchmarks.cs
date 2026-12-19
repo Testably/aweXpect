@@ -38,11 +38,6 @@ partial class Build
 	const double TimeChangeThreshold = 0.10;
 
 	/// <summary>
-	///     The smallest change of a real allocation on 64-bit .NET; smaller differences are measurement noise.
-	/// </summary>
-	const double MemoryChangeThreshold = 8;
-
-	/// <summary>
 	///     Leaves room for the summaries within the limit of a GitHub comment.
 	/// </summary>
 	const int MaxRawResultsLength = 45000;
@@ -458,7 +453,7 @@ partial class Build
 
 				BenchmarkMeasurement current = section.Measurements[$"{name}_aweXpect"];
 				BenchmarkMeasurement main = section.MainMeasurements[$"{name}_aweXpect"];
-				if (Math.Abs(current.Allocated - main.Allocated) >= MemoryChangeThreshold)
+				if (current.Allocated != main.Allocated)
 				{
 					memoryRows.Add(
 						$"| `{name}` | {FormatBytes(main.Allocated)} | {FormatBytes(current.Allocated)} | {FormatMemoryChange(main.Allocated, current.Allocated)} |");
@@ -483,7 +478,7 @@ partial class Build
 		if (compared)
 		{
 			sb.AppendLine(
-				$"Compared to {(mainCommitUrl == null ? "`main`" : $"[`main`]({mainCommitUrl})")}, which ran on the same runner. Memory that changes by at least {FormatBytes(MemoryChangeThreshold)} and times that change by more than {FormatPercent(TimeChangeThreshold).TrimStart('+')} are marked.");
+				$"Compared to {(mainCommitUrl == null ? "`main`" : $"[`main`]({mainCommitUrl})")}, which ran on the same runner. Times that change by more than {FormatPercent(TimeChangeThreshold).TrimStart('+')} are marked.");
 		}
 
 		if (sectionsWithoutMain.Length > 0)

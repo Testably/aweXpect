@@ -2,13 +2,10 @@
 using System.Collections.Generic;
 using System.Diagnostics.CodeAnalysis;
 using System.Globalization;
+using aweXpect.Helpers;
 using aweXpect.Options;
 #if NET8_0_OR_GREATER
 using System.Runtime.InteropServices;
-#endif
-
-#if !NET8_0_OR_GREATER
-using aweXpect.Helpers;
 #endif
 
 namespace aweXpect;
@@ -163,6 +160,15 @@ public static partial class ThatNumber
 			// Do not display the difference, if it overflows even in the wider type or cannot be converted to it.
 		}
 	}
+	private static void AppendDifference<TNumber>(StringBuilder stringBuilder, TNumber? actual, TNumber? expected,
+		NumberTolerance<TNumber> options)
+		where TNumber : struct, INumber<TNumber>
+		=> AppendDifference(stringBuilder, actual, expected);
+
+	private static void AppendDifferenceToRange<TNumber>(StringBuilder stringBuilder, TNumber? actual,
+		TNumber? minimum, TNumber? maximum, NumberTolerance<TNumber> options)
+		where TNumber : struct, INumber<TNumber>
+		=> AppendDifferenceToRange(stringBuilder, actual, minimum, maximum);
 #else
 	private static bool IsFinite<T>([NotNullWhen(true)] T? value) => value switch
 	{
@@ -171,23 +177,6 @@ public static partial class ThatNumber
 		float f => !float.IsNaN(f) && !float.IsInfinity(f),
 		_ => true,
 	};
-
-	/// <remarks>
-	///     The generated negated overloads name the parameter <c>unexpected</c>, so the exception names it as well.
-	/// </remarks>
-	private static void ThrowIfNaN<TNumber>(TNumber? expected, bool negated)
-		where TNumber : struct, IComparable<TNumber>
-	{
-		if (negated)
-		{
-			TNumber? unexpected = expected;
-			unexpected.ThrowIfNaN("unexpected value");
-		}
-		else
-		{
-			expected.ThrowIfNaN("expected value");
-		}
-	}
 
 	/// <summary>
 	///     Appends the difference to the bound of the range that <paramref name="actual" /> lies outside of, if any.
@@ -325,6 +314,27 @@ public static partial class ThatNumber
 			_ => null,
 		};
 #endif
+
+	/// <remarks>
+	///     The negated overloads name the parameter <c>unexpected</c>, so the exception names it as well.
+	/// </remarks>
+	private static void ThrowIfNaN<TNumber>(TNumber? expected, bool negated)
+#if NET8_0_OR_GREATER
+		where TNumber : struct, INumber<TNumber>
+#else
+		where TNumber : struct, IComparable<TNumber>
+#endif
+	{
+		if (negated)
+		{
+			TNumber? unexpected = expected;
+			unexpected.ThrowIfNaN("unexpected value");
+		}
+		else
+		{
+			expected.ThrowIfNaN("expected value");
+		}
+	}
 
 	private static void AppendWideDifference(StringBuilder stringBuilder, object? difference, string? reference)
 	{

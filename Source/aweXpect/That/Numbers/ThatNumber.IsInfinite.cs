@@ -1,10 +1,7 @@
 ﻿using aweXpect.Core;
-using aweXpect.Core.Constraints;
-using aweXpect.Core.Extending;
-using aweXpect.Helpers;
 using aweXpect.Results;
 #if !NET8_0_OR_GREATER
-using System;
+using aweXpect.Helpers;
 using aweXpect.SourceGenerators;
 #endif
 
@@ -12,10 +9,8 @@ namespace aweXpect;
 
 public static partial class ThatNumber
 {
-	private const string ExpectIsInfinite = "is infinite";
-	private const string ExpectIsNotInfinite = "is not infinite";
-	private const string ExpectAreInfinite = "are infinite";
-	private const string ExpectAreNotInfinite = "are not infinite";
+	private static readonly PredicateTexts InfiniteTexts =
+		new("is infinite", "are infinite", "is not infinite", "are not infinite");
 
 #if NET8_0_OR_GREATER
 	/// <summary>
@@ -23,9 +18,7 @@ public static partial class ThatNumber
 	/// </summary>
 	public static AndOrResult<TNumber, IThat<TNumber>> IsInfinite<TNumber>(this IThat<TNumber> subject)
 		where TNumber : struct, IFloatingPointIeee754<TNumber>
-		=> new(subject.Get().ExpectationBuilder.AddConstraint((it, grammars) =>
-				new IsInfiniteConstraint<TNumber>(it, grammars)),
-			subject);
+		=> Satisfies(subject, static actual => TNumber.IsInfinity(actual), InfiniteTexts, false);
 
 	/// <summary>
 	///     Verifies that the subject is infinite.
@@ -36,18 +29,14 @@ public static partial class ThatNumber
 	[GuaranteesNotNull]
 	public static AndOrResult<TNumber, IThat<TNumber?>> IsInfinite<TNumber>(this IThat<TNumber?> subject)
 		where TNumber : struct, IFloatingPointIeee754<TNumber>
-		=> new(subject.Get().ExpectationBuilder.AddConstraint((it, grammars) =>
-				new NullableIsInfiniteConstraint<TNumber>(it, grammars)),
-			subject);
+		=> Satisfies(subject, static actual => TNumber.IsInfinity(actual), InfiniteTexts, false);
 
 	/// <summary>
 	///     Verifies that the subject is not infinite.
 	/// </summary>
 	public static AndOrResult<TNumber, IThat<TNumber>> IsNotInfinite<TNumber>(this IThat<TNumber> subject)
 		where TNumber : struct, IFloatingPointIeee754<TNumber>
-		=> new(subject.Get().ExpectationBuilder.AddConstraint((it, grammars) =>
-				new IsInfiniteConstraint<TNumber>(it, grammars).Invert()),
-			subject);
+		=> Satisfies(subject, static actual => TNumber.IsInfinity(actual), InfiniteTexts, true);
 
 	/// <summary>
 	///     Verifies that the subject is not infinite.
@@ -58,61 +47,7 @@ public static partial class ThatNumber
 	[GuaranteesNotNull]
 	public static AndOrResult<TNumber, IThat<TNumber?>> IsNotInfinite<TNumber>(this IThat<TNumber?> subject)
 		where TNumber : struct, IFloatingPointIeee754<TNumber>
-		=> new(subject.Get().ExpectationBuilder.AddConstraint((it, grammars) =>
-				new NullableIsInfiniteConstraint<TNumber>(it, grammars).Invert()),
-			subject);
-
-	private sealed class IsInfiniteConstraint<TNumber>(string it, ExpectationGrammars grammars)
-		: ConstraintResult.WithValue<TNumber>(it, grammars),
-			IValueConstraint<TNumber>
-		where TNumber : struct, IFloatingPointIeee754<TNumber>
-	{
-		public ConstraintResult IsMetBy(TNumber actual)
-		{
-			Actual = actual;
-			Outcome = TNumber.IsInfinity(actual) ? Outcome.Success : Outcome.Failure;
-			return this;
-		}
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-			=> stringBuilder.Append(Grammars.Verb(ExpectIsInfinite, ExpectAreInfinite));
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-			=> stringBuilder.Append(Grammars.Verb(ExpectIsNotInfinite, ExpectAreNotInfinite));
-	}
-
-	private sealed class NullableIsInfiniteConstraint<TNumber>(
-		string it,
-		ExpectationGrammars grammars)
-		: ConstraintResult.WithNotNullValue<TNumber?>(it, grammars),
-			IValueConstraint<TNumber?>
-		where TNumber : struct, IFloatingPointIeee754<TNumber>
-	{
-		public ConstraintResult IsMetBy(TNumber? actual)
-		{
-			Actual = actual;
-			Outcome = actual is not null && TNumber.IsInfinity(actual.Value) ? Outcome.Success : Outcome.Failure;
-			return this;
-		}
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-			=> stringBuilder.Append(Grammars.Verb(ExpectIsInfinite, ExpectAreInfinite));
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-			=> stringBuilder.Append(Grammars.Verb(ExpectIsNotInfinite, ExpectAreNotInfinite));
-	}
+		=> Satisfies(subject, static actual => TNumber.IsInfinity(actual), InfiniteTexts, true);
 #else
 	private const string IsInfiniteSummary = "Verifies that the subject is infinite.";
 	private const string IsNotInfiniteSummary = "Verifies that the subject is not infinite.";
@@ -124,10 +59,7 @@ public static partial class ThatNumber
 		FloatingPointTraits<TNumber> traits,
 		bool negated)
 		where TNumber : struct
-		=> new(subject.Get().ExpectationBuilder.AddConstraint((Traits: traits, Negated: negated),
-				static (state, it, grammars) =>
-					new IsInfiniteConstraint<TNumber>(it, grammars, state.Traits.IsInfinity).InvertIf(state.Negated)),
-			subject);
+		=> Satisfies(subject, traits.IsInfinity, InfiniteTexts, negated);
 
 	[CreateExpectationFamily("Is{Not}Infinite", Factory = typeof(FloatingPointNumberFactory),
 		GuaranteesNotNull = true, Summary = IsInfiniteSummary, NegatedSummary = IsNotInfiniteSummary,
@@ -138,66 +70,6 @@ public static partial class ThatNumber
 		FloatingPointTraits<TNumber> traits,
 		bool negated)
 		where TNumber : struct
-		=> new(subject.Get().ExpectationBuilder.AddConstraint((Traits: traits, Negated: negated),
-				static (state, it, grammars) =>
-					new NullableIsInfiniteConstraint<TNumber>(it, grammars, state.Traits.IsInfinity)
-						.InvertIf(state.Negated)),
-			subject);
-
-	private sealed class IsInfiniteConstraint<TNumber>(
-		string it,
-		ExpectationGrammars grammars,
-		Func<TNumber, bool> isInfinity)
-		: ConstraintResult.WithValue<TNumber>(it, grammars),
-			IValueConstraint<TNumber>
-		where TNumber : struct
-	{
-		public ConstraintResult IsMetBy(TNumber actual)
-		{
-			Actual = actual;
-			Outcome = isInfinity(actual) ? Outcome.Success : Outcome.Failure;
-			return this;
-		}
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-			=> stringBuilder.Append(Grammars.Verb(ExpectIsInfinite, ExpectAreInfinite));
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-			=> stringBuilder.Append(Grammars.Verb(ExpectIsNotInfinite, ExpectAreNotInfinite));
-	}
-
-	private sealed class NullableIsInfiniteConstraint<TNumber>(
-		string it,
-		ExpectationGrammars grammars,
-		Func<TNumber, bool> isInfinity)
-		: ConstraintResult.WithNotNullValue<TNumber?>(it, grammars),
-			IValueConstraint<TNumber?>
-		where TNumber : struct
-	{
-		public ConstraintResult IsMetBy(TNumber? actual)
-		{
-			Actual = actual;
-			Outcome = actual is not null && isInfinity(actual.Value) ? Outcome.Success : Outcome.Failure;
-			return this;
-		}
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-			=> stringBuilder.Append(Grammars.Verb(ExpectIsInfinite, ExpectAreInfinite));
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-			=> stringBuilder.Append(Grammars.Verb(ExpectIsNotInfinite, ExpectAreNotInfinite));
-	}
+		=> Satisfies(subject, traits.IsInfinity, InfiniteTexts, negated);
 #endif
 }
