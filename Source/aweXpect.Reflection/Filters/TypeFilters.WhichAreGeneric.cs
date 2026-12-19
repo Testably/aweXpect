@@ -97,10 +97,13 @@ public static partial class TypeFilters
 				type =>
 				{
 					Type[] arguments = type.GetGenericArguments();
+					Type[]? parameters = type.IsConstructedGenericType
+						? type.GetGenericTypeDefinition().GetGenericArguments()
+						: null;
 					return arguments.AnyAsync(async (p, i) =>
 					{
 						return collectionIndexOptions.MatchesIndex(i, arguments.Length) == true &&
-						       await genericArgumentFilterOptions.Matches(p);
+						       await genericArgumentFilterOptions.Matches(p, parameters?[i].Name);
 					});
 				},
 				()
