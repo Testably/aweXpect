@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Attribute": {
     "commits": [
       {
-        "sha": "4300826c10a4d237dd90e48930ea402eec06aed4",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 13:02:23 2026 \u002B0100",
-        "message": "docs: collapse the benchmark methodology and drop the median summary (#2247)"
-      },
-      {
         "sha": "2ad6489b85b79a8a00577498cdb2fee06d33c531",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 14:23:39 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
         "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
+      },
+      {
+        "sha": "1498d7e878e122ddc335a580f23fd7de96626126",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
+        "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
       }
     ],
     "labels": [
-      "4300826c",
       "2ad6489b",
       "727c5520",
       "c7e470c5",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "d03cf4dd",
       "f803268c",
       "4b4452c4",
-      "8f628f1d"
+      "8f628f1d",
+      "1498d7e8"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          467.53906697493335,
           638.3073506673177,
           566.7161260445913,
           726.4256852956919,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           821.896593983968,
           533.1934622355869,
           751.7753355319684,
-          972.1998549143474
+          972.1998549143474,
+          843.8672089576721
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          369.0392594178518,
           568.7751359303792,
           639.0146774564471,
           737.6724923451742,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           670.9387121200562,
           501.2712854657854,
           818.305419240679,
-          738.9002402169364
+          738.9002402169364,
+          796.3420459747315
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "XmlString": {
     "commits": [
       {
-        "sha": "4300826c10a4d237dd90e48930ea402eec06aed4",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 13:02:23 2026 \u002B0100",
-        "message": "docs: collapse the benchmark methodology and drop the median summary (#2247)"
-      },
-      {
         "sha": "2ad6489b85b79a8a00577498cdb2fee06d33c531",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 14:23:39 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
         "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
+      },
+      {
+        "sha": "1498d7e878e122ddc335a580f23fd7de96626126",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
+        "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
       }
     ],
     "labels": [
-      "4300826c",
       "2ad6489b",
       "727c5520",
       "c7e470c5",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "d03cf4dd",
       "f803268c",
       "4b4452c4",
-      "8f628f1d"
+      "8f628f1d",
+      "1498d7e8"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2421.369259425572,
           3386.37841796875,
           3452.2733863830567,
           4941.5945156642365,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           4594.2542408534455,
           3146.9934143066407,
           5149.434805297851,
-          4485.927861022949
+          4485.927861022949,
+          5560.244384256998
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1028,7 +1028,6 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
-          24178,
           24172,
           24179,
           24172,
@@ -1077,7 +1076,8 @@ window.BENCHMARK_DATA = {
           24179,
           24179,
           24179,
-          24178
+          24178,
+          24179
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          2765.0292478288925,
           4046.9874567304337,
           4107.478490702311,
           5783.849887084961,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           5167.978255716959,
           3762.5367505391437,
           5931.256693158831,
-          5222.95061656407
+          5222.95061656407,
+          6357.668533325195
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "ElementMatches": {
     "commits": [
       {
-        "sha": "4300826c10a4d237dd90e48930ea402eec06aed4",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 13:02:23 2026 \u002B0100",
-        "message": "docs: collapse the benchmark methodology and drop the median summary (#2247)"
-      },
-      {
         "sha": "2ad6489b85b79a8a00577498cdb2fee06d33c531",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 14:23:39 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
         "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
+      },
+      {
+        "sha": "1498d7e878e122ddc335a580f23fd7de96626126",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
+        "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
       }
     ],
     "labels": [
-      "4300826c",
       "2ad6489b",
       "727c5520",
       "c7e470c5",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "d03cf4dd",
       "f803268c",
       "4b4452c4",
-      "8f628f1d"
+      "8f628f1d",
+      "1498d7e8"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1376.6617533365886,
           1988.0905772617884,
           1878.601703898112,
           2478.8428448268346,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           2312.655450820923,
           1714.2685035978045,
           2804.408349355062,
-          2586.6837098257884
+          2586.6837098257884,
+          3091.2651504516602
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1643,7 +1643,6 @@ window.BENCHMARK_DATA = {
           12654,
           12654,
           12654,
-          12654,
           12728,
           12728,
           12654,
@@ -1685,6 +1684,7 @@ window.BENCHMARK_DATA = {
           12728,
           12654,
           12728,
+          12654,
           12654
         ],
         "borderColor": "#63A2AC",
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1923.7551305135091,
           2692.6176315307616,
           2556.932213374547,
           3704.128941599528,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           3263.168436940511,
           2356.796944754464,
           3740.708128792899,
-          3529.56470896403
+          3529.56470896403,
+          4036.8089263916017
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1826,12 +1826,6 @@ window.BENCHMARK_DATA = {
   "ElementOrder": {
     "commits": [
       {
-        "sha": "4300826c10a4d237dd90e48930ea402eec06aed4",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 13:02:23 2026 \u002B0100",
-        "message": "docs: collapse the benchmark methodology and drop the median summary (#2247)"
-      },
-      {
         "sha": "2ad6489b85b79a8a00577498cdb2fee06d33c531",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 14:23:39 2026 \u002B0100",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
         "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
+      },
+      {
+        "sha": "1498d7e878e122ddc335a580f23fd7de96626126",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
+        "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
       }
     ],
     "labels": [
-      "4300826c",
       "2ad6489b",
       "727c5520",
       "c7e470c5",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "d03cf4dd",
       "f803268c",
       "4b4452c4",
-      "8f628f1d"
+      "8f628f1d",
+      "1498d7e8"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          7206.849414280483,
           10282.91986670861,
           10160.08616739909,
           13682.556692940849,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           11702.579353841145,
           9684.088040161132,
           13783.844510759625,
-          13654.683302815754
+          13654.683302815754,
+          14608.725398472377
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2251,7 +2251,6 @@ window.BENCHMARK_DATA = {
           25367,
           25367,
           25367,
-          25367,
           25440,
           25440,
           25367,
@@ -2293,6 +2292,7 @@ window.BENCHMARK_DATA = {
           25440,
           25367,
           25440,
+          25367,
           25367
         ],
         "borderColor": "#63A2AC",
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          167338.28160807292,
           244411.30546875,
           216474.30649414062,
           280294.34337439906,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           285923.83697916666,
           193814.1567195012,
           287850.83984375,
-          364658.26806640625
+          364658.26806640625,
+          333211.1113630022
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          544335,
           546620,
           546549,
           546550,
@@ -2418,7 +2417,8 @@ window.BENCHMARK_DATA = {
           546621,
           546549,
           546550,
-          546639
+          546639,
+          546602
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
