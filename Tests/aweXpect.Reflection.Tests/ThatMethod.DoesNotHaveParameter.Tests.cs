@@ -1,4 +1,5 @@
 ﻿using System.Reflection;
+using aweXpect.Reflection.Tests.TestHelpers;
 
 namespace aweXpect.Reflection.Tests;
 
@@ -55,6 +56,28 @@ public sealed partial class ThatMethod
 					             does not have parameter of type int at index 1 from end,
 					             but it did
 					             """);
+			}
+
+			[Test]
+			public async Task ByName_AsCaseFoldedWithContext_WhenParameterNameMatches_ShouldListContext()
+			{
+				MethodInfo subject = typeof(TestClass).GetMethod(nameof(TestClass.MethodWithParameters))!;
+
+				async Task Act()
+				{
+					await That(subject).DoesNotHaveParameter("VALUE").AsCaseFoldedWithContext();
+				}
+
+				await That(Act).Throws<FailException>()
+					.WithMessage("""
+					             Expected that subject
+					             does not have parameter with name "VALUE",
+					             but it did
+
+					             Case folding:
+					             invariant culture
+					             """)
+					.Because("the match type of the name comparison is evaluated per assertion and explains the failure");
 			}
 
 			[Test]

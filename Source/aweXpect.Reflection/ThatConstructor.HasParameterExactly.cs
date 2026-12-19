@@ -44,22 +44,23 @@ public static partial class ThatConstructor
 		this IThat<ConstructorInfo?> subject, string expected)
 	{
 		Type parameterType = typeof(TParameter);
-		OptionsHolder<StringEqualityOptions> stringEqualityOptions = new(StringEqualityOptions.Default);
+		ParameterNameMatch nameMatch = new(expected, nameof(expected));
 		OptionsHolder<CollectionIndexOptions> collectionIndexOptions = new(CollectionIndexOptions.Default);
 		OptionsHolder<ParameterFilterOptions> parameterFilterOptions =
 			new(new ParameterFilterOptions(p => p.GetUnderlyingType().IsOrInheritsFrom(parameterType, true)));
-		parameterFilterOptions.Value = parameterFilterOptions.Value.WithPredicate(p => stringEqualityOptions.Value.AreConsideredEqual(p.Name, expected, nameof(expected)));
+		parameterFilterOptions.Value = parameterFilterOptions.Value.WithPredicate(p => nameMatch.Matches(p));
 		return new NamedParameterCollectionResult<ConstructorInfo, ConstructorInfo?, TParameter>(subject.Get().ExpectationBuilder
-				.AddConstraint((ParameterType: parameterType, Expected: expected, CollectionIndexOptions: collectionIndexOptions, ParameterFilterOptions: parameterFilterOptions),
+				.AddConstraint((ParameterType: parameterType, Expected: expected, CollectionIndexOptions: collectionIndexOptions, ParameterFilterOptions: parameterFilterOptions, NameMatch: nameMatch),
 					static (s, it, grammars)
 					=> new HasParameterConstraint(it, grammars, s.ParameterType, s.Expected,
 						s.CollectionIndexOptions,
 						s.ParameterFilterOptions,
-						true)),
+						true,
+						nameMatch: s.NameMatch)),
 			subject,
 			collectionIndexOptions,
 			parameterFilterOptions,
-			stringEqualityOptions);
+			nameMatch.Options);
 	}
 
 	/// <summary>
@@ -93,21 +94,22 @@ public static partial class ThatConstructor
 	public static NamedParameterCollectionResult<ConstructorInfo, ConstructorInfo?, object?> HasParameterExactly(
 		this IThat<ConstructorInfo?> subject, Type parameterType, string expected)
 	{
-		OptionsHolder<StringEqualityOptions> stringEqualityOptions = new(StringEqualityOptions.Default);
+		ParameterNameMatch nameMatch = new(expected, nameof(expected));
 		OptionsHolder<CollectionIndexOptions> collectionIndexOptions = new(CollectionIndexOptions.Default);
 		OptionsHolder<ParameterFilterOptions> parameterFilterOptions =
 			new(new ParameterFilterOptions(p => p.GetUnderlyingType().IsOrInheritsFrom(parameterType, true)));
-		parameterFilterOptions.Value = parameterFilterOptions.Value.WithPredicate(p => stringEqualityOptions.Value.AreConsideredEqual(p.Name, expected, nameof(expected)));
+		parameterFilterOptions.Value = parameterFilterOptions.Value.WithPredicate(p => nameMatch.Matches(p));
 		return new NamedParameterCollectionResult<ConstructorInfo, ConstructorInfo?, object?>(subject.Get().ExpectationBuilder
-				.AddConstraint((ParameterType: parameterType, Expected: expected, CollectionIndexOptions: collectionIndexOptions, ParameterFilterOptions: parameterFilterOptions),
+				.AddConstraint((ParameterType: parameterType, Expected: expected, CollectionIndexOptions: collectionIndexOptions, ParameterFilterOptions: parameterFilterOptions, NameMatch: nameMatch),
 					static (s, it, grammars)
 					=> new HasParameterConstraint(it, grammars, s.ParameterType, s.Expected,
 						s.CollectionIndexOptions,
 						s.ParameterFilterOptions,
-						true)),
+						true,
+						nameMatch: s.NameMatch)),
 			subject,
 			collectionIndexOptions,
 			parameterFilterOptions,
-			stringEqualityOptions);
+			nameMatch.Options);
 	}
 }

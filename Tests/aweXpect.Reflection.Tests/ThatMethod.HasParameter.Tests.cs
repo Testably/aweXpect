@@ -698,6 +698,28 @@ public sealed partial class ThatMethod
 			}
 
 			[Test]
+			public async Task WithMatchTypeContext_WhenParameterDoesNotExist_ShouldListContext()
+			{
+				MethodInfo methodInfo = typeof(TestClass).GetMethod(nameof(TestClass.MethodWithString))!;
+
+				async Task Act()
+				{
+					await That(methodInfo).HasParameter("VALUE").AsCaseFoldedWithContext();
+				}
+
+				await That(Act).Throws<FailException>()
+					.WithMessage("""
+					             Expected that methodInfo
+					             has parameter with name "VALUE",
+					             but it did not
+
+					             Case folding:
+					             invariant culture
+					             """)
+					.Because("the match type of the name comparison is evaluated per assertion and explains the failure, like for a collection of methods");
+			}
+
+			[Test]
 			public async Task WithoutDefaultValue_WhenParameterHasDefault_ShouldFail()
 			{
 				MethodInfo methodInfo = typeof(TestClass).GetMethod(nameof(TestClass.MethodWithDefaults))!;
