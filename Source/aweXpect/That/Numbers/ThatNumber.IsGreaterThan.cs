@@ -1,11 +1,9 @@
 ﻿using aweXpect.Core;
-using aweXpect.Core.Constraints;
-using aweXpect.Core.Extending;
-using aweXpect.Helpers;
 using aweXpect.Options;
 using aweXpect.Results;
 #if !NET8_0_OR_GREATER
 using System;
+using aweXpect.Helpers;
 using aweXpect.SourceGenerators;
 #endif
 
@@ -23,16 +21,8 @@ public static partial class ThatNumber
 	public static NumberToleranceResult<TNumber, IThat<TNumber>> IsGreaterThan<TNumber>(
 		this IThat<TNumber> subject, TNumber? expected)
 		where TNumber : struct, INumber<TNumber>
-	{
-		expected.ThrowIfNaN("expected value");
-		return new NumberToleranceResult<TNumber, IThat<TNumber>>(
-			subject.Get().ExpectationBuilder.AddConstraint(expected,
-				static (expected, it, grammars) =>
-					new IsGreaterThanConstraint<TNumber>(it, grammars, expected),
-				out IsGreaterThanConstraint<TNumber> constraint),
-			subject,
-			constraint);
-	}
+		=> Compare(subject, expected, new NumberTolerance<TNumber>(CalculateDifference), Comparison.GreaterThan,
+			false);
 
 	/// <summary>
 	///     Verifies that the subject is greater than the <paramref name="expected" /> value.
@@ -44,16 +34,8 @@ public static partial class ThatNumber
 	public static NumberToleranceResult<TNumber, IThat<TNumber?>> IsGreaterThan<TNumber>(
 		this IThat<TNumber?> subject, TNumber? expected)
 		where TNumber : struct, INumber<TNumber>
-	{
-		expected.ThrowIfNaN("expected value");
-		return new NumberToleranceResult<TNumber, IThat<TNumber?>>(
-			subject.Get().ExpectationBuilder.AddConstraint(expected,
-				static (expected, it, grammars) =>
-					new NullableIsGreaterThanConstraint<TNumber>(it, grammars, expected),
-				out NullableIsGreaterThanConstraint<TNumber> constraint),
-			subject,
-			constraint);
-	}
+		=> Compare(subject, expected, new NumberTolerance<TNumber>(CalculateDifference), Comparison.GreaterThan,
+			false);
 
 	/// <summary>
 	///     Verifies that the subject is not greater than the <paramref name="unexpected" /> value.
@@ -67,16 +49,8 @@ public static partial class ThatNumber
 	public static NumberToleranceResult<TNumber, IThat<TNumber>> IsNotGreaterThan<TNumber>(
 		this IThat<TNumber> subject, TNumber? unexpected)
 		where TNumber : struct, INumber<TNumber>
-	{
-		unexpected.ThrowIfNaN("unexpected value");
-		return new NumberToleranceResult<TNumber, IThat<TNumber>>(
-			subject.Get().ExpectationBuilder.AddConstraint(unexpected,
-				static (unexpected, it, grammars) =>
-					new IsGreaterThanConstraint<TNumber>(it, grammars, unexpected).Invert(),
-				out IsGreaterThanConstraint<TNumber> constraint),
-			subject,
-			constraint);
-	}
+		=> Compare(subject, unexpected, new NumberTolerance<TNumber>(CalculateDifference), Comparison.GreaterThan,
+			true);
 
 	/// <summary>
 	///     Verifies that the subject is not greater than the <paramref name="unexpected" /> value.
@@ -91,123 +65,8 @@ public static partial class ThatNumber
 	public static NumberToleranceResult<TNumber, IThat<TNumber?>> IsNotGreaterThan<TNumber>(
 		this IThat<TNumber?> subject, TNumber? unexpected)
 		where TNumber : struct, INumber<TNumber>
-	{
-		unexpected.ThrowIfNaN("unexpected value");
-		return new NumberToleranceResult<TNumber, IThat<TNumber?>>(
-			subject.Get().ExpectationBuilder.AddConstraint(unexpected,
-				static (unexpected, it, grammars) =>
-					new NullableIsGreaterThanConstraint<TNumber>(it, grammars, unexpected)
-						.Invert(),
-				out NullableIsGreaterThanConstraint<TNumber> constraint),
-			subject,
-			constraint);
-	}
-
-	private sealed class IsGreaterThanConstraint<TNumber>(
-		string it,
-		ExpectationGrammars grammars,
-		TNumber? expected)
-		: OrderingConstraint<TNumber>(it, grammars, expected is null),
-			IValueConstraint<TNumber>,
-			IOptionsHolderSource<NumberTolerance<TNumber>>
-		where TNumber : struct, INumber<TNumber>
-	{
-		private OptionsHolder<NumberTolerance<TNumber>>? _optionsHolder;
-
-		private NumberTolerance<TNumber> CurrentOptions
-			=> _optionsHolder is null ? new NumberTolerance<TNumber>(CalculateDifference) : _optionsHolder.Value;
-
-		/// <inheritdoc cref="IOptionsHolderSource{TOptions}.Holder" />
-		OptionsHolder<NumberTolerance<TNumber>> IOptionsHolderSource<NumberTolerance<TNumber>>.Holder
-			=> _optionsHolder ??= new OptionsHolder<NumberTolerance<TNumber>>(new NumberTolerance<TNumber>(CalculateDifference));
-
-		public ConstraintResult IsMetBy(TNumber actual)
-		{
-			Actual = actual;
-			if (IsIncomparable)
-			{
-				Outcome = Outcome.FailureBothWays;
-				return this;
-			}
-
-			Outcome = CurrentOptions.IsGreaterThan(actual, expected) ? Outcome.Success : Outcome.Failure;
-			return this;
-		}
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is greater than ", "are greater than "));
-			Formatter.Format(stringBuilder, expected);
-			stringBuilder.Append(CurrentOptions);
-		}
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-			AppendDifference(stringBuilder, Actual, expected);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is not greater than ", "are not greater than "));
-			Formatter.Format(stringBuilder, expected);
-			stringBuilder.Append(CurrentOptions);
-		}
-	}
-
-	private sealed class NullableIsGreaterThanConstraint<TNumber>(
-		string it,
-		ExpectationGrammars grammars,
-		TNumber? expected)
-		: OrderingConstraint<TNumber?>(it, grammars, expected is null),
-			IValueConstraint<TNumber?>,
-			IOptionsHolderSource<NumberTolerance<TNumber>>
-		where TNumber : struct, INumber<TNumber>
-	{
-		private OptionsHolder<NumberTolerance<TNumber>>? _optionsHolder;
-
-		private NumberTolerance<TNumber> CurrentOptions
-			=> _optionsHolder is null ? new NumberTolerance<TNumber>(CalculateDifference) : _optionsHolder.Value;
-
-		/// <inheritdoc cref="IOptionsHolderSource{TOptions}.Holder" />
-		OptionsHolder<NumberTolerance<TNumber>> IOptionsHolderSource<NumberTolerance<TNumber>>.Holder
-			=> _optionsHolder ??= new OptionsHolder<NumberTolerance<TNumber>>(new NumberTolerance<TNumber>(CalculateDifference));
-
-		public ConstraintResult IsMetBy(TNumber? actual)
-		{
-			Actual = actual;
-			if (IsIncomparable)
-			{
-				Outcome = Outcome.FailureBothWays;
-				return this;
-			}
-
-			Outcome = CurrentOptions.IsGreaterThan(actual, expected) ? Outcome.Success : Outcome.Failure;
-			return this;
-		}
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is greater than ", "are greater than "));
-			Formatter.Format(stringBuilder, expected);
-			stringBuilder.Append(CurrentOptions);
-		}
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-			AppendDifference(stringBuilder, Actual, expected);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is not greater than ", "are not greater than "));
-			Formatter.Format(stringBuilder, expected);
-			stringBuilder.Append(CurrentOptions);
-		}
-	}
+		=> Compare(subject, unexpected, new NumberTolerance<TNumber>(CalculateDifference), Comparison.GreaterThan,
+			true);
 #else
 	private const string IsGreaterThanSummary =
 		"Verifies that the subject is greater than the <paramref name=\"expected\" /> value.";
@@ -233,18 +92,7 @@ public static partial class ThatNumber
 		NumberTolerance<TNumber> initialOptions,
 		bool negated)
 		where TNumber : struct, IComparable<TNumber>
-	{
-		NumberTolerance<TNumber> options = initialOptions;
-		ThrowIfNaN(expected, negated);
-		return new NumberToleranceResult<TNumber, IThat<TNumber>>(
-			subject.Get().ExpectationBuilder.AddConstraint((Expected: expected, Options: options, Negated: negated),
-				static (state, it, grammars) =>
-					new IsGreaterThanConstraint<TNumber>(it, grammars, state.Expected, state.Options)
-						.InvertIf(state.Negated),
-				out IsGreaterThanConstraint<TNumber> constraint),
-			subject,
-			constraint);
-	}
+		=> Compare(subject, expected, initialOptions, Comparison.GreaterThan, negated);
 
 	[CreateExpectationFamily("Is{Not}GreaterThan", Factory = typeof(NumberToleranceFactory), GuaranteesNotNull = true,
 		Summary = IsGreaterThanSummary, NegatedSummary = IsNotGreaterThanSummary,
@@ -255,123 +103,6 @@ public static partial class ThatNumber
 		NumberTolerance<TNumber> initialOptions,
 		bool negated)
 		where TNumber : struct, IComparable<TNumber>
-	{
-		NumberTolerance<TNumber> options = initialOptions;
-		ThrowIfNaN(expected, negated);
-		return new NumberToleranceResult<TNumber, IThat<TNumber?>>(
-			subject.Get().ExpectationBuilder.AddConstraint((Expected: expected, Options: options, Negated: negated),
-				static (state, it, grammars) =>
-					new NullableIsGreaterThanConstraint<TNumber>(it, grammars, state.Expected, state.Options)
-						.InvertIf(state.Negated),
-				out NullableIsGreaterThanConstraint<TNumber> constraint),
-			subject,
-			constraint);
-	}
-
-	private sealed class IsGreaterThanConstraint<TNumber>(
-		string it,
-		ExpectationGrammars grammars,
-		TNumber? expected,
-		NumberTolerance<TNumber> options)
-		: OrderingConstraint<TNumber>(it, grammars, expected is null),
-			IValueConstraint<TNumber>,
-			IOptionsHolderSource<NumberTolerance<TNumber>>
-		where TNumber : struct, IComparable<TNumber>
-	{
-		private OptionsHolder<NumberTolerance<TNumber>>? _optionsHolder;
-
-		private NumberTolerance<TNumber> CurrentOptions => _optionsHolder is null ? options : _optionsHolder.Value;
-
-		/// <inheritdoc cref="IOptionsHolderSource{TOptions}.Holder" />
-		OptionsHolder<NumberTolerance<TNumber>> IOptionsHolderSource<NumberTolerance<TNumber>>.Holder
-			=> _optionsHolder ??= new OptionsHolder<NumberTolerance<TNumber>>(options);
-
-		public ConstraintResult IsMetBy(TNumber actual)
-		{
-			Actual = actual;
-			if (IsIncomparable)
-			{
-				Outcome = Outcome.FailureBothWays;
-				return this;
-			}
-
-			Outcome = CurrentOptions.IsGreaterThan(actual, expected) ? Outcome.Success : Outcome.Failure;
-			return this;
-		}
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is greater than ", "are greater than "));
-			Formatter.Format(stringBuilder, expected);
-			stringBuilder.Append(CurrentOptions);
-		}
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-			AppendDifference(stringBuilder, Actual, expected, CurrentOptions);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is not greater than ", "are not greater than "));
-			Formatter.Format(stringBuilder, expected);
-			stringBuilder.Append(CurrentOptions);
-		}
-	}
-
-	private sealed class NullableIsGreaterThanConstraint<TNumber>(
-		string it,
-		ExpectationGrammars grammars,
-		TNumber? expected,
-		NumberTolerance<TNumber> options)
-		: OrderingConstraint<TNumber?>(it, grammars, expected is null),
-			IValueConstraint<TNumber?>,
-			IOptionsHolderSource<NumberTolerance<TNumber>>
-		where TNumber : struct, IComparable<TNumber>
-	{
-		private OptionsHolder<NumberTolerance<TNumber>>? _optionsHolder;
-
-		private NumberTolerance<TNumber> CurrentOptions => _optionsHolder is null ? options : _optionsHolder.Value;
-
-		/// <inheritdoc cref="IOptionsHolderSource{TOptions}.Holder" />
-		OptionsHolder<NumberTolerance<TNumber>> IOptionsHolderSource<NumberTolerance<TNumber>>.Holder
-			=> _optionsHolder ??= new OptionsHolder<NumberTolerance<TNumber>>(options);
-
-		public ConstraintResult IsMetBy(TNumber? actual)
-		{
-			Actual = actual;
-			if (IsIncomparable)
-			{
-				Outcome = Outcome.FailureBothWays;
-				return this;
-			}
-
-			Outcome = CurrentOptions.IsGreaterThan(actual, expected) ? Outcome.Success : Outcome.Failure;
-			return this;
-		}
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is greater than ", "are greater than "));
-			Formatter.Format(stringBuilder, expected);
-			stringBuilder.Append(CurrentOptions);
-		}
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-			AppendDifference(stringBuilder, Actual, expected, CurrentOptions);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is not greater than ", "are not greater than "));
-			Formatter.Format(stringBuilder, expected);
-			stringBuilder.Append(CurrentOptions);
-		}
-	}
+		=> Compare(subject, expected, initialOptions, Comparison.GreaterThan, negated);
 #endif
 }
