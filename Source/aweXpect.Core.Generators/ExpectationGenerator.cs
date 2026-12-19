@@ -936,22 +936,6 @@ public class ExpectationGenerator : IIncrementalGenerator
 		=> !items.Values[0].FailsOnNull &&
 		   (!subject.Type.IsValueType || subject.Type.OriginalDefinition.SpecialType == SpecialType.System_Nullable_T);
 
-	private static PredicateAttributes GetPredicateAttributes(IMethodSymbol method)
-	{
-		ImmutableArray<AttributeData> attributes = method.GetAttributes();
-		return new PredicateAttributes(
-			ToSource(attributes.FirstOrDefault(a => a.AttributeClass?.ToDisplayString() == "System.ObsoleteAttribute")),
-			ToSource(attributes.FirstOrDefault(a => IsCodeAnalysisAttribute(a, "RequiresUnreferencedCodeAttribute"))),
-			ToSource(attributes.FirstOrDefault(a => IsCodeAnalysisAttribute(a, "RequiresDynamicCodeAttribute"))));
-	}
-
-	private static string? ToSource(AttributeData? attribute)
-		=> attribute?.AttributeClass is { } attributeClass
-			? $"[global::{attributeClass.ToDisplayString()}({string.Join(", ", attribute.ConstructorArguments
-				.Select(argument => argument.ToCSharpString())
-				.Concat(attribute.NamedArguments.Select(argument => $"{argument.Key} = {argument.Value.ToCSharpString()}")))})]"
-			: null;
-
 	private static bool IsCodeAnalysisAttribute(AttributeData attribute, string name)
 		=> attribute.AttributeClass is { Name: var attributeName, ContainingNamespace: var ns, } &&
 		   attributeName == name &&
@@ -1094,5 +1078,21 @@ public class ExpectationGenerator : IIncrementalGenerator
 			   parameters.All(p => GetAccessibility(p.Type) == Accessibility.Public)
 				? "public"
 				: "internal";
+
+		private static PredicateAttributes GetPredicateAttributes(IMethodSymbol method)
+		{
+			ImmutableArray<AttributeData> attributes = method.GetAttributes();
+			return new PredicateAttributes(
+				ToSource(attributes.FirstOrDefault(a => a.AttributeClass?.ToDisplayString() == "System.ObsoleteAttribute")),
+				ToSource(attributes.FirstOrDefault(a => IsCodeAnalysisAttribute(a, "RequiresUnreferencedCodeAttribute"))),
+				ToSource(attributes.FirstOrDefault(a => IsCodeAnalysisAttribute(a, "RequiresDynamicCodeAttribute"))));
+		}
+
+		private static string? ToSource(AttributeData? attribute)
+			=> attribute?.AttributeClass is { } attributeClass
+				? $"[global::{attributeClass.ToDisplayString()}({string.Join(", ", attribute.ConstructorArguments
+					.Select(argument => argument.ToCSharpString())
+					.Concat(attribute.NamedArguments.Select(argument => $"{argument.Key} = {argument.Value.ToCSharpString()}")))})]"
+				: null;
 	}
 }
