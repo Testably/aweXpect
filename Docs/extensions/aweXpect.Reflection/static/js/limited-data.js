@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "TypeHasAttribute": {
     "commits": [
       {
-        "sha": "44f2de51a8a9a9e59205c2606cfeab66dfa574c5",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:01:03 2026 \u002B0100",
-        "message": "docs: show a single version badge in the README (#2243)"
-      },
-      {
         "sha": "3db030664d0e7a062c3e84db277d98abc4a3fd73",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 08:13:43 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
-      "44f2de51",
       "3db03066",
       "055703d4",
       "c9f9d7b3",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          411.0158950169881,
           582.6049766540527,
           778.2744434901646,
           557.8256750106812,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           524.3654359181722,
           584.0326654570443,
           654.3000841140747,
-          783.1665647370475
+          783.1665647370475,
+          567.525539334615
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          521.2452648707798,
           618.18845094045,
           814.6001623017447,
           549.2007471720377,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           661.9633873621623,
           614.8925291061402,
           691.6395795186361,
-          817.3723276683262
+          817.3723276683262,
+          608.7846443812052
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "TypeIsNotStatic": {
     "commits": [
       {
-        "sha": "44f2de51a8a9a9e59205c2606cfeab66dfa574c5",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:01:03 2026 \u002B0100",
-        "message": "docs: show a single version badge in the README (#2243)"
-      },
-      {
         "sha": "3db030664d0e7a062c3e84db277d98abc4a3fd73",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 08:13:43 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
-      "44f2de51",
       "3db03066",
       "055703d4",
       "c9f9d7b3",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          58.168544896443684,
           84.67608000437419,
           110.32922866344452,
           78.58869384867805,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           83.6760240976627,
           83.11776235898336,
           92.96001530488333,
-          111.322682706515
+          111.322682706515,
+          80.20414616266886
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          128.417256630384,
           185.17469364802042,
           256.6315572102865,
           155.89514209429424,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           166.4766105413437,
           217.5341029802958,
           183.74800738266535,
-          262.4340630531311
+          262.4340630531311,
+          166.49546817143758
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "TypesAreSealed": {
     "commits": [
       {
-        "sha": "44f2de51a8a9a9e59205c2606cfeab66dfa574c5",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:01:03 2026 \u002B0100",
-        "message": "docs: show a single version badge in the README (#2243)"
-      },
-      {
         "sha": "3db030664d0e7a062c3e84db277d98abc4a3fd73",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 08:13:43 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
-      "44f2de51",
       "3db03066",
       "055703d4",
       "c9f9d7b3",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          995.9249263176551,
           1138.1626993815105,
           1487.7353777204241,
           1038.7164287567139,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           1341.656281691331,
           1139.5788857777914,
           1274.5264673868814,
-          1557.3567714691162
+          1557.3567714691162,
+          1106.220397822062
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          888.0772321065267,
           1022.3263879503522,
           1372.1895190874736,
           972.89669411523,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           1121.489700158437,
           1028.261878077189,
           1131.0048445383707,
-          1376.2834641592842
+          1376.2834641592842,
+          1020.2258594512939
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1761,7 +1761,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          1953,
           1864,
           1864,
           1952,
@@ -1808,6 +1807,7 @@ window.BENCHMARK_DATA = {
           1864,
           1864,
           1953,
+          1864,
           1864,
           1864,
           1864
@@ -1825,12 +1825,6 @@ window.BENCHMARK_DATA = {
   },
   "MethodsAreAsync": {
     "commits": [
-      {
-        "sha": "44f2de51a8a9a9e59205c2606cfeab66dfa574c5",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:01:03 2026 \u002B0100",
-        "message": "docs: show a single version badge in the README (#2243)"
-      },
       {
         "sha": "3db030664d0e7a062c3e84db277d98abc4a3fd73",
         "author": "Valentin Breu\u00DF",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
-      "44f2de51",
       "3db03066",
       "055703d4",
       "c9f9d7b3",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1532.8788752922644,
           1698.0370689119611,
           2259.3742637634277,
           1649.7513519287108,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           2094.377281697591,
           1753.7224825450353,
           1942.1758829752605,
-          2252.3017232259112
+          2252.3017232259112,
+          1701.3117200215659
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          2294.05210849217,
           2632.019598388672,
           3514.12398147583,
           2467.584039815267,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           3004.913069407145,
           2696.8549357096354,
           2968.057573171762,
-          3481.8564286913193
+          3481.8564286913193,
+          2608.838507788522
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          3980,
           3977,
           3977,
           3977,
@@ -2416,6 +2415,7 @@ window.BENCHMARK_DATA = {
           3980,
           3980,
           3980,
+          3977,
           3977,
           3977,
           3977
@@ -2433,12 +2433,6 @@ window.BENCHMARK_DATA = {
   },
   "TypeNullability": {
     "commits": [
-      {
-        "sha": "44f2de51a8a9a9e59205c2606cfeab66dfa574c5",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:01:03 2026 \u002B0100",
-        "message": "docs: show a single version badge in the README (#2243)"
-      },
       {
         "sha": "3db030664d0e7a062c3e84db277d98abc4a3fd73",
         "author": "Valentin Breu\u00DF",
@@ -2732,10 +2726,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
-      "44f2de51",
       "3db03066",
       "055703d4",
       "c9f9d7b3",
@@ -2784,14 +2783,14 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          215.26145442894526,
           272.89529422613293,
           367.4448758193425,
           252.03960065841676,
@@ -2840,7 +2839,8 @@ window.BENCHMARK_DATA = {
           271.0633672396342,
           278.20635377443756,
           293.5223149152902,
-          362.5133964538574
+          362.5133964538574,
+          261.24629062016805
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2916,7 +2916,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1342.662471516927,
           1583.7494107655116,
           2058.7274044581823,
           1420.2243019104003,
@@ -2965,7 +2964,8 @@ window.BENCHMARK_DATA = {
           1664.7108305613199,
           1585.5376335144042,
           1648.1729090372721,
-          2050.544541495187
+          2050.544541495187,
+          1551.9099646250406
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3042,12 +3042,6 @@ window.BENCHMARK_DATA = {
   "TypesDoNotDependOn": {
     "commits": [
       {
-        "sha": "44f2de51a8a9a9e59205c2606cfeab66dfa574c5",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:01:03 2026 \u002B0100",
-        "message": "docs: show a single version badge in the README (#2243)"
-      },
-      {
         "sha": "3db030664d0e7a062c3e84db277d98abc4a3fd73",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 08:13:43 2026 \u002B0100",
@@ -3340,10 +3334,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:13:35 2026 \u002B0100",
         "message": "fix: forward [Obsolete], [RequiresUnreferencedCode] and [RequiresDynamicCode] to generated expectations (#2298)"
+      },
+      {
+        "sha": "ae38274b580ed3a53aab8e48ae122190aa8a1b2d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
+        "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
       }
     ],
     "labels": [
-      "44f2de51",
       "3db03066",
       "055703d4",
       "c9f9d7b3",
@@ -3392,14 +3391,14 @@ window.BENCHMARK_DATA = {
       "70d0c268",
       "11a7e4d2",
       "1945c0e5",
-      "e4c36fff"
+      "e4c36fff",
+      "ae38274b"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1531.1214680989583,
           1695.5673219045004,
           2215.3724733080185,
           1622.435470036098,
@@ -3448,7 +3447,8 @@ window.BENCHMARK_DATA = {
           2172.1997777498686,
           1707.7626647949219,
           1944.2849260965984,
-          2259.1771408081054
+          2259.1771408081054,
+          1660.6943655747634
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3461,7 +3461,7 @@ window.BENCHMARK_DATA = {
         "unit": "b",
         "data": [
           2752,
-          2752,
+          2760,
           2760,
           2760,
           2760,
@@ -3524,7 +3524,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          176183.31126185827,
           191592.01967075892,
           271710.0355794271,
           187917.28690011162,
@@ -3573,7 +3572,8 @@ window.BENCHMARK_DATA = {
           240476.68635441706,
           192340.39728655134,
           228371.47220052083,
-          262351.157296317
+          262351.157296317,
+          191522.80188802083
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3585,7 +3585,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          17576,
           17528,
           17658,
           17658,
@@ -3633,6 +3632,7 @@ window.BENCHMARK_DATA = {
           17577,
           17577,
           17831,
+          17528,
           17528,
           17528
         ],
