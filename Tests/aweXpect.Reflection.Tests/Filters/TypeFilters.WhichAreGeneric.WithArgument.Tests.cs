@@ -12,6 +12,18 @@ public sealed partial class TypeFilters
 			public sealed class GenericTests
 			{
 				[Test]
+				public async Task WhenClosedGenericTypeMatchesTheTypeArgument_ShouldBeIncluded()
+				{
+					Filtered.Types subject = In
+						.Types(typeof(MyGenericTestClass<int, ThatMethod.DerivedClass>))
+						.WhichAreGeneric()
+						.WithArgument<int>();
+
+					await That(subject).HasCount(1)
+						.Because("a closed generic type is matched against its type arguments like in That(type).IsGeneric().WithArgument<T>()");
+				}
+
+				[Test]
 				public async Task WhenIndexIsAlreadySpecified_ShouldThrowInvalidOperationException()
 				{
 					void Act()
@@ -244,6 +256,18 @@ public sealed partial class TypeFilters
 				}
 
 				[Test]
+				public async Task WhenClosedGenericTypeMatchesTheTypeArgumentAndParameterName_ShouldBeIncluded()
+				{
+					Filtered.Types subject = In
+						.Types(typeof(MyGenericTestClass<int, ThatMethod.DerivedClass>))
+						.WhichAreGeneric()
+						.WithArgument<int>("T1");
+
+					await That(subject).HasCount(1)
+						.Because("a closed generic type is matched against its type arguments and the parameter names of its definition like in That(type).IsGeneric().WithArgument<T>(name)");
+				}
+
+				[Test]
 				public async Task WhenNoTypeMatchesTheType_ShouldBeEmpty()
 				{
 					Filtered.Types subject = In
@@ -445,6 +469,18 @@ public sealed partial class TypeFilters
 					await That(atIndex1.GetDescription()).Contains("with argument name starting with \"T\" at index 1 in");
 					await That(fromEnd1).HasCount(1);
 					await That(fromEnd1.GetDescription()).Contains("with argument name starting with \"T\" at index 1 from end in");
+				}
+
+				[Test]
+				public async Task WhenClosedGenericTypeMatchesTheParameterName_ShouldBeIncluded()
+				{
+					Filtered.Types subject = In
+						.Types(typeof(MyGenericTestClass<int, ThatMethod.DerivedClass>))
+						.WhichAreGeneric()
+						.WithArgument("T2");
+
+					await That(subject).HasCount(1)
+						.Because("a closed generic type is matched against the parameter names of its definition like in That(type).IsGeneric().WithArgument(name)");
 				}
 
 				[Test]
