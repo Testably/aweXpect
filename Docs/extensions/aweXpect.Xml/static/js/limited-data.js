@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Attribute": {
     "commits": [
       {
-        "sha": "3db030664d0e7a062c3e84db277d98abc4a3fd73",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:13:43 2026 \u002B0100",
-        "message": "docs: give aweXpect.Core and the Snapshots add-ons their own package README (#2244)"
-      },
-      {
         "sha": "055703d4ec438657490065a7b31b2e269d23f0ba",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 08:21:28 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
         "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
+      },
+      {
+        "sha": "d03cf4ddaaf0e75f180c1ed201a928b5a60e8e0d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
+        "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
       }
     ],
     "labels": [
-      "3db03066",
       "055703d4",
       "c9f9d7b3",
       "8fdcab14",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "11a7e4d2",
       "1945c0e5",
       "e4c36fff",
-      "ae38274b"
+      "ae38274b",
+      "d03cf4dd"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          928.203790297875,
           633.8864799817403,
           750.9823728970119,
           759.7740166187286,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           749.9906283158523,
           551.0390098571777,
           739.3017556850726,
-          432.1658658981323
+          432.1658658981323,
+          821.896593983968
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          682.2438536961873,
           538.4036912236895,
           624.5452000935873,
           826.5953498567853,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           819.2223410924275,
           537.4431524276733,
           825.2525577545166,
-          320.725497229894
+          320.725497229894,
+          670.9387121200562
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "XmlString": {
     "commits": [
       {
-        "sha": "3db030664d0e7a062c3e84db277d98abc4a3fd73",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:13:43 2026 \u002B0100",
-        "message": "docs: give aweXpect.Core and the Snapshots add-ons their own package README (#2244)"
-      },
-      {
         "sha": "055703d4ec438657490065a7b31b2e269d23f0ba",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 08:21:28 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
         "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
+      },
+      {
+        "sha": "d03cf4ddaaf0e75f180c1ed201a928b5a60e8e0d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
+        "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
       }
     ],
     "labels": [
-      "3db03066",
       "055703d4",
       "c9f9d7b3",
       "8fdcab14",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "11a7e4d2",
       "1945c0e5",
       "e4c36fff",
-      "ae38274b"
+      "ae38274b",
+      "d03cf4dd"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          4456.637746429444,
           3240.6863000052317,
           3816.741600581578,
           5059.452820841471,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           5091.83118387858,
           3848.423765563965,
           5232.806237357004,
-          2168.229995218913
+          2168.229995218913,
+          4594.2542408534455
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1029,7 +1029,6 @@ window.BENCHMARK_DATA = {
         "unit": "b",
         "data": [
           24178,
-          24178,
           24179,
           24172,
           24178,
@@ -1077,7 +1076,8 @@ window.BENCHMARK_DATA = {
           24172,
           24179,
           24179,
-          24178
+          24178,
+          24179
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          5199.623377873348,
           3769.455213001796,
           4482.773561604818,
           5951.589480082194,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           5960.79625429426,
           4829.627887471517,
           6190.775849914551,
-          2505.9186950683593
+          2505.9186950683593,
+          5167.978255716959
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "ElementMatches": {
     "commits": [
       {
-        "sha": "3db030664d0e7a062c3e84db277d98abc4a3fd73",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:13:43 2026 \u002B0100",
-        "message": "docs: give aweXpect.Core and the Snapshots add-ons their own package README (#2244)"
-      },
-      {
         "sha": "055703d4ec438657490065a7b31b2e269d23f0ba",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 08:21:28 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
         "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
+      },
+      {
+        "sha": "d03cf4ddaaf0e75f180c1ed201a928b5a60e8e0d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
+        "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
       }
     ],
     "labels": [
-      "3db03066",
       "055703d4",
       "c9f9d7b3",
       "8fdcab14",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "11a7e4d2",
       "1945c0e5",
       "e4c36fff",
-      "ae38274b"
+      "ae38274b",
+      "d03cf4dd"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2587.8544573102677,
           1860.0127792358398,
           2027.1988156636555,
           2866.5415210723877,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           2857.0292485555015,
           1854.4405796868461,
           2874.8244631631032,
-          1227.1697522572108
+          1227.1697522572108,
+          2312.655450820923
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1647,7 +1647,6 @@ window.BENCHMARK_DATA = {
           12654,
           12654,
           12654,
-          12654,
           12728,
           12728,
           12654,
@@ -1685,7 +1684,8 @@ window.BENCHMARK_DATA = {
           12654,
           12654,
           12654,
-          12654
+          12654,
+          12728
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          3552.9059364318846,
           2622.4513268103965,
           2912.4821985880535,
           3845.4788513183594,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           3788.896615600586,
           2512.681914011637,
           3859.1484252929686,
-          1737.2331070218768
+          1737.2331070218768,
+          3263.168436940511
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1826,12 +1826,6 @@ window.BENCHMARK_DATA = {
   "ElementOrder": {
     "commits": [
       {
-        "sha": "3db030664d0e7a062c3e84db277d98abc4a3fd73",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 08:13:43 2026 \u002B0100",
-        "message": "docs: give aweXpect.Core and the Snapshots add-ons their own package README (#2244)"
-      },
-      {
         "sha": "055703d4ec438657490065a7b31b2e269d23f0ba",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 08:21:28 2026 \u002B0100",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 09:40:22 2026 \u002B0100",
         "message": "test: pin failure reporting of null values, thrown exceptions and re-evaluated subjects (#2299)"
+      },
+      {
+        "sha": "d03cf4ddaaf0e75f180c1ed201a928b5a60e8e0d",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
+        "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
       }
     ],
     "labels": [
-      "3db03066",
       "055703d4",
       "c9f9d7b3",
       "8fdcab14",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "11a7e4d2",
       "1945c0e5",
       "e4c36fff",
-      "ae38274b"
+      "ae38274b",
+      "d03cf4dd"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          14262.294637044271,
           9968.521857706706,
           10884.380028860909,
           14089.25101361956,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           14043.15941292899,
           10678.809506225585,
           13976.24228995187,
-          6660.995126996721
+          6660.995126996721,
+          11702.579353841145
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2255,7 +2255,6 @@ window.BENCHMARK_DATA = {
           25367,
           25367,
           25367,
-          25367,
           25440,
           25440,
           25367,
@@ -2293,7 +2292,8 @@ window.BENCHMARK_DATA = {
           25367,
           25367,
           25367,
-          25367
+          25367,
+          25440
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          371704.8115234375,
           239287.15946451822,
           222568.27013346355,
           290191.95133463544,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           287762.4452799479,
           221630.8138078962,
           286862.464054988,
-          150281.73694661458
+          150281.73694661458,
+          285923.83697916666
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          544335,
           544335,
           544246,
           544246,
@@ -2418,7 +2417,8 @@ window.BENCHMARK_DATA = {
           546550,
           546549,
           546550,
-          546629
+          546629,
+          546621
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
