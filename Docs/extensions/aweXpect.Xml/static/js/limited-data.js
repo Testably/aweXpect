@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Attribute": {
     "commits": [
       {
-        "sha": "8fdcab14918e5262cdc3d363626bd47df0676d8f",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 09:59:07 2026 \u002B0100",
-        "message": "feat: add predicate overloads to the negated attribute expectations and filters (#2245)"
-      },
-      {
         "sha": "4300826c10a4d237dd90e48930ea402eec06aed4",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 13:02:23 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
         "message": "fix: reset the parsed document when re-validating XML (#2301)"
+      },
+      {
+        "sha": "8f628f1da8d15fe742341d6313b46d1c6b7bacd6",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
+        "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
       }
     ],
     "labels": [
-      "8fdcab14",
       "4300826c",
       "2ad6489b",
       "727c5520",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "ae38274b",
       "d03cf4dd",
       "f803268c",
-      "4b4452c4"
+      "4b4452c4",
+      "8f628f1d"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          759.7740166187286,
           467.53906697493335,
           638.3073506673177,
           566.7161260445913,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           432.1658658981323,
           821.896593983968,
           533.1934622355869,
-          751.7753355319684
+          751.7753355319684,
+          972.1998549143474
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          826.5953498567853,
           369.0392594178518,
           568.7751359303792,
           639.0146774564471,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           320.725497229894,
           670.9387121200562,
           501.2712854657854,
-          818.305419240679
+          818.305419240679,
+          738.9002402169364
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "XmlString": {
     "commits": [
       {
-        "sha": "8fdcab14918e5262cdc3d363626bd47df0676d8f",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 09:59:07 2026 \u002B0100",
-        "message": "feat: add predicate overloads to the negated attribute expectations and filters (#2245)"
-      },
-      {
         "sha": "4300826c10a4d237dd90e48930ea402eec06aed4",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 13:02:23 2026 \u002B0100",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
         "message": "fix: reset the parsed document when re-validating XML (#2301)"
+      },
+      {
+        "sha": "8f628f1da8d15fe742341d6313b46d1c6b7bacd6",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
+        "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
       }
     ],
     "labels": [
-      "8fdcab14",
       "4300826c",
       "2ad6489b",
       "727c5520",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "ae38274b",
       "d03cf4dd",
       "f803268c",
-      "4b4452c4"
+      "4b4452c4",
+      "8f628f1d"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          5059.452820841471,
           2421.369259425572,
           3386.37841796875,
           3452.2733863830567,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           2168.229995218913,
           4594.2542408534455,
           3146.9934143066407,
-          5149.434805297851
+          5149.434805297851,
+          4485.927861022949
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1028,7 +1028,6 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
-          24172,
           24178,
           24172,
           24179,
@@ -1077,7 +1076,8 @@ window.BENCHMARK_DATA = {
           24178,
           24179,
           24179,
-          24179
+          24179,
+          24178
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          5951.589480082194,
           2765.0292478288925,
           4046.9874567304337,
           4107.478490702311,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           2505.9186950683593,
           5167.978255716959,
           3762.5367505391437,
-          5931.256693158831
+          5931.256693158831,
+          5222.95061656407
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "ElementMatches": {
     "commits": [
       {
-        "sha": "8fdcab14918e5262cdc3d363626bd47df0676d8f",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 09:59:07 2026 \u002B0100",
-        "message": "feat: add predicate overloads to the negated attribute expectations and filters (#2245)"
-      },
-      {
         "sha": "4300826c10a4d237dd90e48930ea402eec06aed4",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 13:02:23 2026 \u002B0100",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
         "message": "fix: reset the parsed document when re-validating XML (#2301)"
+      },
+      {
+        "sha": "8f628f1da8d15fe742341d6313b46d1c6b7bacd6",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
+        "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
       }
     ],
     "labels": [
-      "8fdcab14",
       "4300826c",
       "2ad6489b",
       "727c5520",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "ae38274b",
       "d03cf4dd",
       "f803268c",
-      "4b4452c4"
+      "4b4452c4",
+      "8f628f1d"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2866.5415210723877,
           1376.6617533365886,
           1988.0905772617884,
           1878.601703898112,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           1227.1697522572108,
           2312.655450820923,
           1714.2685035978045,
-          2804.408349355062
+          2804.408349355062,
+          2586.6837098257884
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1644,7 +1644,6 @@ window.BENCHMARK_DATA = {
           12654,
           12654,
           12654,
-          12654,
           12728,
           12728,
           12654,
@@ -1685,7 +1684,8 @@ window.BENCHMARK_DATA = {
           12654,
           12728,
           12654,
-          12728
+          12728,
+          12654
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          3845.4788513183594,
           1923.7551305135091,
           2692.6176315307616,
           2556.932213374547,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           1737.2331070218768,
           3263.168436940511,
           2356.796944754464,
-          3740.708128792899
+          3740.708128792899,
+          3529.56470896403
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1826,12 +1826,6 @@ window.BENCHMARK_DATA = {
   "ElementOrder": {
     "commits": [
       {
-        "sha": "8fdcab14918e5262cdc3d363626bd47df0676d8f",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 09:59:07 2026 \u002B0100",
-        "message": "feat: add predicate overloads to the negated attribute expectations and filters (#2245)"
-      },
-      {
         "sha": "4300826c10a4d237dd90e48930ea402eec06aed4",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 13:02:23 2026 \u002B0100",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
         "message": "fix: reset the parsed document when re-validating XML (#2301)"
+      },
+      {
+        "sha": "8f628f1da8d15fe742341d6313b46d1c6b7bacd6",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
+        "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
       }
     ],
     "labels": [
-      "8fdcab14",
       "4300826c",
       "2ad6489b",
       "727c5520",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "ae38274b",
       "d03cf4dd",
       "f803268c",
-      "4b4452c4"
+      "4b4452c4",
+      "8f628f1d"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          14089.25101361956,
           7206.849414280483,
           10282.91986670861,
           10160.08616739909,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           6660.995126996721,
           11702.579353841145,
           9684.088040161132,
-          13783.844510759625
+          13783.844510759625,
+          13654.683302815754
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2252,7 +2252,6 @@ window.BENCHMARK_DATA = {
           25367,
           25367,
           25367,
-          25367,
           25440,
           25440,
           25367,
@@ -2293,7 +2292,8 @@ window.BENCHMARK_DATA = {
           25367,
           25440,
           25367,
-          25440
+          25440,
+          25367
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          290191.95133463544,
           167338.28160807292,
           244411.30546875,
           216474.30649414062,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           150281.73694661458,
           285923.83697916666,
           193814.1567195012,
-          287850.83984375
+          287850.83984375,
+          364658.26806640625
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          544246,
           544335,
           546620,
           546549,
@@ -2418,7 +2417,8 @@ window.BENCHMARK_DATA = {
           546629,
           546621,
           546549,
-          546550
+          546550,
+          546639
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
