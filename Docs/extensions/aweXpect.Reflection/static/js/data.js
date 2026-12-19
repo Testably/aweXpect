@@ -1992,6 +1992,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
         "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
+      },
+      {
+        "sha": "1498d7e878e122ddc335a580f23fd7de96626126",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
+        "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
       }
     ],
     "labels": [
@@ -2326,7 +2332,8 @@ window.BENCHMARK_DATA = {
       "d03cf4dd",
       "f803268c",
       "4b4452c4",
-      "8f628f1d"
+      "8f628f1d",
+      "1498d7e8"
     ],
     "datasets": [
       {
@@ -2664,7 +2671,8 @@ window.BENCHMARK_DATA = {
           389.64030269214084,
           353.0083004951477,
           712.4638949121747,
-          477.07133327211653
+          477.07133327211653,
+          381.4408530871073
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2888,6 +2896,7 @@ window.BENCHMARK_DATA = {
           368,
           368,
           368,
+          544,
           544,
           544,
           544,
@@ -3353,7 +3362,8 @@ window.BENCHMARK_DATA = {
           501.65214913686117,
           485.8406025813176,
           849.2733896119254,
-          573.1677780151367
+          573.1677780151367,
+          485.01344563410834
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3365,6 +3375,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1248,
           1248,
           1248,
           1248,
@@ -5702,6 +5713,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
         "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
+      },
+      {
+        "sha": "1498d7e878e122ddc335a580f23fd7de96626126",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
+        "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
       }
     ],
     "labels": [
@@ -6036,7 +6053,8 @@ window.BENCHMARK_DATA = {
       "d03cf4dd",
       "f803268c",
       "4b4452c4",
-      "8f628f1d"
+      "8f628f1d",
+      "1498d7e8"
     ],
     "datasets": [
       {
@@ -6374,7 +6392,8 @@ window.BENCHMARK_DATA = {
           56.60086722459112,
           51.04496173773493,
           99.33199625015259,
-          66.76561251481374
+          66.76561251481374,
+          51.153421088059744
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6521,6 +6540,7 @@ window.BENCHMARK_DATA = {
           296,
           296,
           296,
+          168,
           168,
           168,
           168,
@@ -7063,7 +7083,8 @@ window.BENCHMARK_DATA = {
           123.95860028266907,
           119.11608226299286,
           214.59354044840887,
-          155.537939675649
+          155.537939675649,
+          113.81361138820648
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -7075,6 +7096,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1032,
           1032,
           1032,
           1032,
@@ -9412,6 +9434,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
         "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
+      },
+      {
+        "sha": "1498d7e878e122ddc335a580f23fd7de96626126",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
+        "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
       }
     ],
     "labels": [
@@ -9746,7 +9774,8 @@ window.BENCHMARK_DATA = {
       "d03cf4dd",
       "f803268c",
       "4b4452c4",
-      "8f628f1d"
+      "8f628f1d",
+      "1498d7e8"
     ],
     "datasets": [
       {
@@ -10084,7 +10113,8 @@ window.BENCHMARK_DATA = {
           944.4836021150861,
           914.8783536275228,
           1775.764860534668,
-          1125.3415808359782
+          1125.3415808359782,
+          888.5025729451861
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -10279,6 +10309,7 @@ window.BENCHMARK_DATA = {
           1808,
           1808,
           1808,
+          1856,
           1856,
           1856,
           1856,
@@ -10773,7 +10804,8 @@ window.BENCHMARK_DATA = {
           843.386545308431,
           808.8735158284505,
           1452.2992285410562,
-          1060.1312438964844
+          1060.1312438964844,
+          771.7326976776124
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -11116,7 +11148,8 @@ window.BENCHMARK_DATA = {
           1864,
           1953,
           1953,
-          1953
+          1953,
+          1864
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -13062,6 +13095,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
         "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
+      },
+      {
+        "sha": "1498d7e878e122ddc335a580f23fd7de96626126",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
+        "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
       }
     ],
     "labels": [
@@ -13386,7 +13425,8 @@ window.BENCHMARK_DATA = {
       "d03cf4dd",
       "f803268c",
       "4b4452c4",
-      "8f628f1d"
+      "8f628f1d",
+      "1498d7e8"
     ],
     "datasets": [
       {
@@ -13714,7 +13754,8 @@ window.BENCHMARK_DATA = {
           1390.9957060132708,
           1332.907747777303,
           2638.745821126302,
-          1678.2589005788168
+          1678.2589005788168,
+          1288.8216295975906
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -13899,6 +13940,7 @@ window.BENCHMARK_DATA = {
           3104,
           3104,
           3104,
+          3152,
           3152,
           3152,
           3152,
@@ -14383,7 +14425,8 @@ window.BENCHMARK_DATA = {
           2133.6574589655947,
           2078.197873335618,
           3888.985195704869,
-          2618.38756275177
+          2618.38756275177,
+          1989.2269385201591
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -14716,7 +14759,8 @@ window.BENCHMARK_DATA = {
           3980,
           3981,
           3980,
-          3980
+          3980,
+          3981
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -16662,6 +16706,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
         "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
+      },
+      {
+        "sha": "1498d7e878e122ddc335a580f23fd7de96626126",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
+        "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
       }
     ],
     "labels": [
@@ -16986,7 +17036,8 @@ window.BENCHMARK_DATA = {
       "d03cf4dd",
       "f803268c",
       "4b4452c4",
-      "8f628f1d"
+      "8f628f1d",
+      "1498d7e8"
     ],
     "datasets": [
       {
@@ -17314,7 +17365,8 @@ window.BENCHMARK_DATA = {
           196.75394913128443,
           172.60461917945318,
           347.07397346496583,
-          239.3404772122701
+          239.3404772122701,
+          182.09506074587503
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -17451,6 +17503,7 @@ window.BENCHMARK_DATA = {
           696,
           696,
           696,
+          568,
           568,
           568,
           568,
@@ -17983,7 +18036,8 @@ window.BENCHMARK_DATA = {
           1331.6421566009521,
           1182.5016613006592,
           2163.916928100586,
-          1587.647071456909
+          1587.647071456909,
+          1164.9574612208776
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -17995,6 +18049,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          3288,
           3288,
           3288,
           3288,
@@ -20262,6 +20317,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
         "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
+      },
+      {
+        "sha": "1498d7e878e122ddc335a580f23fd7de96626126",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
+        "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
       }
     ],
     "labels": [
@@ -20586,7 +20647,8 @@ window.BENCHMARK_DATA = {
       "d03cf4dd",
       "f803268c",
       "4b4452c4",
-      "8f628f1d"
+      "8f628f1d",
+      "1498d7e8"
     ],
     "datasets": [
       {
@@ -20914,7 +20976,8 @@ window.BENCHMARK_DATA = {
           1494.5626480919975,
           1370.7936436789375,
           2723.890190941947,
-          1771.6964907328288
+          1771.6964907328288,
+          1383.6678291956584
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -21195,6 +21258,7 @@ window.BENCHMARK_DATA = {
           2752,
           2752,
           2752,
+          2760,
           2760,
           2760,
           2760,
@@ -21583,7 +21647,8 @@ window.BENCHMARK_DATA = {
           164888.25799153646,
           170848.45068359375,
           298640.7409830729,
-          207593.96949869793
+          207593.96949869793,
+          155220.67067057293
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -21916,7 +21981,8 @@ window.BENCHMARK_DATA = {
           17574,
           17576,
           17719,
-          17577
+          17577,
+          17574
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
