@@ -2310,6 +2310,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
@@ -2697,7 +2703,8 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
@@ -3088,7 +3095,8 @@ window.BENCHMARK_DATA = {
           5362.122933607835,
           10505.142819213866,
           5309.004283905029,
-          7750.595572838416
+          7750.595572838416,
+          10697.556829833984
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3324,6 +3332,7 @@ window.BENCHMARK_DATA = {
           1984,
           1984,
           1984,
+          1968,
           1968,
           1968,
           1968,
@@ -3883,7 +3892,8 @@ window.BENCHMARK_DATA = {
           183599.31479116587,
           392878.49166666664,
           167228.77701822916,
-          245143.4619140625
+          245143.4619140625,
+          372299.67030552455
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4278,6 +4288,7 @@ window.BENCHMARK_DATA = {
           590288,
           590288,
           590290,
+          590287,
           590287,
           590287
         ],
@@ -4678,7 +4689,8 @@ window.BENCHMARK_DATA = {
           9882.683776855469,
           20091.053017171223,
           9316.328999445988,
-          14054.380178324382
+          14054.380178324382,
+          19330.291029866537
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -5070,6 +5082,7 @@ window.BENCHMARK_DATA = {
           15680,
           15680,
           15680,
+          15712,
           15712,
           15712,
           15712,
@@ -7356,6 +7369,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
@@ -7736,7 +7755,8 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
@@ -8120,7 +8140,8 @@ window.BENCHMARK_DATA = {
           106.71625566482544,
           235.39128599848067,
           114.82867518266042,
-          174.96766257286072
+          174.96766257286072,
+          233.51476287841797
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -8316,6 +8337,7 @@ window.BENCHMARK_DATA = {
           512,
           512,
           512,
+          384,
           384,
           384,
           384,
@@ -8901,7 +8923,8 @@ window.BENCHMARK_DATA = {
           254.85182242393495,
           493.820858446757,
           293.6749154159001,
-          422.95071345109204
+          422.95071345109204,
+          474.8600079218547
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -8913,6 +8936,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2008,
           2008,
           2008,
           2008,
@@ -9682,7 +9706,8 @@ window.BENCHMARK_DATA = {
           210.67415503355173,
           393.82960380826677,
           226.81998485785263,
-          310.55594554314246
+          310.55594554314246,
+          393.36731392996654
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -10067,6 +10092,7 @@ window.BENCHMARK_DATA = {
           1048,
           1048,
           1048,
+          1080,
           1080,
           1080,
           1080,
@@ -16973,6 +16999,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
@@ -18123,7 +18155,8 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
@@ -19277,7 +19310,8 @@ window.BENCHMARK_DATA = {
           52.550072169303895,
           103.69328951040903,
           54.02998835699899,
-          80.00759913921357
+          80.00759913921357,
+          107.56675700040964
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -20276,6 +20310,7 @@ window.BENCHMARK_DATA = {
           320,
           320,
           320,
+          272,
           272,
           272,
           272,
@@ -21598,7 +21633,8 @@ window.BENCHMARK_DATA = {
           126.01631081104279,
           255.49330132802328,
           133.92948748384202,
-          200.2023517926534
+          200.2023517926534,
+          242.88161655834742
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -21791,6 +21827,7 @@ window.BENCHMARK_DATA = {
           960,
           960,
           960,
+          1224,
           1224,
           1224,
           1224,
@@ -23200,7 +23237,8 @@ window.BENCHMARK_DATA = {
           125.14786699612935,
           248.33406483332317,
           138.17596497535706,
-          197.1582134280886
+          197.1582134280886,
+          235.7870307649885
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -23636,6 +23674,7 @@ window.BENCHMARK_DATA = {
           776,
           776,
           776,
+          808,
           808,
           808,
           808,
@@ -25964,6 +26003,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
@@ -26351,7 +26396,8 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
@@ -26742,7 +26788,8 @@ window.BENCHMARK_DATA = {
           104.03533606018338,
           214.47776741981505,
           113.47279003688267,
-          158.7006408850352
+          158.7006408850352,
+          215.07709321975707
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -26947,6 +26994,7 @@ window.BENCHMARK_DATA = {
           520,
           392,
           392,
+          344,
           344,
           344,
           344,
@@ -27537,7 +27585,8 @@ window.BENCHMARK_DATA = {
           258.8765550000327,
           531.2249413808187,
           276.91646869977313,
-          415.3366252694811
+          415.3366252694811,
+          496.5583695093791
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -27549,6 +27598,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2304,
           2304,
           2304,
           2304,
@@ -28332,7 +28382,8 @@ window.BENCHMARK_DATA = {
           175.00751813252768,
           352.742507648468,
           191.1082183122635,
-          253.494674716677
+          253.494674716677,
+          331.39940989812214
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -28724,6 +28775,7 @@ window.BENCHMARK_DATA = {
           912,
           912,
           912,
+          944,
           944,
           944,
           944,
@@ -35630,6 +35682,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
@@ -36780,7 +36838,8 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
@@ -37934,7 +37993,8 @@ window.BENCHMARK_DATA = {
           351.097931543986,
           686.3041991551717,
           386.08234748840334,
-          539.8619921366374
+          539.8619921366374,
+          677.8765443166097
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -38921,6 +38981,7 @@ window.BENCHMARK_DATA = {
           600,
           600,
           600,
+          632,
           632,
           632,
           632,
@@ -40255,7 +40316,8 @@ window.BENCHMARK_DATA = {
           686.5227246602376,
           1414.082491938273,
           692.5790970666068,
-          1126.6211559589092
+          1126.6211559589092,
+          1325.0274977002825
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -40448,6 +40510,7 @@ window.BENCHMARK_DATA = {
           3888,
           3888,
           3888,
+          4152,
           4152,
           4152,
           4152,
@@ -41857,7 +41920,8 @@ window.BENCHMARK_DATA = {
           364.9910966237386,
           680.5357559204101,
           353.618727684021,
-          522.7281597773234
+          522.7281597773234,
+          630.3915491898855
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -42293,6 +42357,7 @@ window.BENCHMARK_DATA = {
           1248,
           1248,
           1248,
+          1280,
           1280,
           1280,
           1280,
@@ -49199,6 +49264,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
@@ -50349,7 +50420,8 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
@@ -51503,7 +51575,8 @@ window.BENCHMARK_DATA = {
           365.59581057230633,
           691.0876234054565,
           380.10988548823764,
-          527.7217306137085
+          527.7217306137085,
+          681.4032913208008
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -52490,6 +52563,7 @@ window.BENCHMARK_DATA = {
           648,
           648,
           648,
+          680,
           680,
           680,
           680,
@@ -53824,7 +53898,8 @@ window.BENCHMARK_DATA = {
           10164.383991495768,
           26609.6532816569,
           10951.83209330241,
-          16580.05208129883
+          16580.05208129883,
+          27520.21222795759
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -54983,6 +55058,7 @@ window.BENCHMARK_DATA = {
           33367,
           33367,
           33367,
+          33367,
           33367
         ],
         "borderColor": "#FF671B",
@@ -55426,7 +55502,8 @@ window.BENCHMARK_DATA = {
           416.24773966471355,
           866.2926208496094,
           462.2622239112854,
-          616.9944405555725
+          616.9944405555725,
+          792.4163281758626
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -55862,6 +55939,7 @@ window.BENCHMARK_DATA = {
           1392,
           1392,
           1392,
+          1424,
           1424,
           1424,
           1424,
@@ -58538,6 +58616,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
@@ -58983,7 +59067,8 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
@@ -59432,7 +59517,8 @@ window.BENCHMARK_DATA = {
           339.85530735896185,
           786.7843185152326,
           338.7225167910258,
-          473.9870558125632
+          473.9870558125632,
+          611.6593796866281
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -59726,6 +59812,7 @@ window.BENCHMARK_DATA = {
           1576,
           1576,
           1576,
+          1488,
           1488,
           1488,
           1488,
@@ -60343,7 +60430,8 @@ window.BENCHMARK_DATA = {
           28977.970583234513,
           83976.2430826823,
           28943.982674153645,
-          54136.82886178153
+          54136.82886178153,
+          82262.93078613281
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -60797,7 +60885,8 @@ window.BENCHMARK_DATA = {
           5256,
           5252,
           5256,
-          5256
+          5256,
+          5252
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -63469,6 +63558,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
@@ -63914,7 +64009,8 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
@@ -64363,7 +64459,8 @@ window.BENCHMARK_DATA = {
           65.58609968821207,
           148.60973003705342,
           70.7146094640096,
-          100.26745474338531
+          100.26745474338531,
+          133.41627151171366
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -64657,6 +64754,7 @@ window.BENCHMARK_DATA = {
           320,
           320,
           320,
+          304,
           304,
           304,
           304,
@@ -65274,7 +65372,8 @@ window.BENCHMARK_DATA = {
           9598.991911824543,
           32406.402010091148,
           10710.493543352399,
-          15418.66291402181
+          15418.66291402181,
+          31006.73505452474
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -65728,7 +65827,8 @@ window.BENCHMARK_DATA = {
           5615,
           5614,
           5615,
-          5615
+          5615,
+          5614
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -66171,7 +66271,8 @@ window.BENCHMARK_DATA = {
           123.6464935030256,
           252.19292266552264,
           136.8339725274306,
-          191.75486535292404
+          191.75486535292404,
+          237.04662812550862
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -66607,6 +66708,7 @@ window.BENCHMARK_DATA = {
           712,
           712,
           712,
+          744,
           744,
           744,
           744,
@@ -68935,6 +69037,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
@@ -69322,7 +69430,8 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
@@ -69713,7 +69822,8 @@ window.BENCHMARK_DATA = {
           154.64528646835913,
           334.46175479888916,
           151.02598148584366,
-          219.3571490730558
+          219.3571490730558,
+          293.2609171526773
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -69918,6 +70028,7 @@ window.BENCHMARK_DATA = {
           656,
           528,
           528,
+          480,
           480,
           480,
           480,
@@ -70508,7 +70619,8 @@ window.BENCHMARK_DATA = {
           200.70643337567648,
           379.4978187424796,
           221.90177202224731,
-          315.1675846417745
+          315.1675846417745,
+          376.9626081784566
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -70520,6 +70632,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1608,
           1608,
           1608,
           1608,
@@ -71303,7 +71416,8 @@ window.BENCHMARK_DATA = {
           207.00863471825917,
           440.99072217941284,
           207.29849231243134,
-          318.9822268486023
+          318.9822268486023,
+          409.92121481895447
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -71695,6 +71809,7 @@ window.BENCHMARK_DATA = {
           832,
           832,
           832,
+          864,
           864,
           864,
           864,
@@ -74023,6 +74138,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
@@ -74410,7 +74531,8 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
@@ -74801,7 +74923,8 @@ window.BENCHMARK_DATA = {
           347.26393200556436,
           724.1226466496786,
           382.9781172434489,
-          578.1873965263367
+          578.1873965263367,
+          697.354755783081
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -75037,6 +75160,7 @@ window.BENCHMARK_DATA = {
           1280,
           1280,
           1280,
+          1232,
           1232,
           1232,
           1232,
@@ -75596,7 +75720,8 @@ window.BENCHMARK_DATA = {
           1017.9761225382487,
           2102.017507680257,
           1145.930948638916,
-          1550.5445427213397
+          1550.5445427213397,
+          1846.54512991224
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -75608,6 +75733,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          6744,
           6744,
           6744,
           6744,
@@ -76391,7 +76517,8 @@ window.BENCHMARK_DATA = {
           621.3894993237087,
           1333.8507503509522,
           685.0919632230487,
-          979.3142583029611
+          979.3142583029611,
+          1200.4019095102947
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -76783,6 +76910,7 @@ window.BENCHMARK_DATA = {
           2240,
           2240,
           2240,
+          3008,
           3008,
           3008,
           3008,
@@ -79111,6 +79239,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
@@ -79498,7 +79632,8 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
@@ -79889,7 +80024,8 @@ window.BENCHMARK_DATA = {
           5814.7707862854,
           11939.532963344029,
           6005.690511263334,
-          8561.946523393903
+          8561.946523393903,
+          12131.348399861654
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -80128,6 +80264,7 @@ window.BENCHMARK_DATA = {
           1712,
           1712,
           1712,
+          1720,
           1720,
           1720,
           1720,
@@ -80684,7 +80821,8 @@ window.BENCHMARK_DATA = {
           18033.23658316476,
           41327.3514444987,
           18796.88504464286,
-          27219.638368733726
+          27219.638368733726,
+          42256.20699201311
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -81074,6 +81212,7 @@ window.BENCHMARK_DATA = {
           18609,
           18609,
           18608,
+          18609,
           18609,
           18609,
           18609,
@@ -81479,7 +81618,8 @@ window.BENCHMARK_DATA = {
           5498.800432840983,
           10578.607348850795,
           5746.465143643893,
-          7869.582498168946
+          7869.582498168946,
+          10733.503689357212
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -81871,6 +82011,7 @@ window.BENCHMARK_DATA = {
           1824,
           1824,
           1824,
+          1888,
           1888,
           1888,
           1888,
@@ -84199,6 +84340,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
@@ -84586,7 +84733,8 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
@@ -84977,7 +85125,8 @@ window.BENCHMARK_DATA = {
           5380.2996972891,
           11189.647673543293,
           5912.147093636649,
-          7964.2218434651695
+          7964.2218434651695,
+          11831.157851082939
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -85216,6 +85365,7 @@ window.BENCHMARK_DATA = {
           2192,
           2192,
           2192,
+          2200,
           2200,
           2200,
           2200,
@@ -85772,7 +85922,8 @@ window.BENCHMARK_DATA = {
           26263.961238316126,
           59506.04734700521,
           27398.289188929968,
-          38551.282006835936
+          38551.282006835936,
+          60812.80733235677
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -86168,7 +86319,8 @@ window.BENCHMARK_DATA = {
           23553,
           23553,
           23553,
-          23553
+          23553,
+          23554
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -86567,7 +86719,8 @@ window.BENCHMARK_DATA = {
           10806.152857462564,
           20906.8555462177,
           11569.859233601888,
-          15344.047138759068
+          15344.047138759068,
+          21138.085946219308
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -86959,6 +87112,7 @@ window.BENCHMARK_DATA = {
           2920,
           2920,
           2920,
+          2992,
           2992,
           2992,
           2992,
@@ -87367,6 +87521,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 12:11:59 2026 \u002B0100",
         "message": "ci: ignore memory changes below 8 B in the benchmark comparison (#2300)"
+      },
+      {
+        "sha": "f803268ce4330aba956c6c8b489fedd08a09628a",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
+        "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
       }
     ],
     "labels": [
@@ -87434,7 +87594,8 @@ window.BENCHMARK_DATA = {
       "1945c0e5",
       "e4c36fff",
       "ae38274b",
-      "d03cf4dd"
+      "d03cf4dd",
+      "f803268c"
     ],
     "datasets": [
       {
@@ -87505,7 +87666,8 @@ window.BENCHMARK_DATA = {
           108.17251689434052,
           204.07960869471233,
           113.66355141003926,
-          152.78780182202658
+          152.78780182202658,
+          190.44916476806006
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -87536,6 +87698,7 @@ window.BENCHMARK_DATA = {
           280,
           280,
           280,
+          208,
           208,
           208,
           208,
@@ -87660,7 +87823,8 @@ window.BENCHMARK_DATA = {
           111.52220123154777,
           209.98222863674164,
           116.68485306104024,
-          169.33663192817144
+          169.33663192817144,
+          200.54477888743082
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -87672,6 +87836,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          928,
           928,
           928,
           928,
@@ -87815,7 +87980,8 @@ window.BENCHMARK_DATA = {
           130.2659944097201,
           352.6736681461334,
           135.51871422358923,
-          198.2961516539256
+          198.2961516539256,
+          357.38815815108165
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -87887,6 +88053,7 @@ window.BENCHMARK_DATA = {
           488,
           488,
           488,
+          520,
           520,
           520,
           520,
