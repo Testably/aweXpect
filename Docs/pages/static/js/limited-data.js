@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Equivalency": {
     "commits": [
       {
-        "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
-        "message": "feat: pretty-print content with a \u002Bjson media type suffix in failure messages (#2246)"
-      },
-      {
         "sha": "8fdcab14918e5262cdc3d363626bd47df0676d8f",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 09:59:07 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
-      "c9f9d7b3",
       "8fdcab14",
       "4300826c",
       "2ad6489b",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          5165.486906941732,
           11159.658462524414,
           5485.34581048148,
           11283.176567077637,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           10505.142819213866,
           5309.004283905029,
           7750.595572838416,
-          10697.556829833984
+          10697.556829833984,
+          10916.883131917317
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          161454.2696063702,
           384135.9824544271,
           195653.098828125,
           379907.243359375,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           392878.49166666664,
           167228.77701822916,
           245143.4619140625,
-          372299.67030552455
+          372299.67030552455,
+          363207.27415364585
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -545,7 +545,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          590288,
           590287,
           590288,
           590292,
@@ -594,6 +593,7 @@ window.BENCHMARK_DATA = {
           590290,
           590287,
           590287,
+          590287,
           590287
         ],
         "borderColor": "#FF671B",
@@ -609,7 +609,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          9820.543166024345,
           20269.15516310472,
           10718.522647857666,
           20830.950709416316,
@@ -658,7 +657,8 @@ window.BENCHMARK_DATA = {
           20091.053017171223,
           9316.328999445988,
           14054.380178324382,
-          19330.291029866537
+          19330.291029866537,
+          19400.820518493652
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -713,7 +713,7 @@ window.BENCHMARK_DATA = {
           15680,
           15680,
           15680,
-          15680,
+          15712,
           15712,
           15712,
           15712,
@@ -734,12 +734,6 @@ window.BENCHMARK_DATA = {
   },
   "ItemsCount_AtLeast": {
     "commits": [
-      {
-        "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
-        "message": "feat: pretty-print content with a \u002Bjson media type suffix in failure messages (#2246)"
-      },
       {
         "sha": "8fdcab14918e5262cdc3d363626bd47df0676d8f",
         "author": "Valentin Breu\u00DF",
@@ -1033,10 +1027,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
-      "c9f9d7b3",
       "8fdcab14",
       "4300826c",
       "2ad6489b",
@@ -1085,14 +1084,14 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          109.41724846192768,
           221.97000553057745,
           121.23281363340524,
           303.5646327336629,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           235.39128599848067,
           114.82867518266042,
           174.96766257286072,
-          233.51476287841797
+          233.51476287841797,
+          216.30904410566603
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1217,7 +1217,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          245.9540924390157,
           491.6105679784502,
           290.52707877525916,
           483.2353582382202,
@@ -1266,7 +1265,8 @@ window.BENCHMARK_DATA = {
           493.820858446757,
           293.6749154159001,
           422.95071345109204,
-          474.8600079218547
+          474.8600079218547,
+          496.6719290415446
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1342,7 +1342,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          188.03371054785592,
           400.6788743972778,
           238.70002848761422,
           384.14970305987765,
@@ -1391,7 +1390,8 @@ window.BENCHMARK_DATA = {
           393.82960380826677,
           226.81998485785263,
           310.55594554314246,
-          393.36731392996654
+          393.36731392996654,
+          395.8058328287942
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -1423,7 +1423,6 @@ window.BENCHMARK_DATA = {
           1064,
           1064,
           1064,
-          1064,
           1048,
           1048,
           1048,
@@ -1447,6 +1446,7 @@ window.BENCHMARK_DATA = {
           1048,
           1048,
           1048,
+          1080,
           1080,
           1080,
           1080,
@@ -1467,12 +1467,6 @@ window.BENCHMARK_DATA = {
   },
   "Int_GreaterThan": {
     "commits": [
-      {
-        "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
-        "message": "feat: pretty-print content with a \u002Bjson media type suffix in failure messages (#2246)"
-      },
       {
         "sha": "8fdcab14918e5262cdc3d363626bd47df0676d8f",
         "author": "Valentin Breu\u00DF",
@@ -1766,10 +1760,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
-      "c9f9d7b3",
       "8fdcab14",
       "4300826c",
       "2ad6489b",
@@ -1818,14 +1817,14 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          53.39738355477651,
           103.28280454022544,
           59.2300204208919,
           107.30825151602427,
@@ -1874,7 +1873,8 @@ window.BENCHMARK_DATA = {
           103.69328951040903,
           54.02998835699899,
           80.00759913921357,
-          107.56675700040964
+          107.56675700040964,
+          113.02378249168396
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1950,7 +1950,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          124.45391447544098,
           247.8762143942026,
           143.31547486782074,
           271.2481350558145,
@@ -1999,7 +1998,8 @@ window.BENCHMARK_DATA = {
           255.49330132802328,
           133.92948748384202,
           200.2023517926534,
-          242.88161655834742
+          242.88161655834742,
+          246.23566246032715
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2075,7 +2075,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          117.46443247795105,
           258.5239933331807,
           134.35251198496138,
           260.09573596318563,
@@ -2124,7 +2123,8 @@ window.BENCHMARK_DATA = {
           248.33406483332317,
           138.17596497535706,
           197.1582134280886,
-          235.7870307649885
+          235.7870307649885,
+          247.4632404645284
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -2179,7 +2179,7 @@ window.BENCHMARK_DATA = {
           776,
           776,
           776,
-          776,
+          808,
           808,
           808,
           808,
@@ -2200,12 +2200,6 @@ window.BENCHMARK_DATA = {
   },
   "String": {
     "commits": [
-      {
-        "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
-        "message": "feat: pretty-print content with a \u002Bjson media type suffix in failure messages (#2246)"
-      },
       {
         "sha": "8fdcab14918e5262cdc3d363626bd47df0676d8f",
         "author": "Valentin Breu\u00DF",
@@ -2499,10 +2493,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
-      "c9f9d7b3",
       "8fdcab14",
       "4300826c",
       "2ad6489b",
@@ -2551,14 +2550,14 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          116.97670836959567,
           219.2841629187266,
           120.45304573376974,
           202.3151956399282,
@@ -2607,7 +2606,8 @@ window.BENCHMARK_DATA = {
           214.47776741981505,
           113.47279003688267,
           158.7006408850352,
-          215.07709321975707
+          215.07709321975707,
+          205.63057969411213
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2683,7 +2683,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          269.19638861928667,
           540.1971571604411,
           280.3841162749699,
           540.6407905578614,
@@ -2732,7 +2731,8 @@ window.BENCHMARK_DATA = {
           531.2249413808187,
           276.91646869977313,
           415.3366252694811,
-          496.5583695093791
+          496.5583695093791,
+          509.17111320495604
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2808,7 +2808,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          171.17882013320923,
           374.75330174763997,
           194.03510136604308,
           328.47749315897624,
@@ -2857,7 +2856,8 @@ window.BENCHMARK_DATA = {
           352.742507648468,
           191.1082183122635,
           253.494674716677,
-          331.39940989812214
+          331.39940989812214,
+          340.68509697914124
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -2912,7 +2912,7 @@ window.BENCHMARK_DATA = {
           912,
           912,
           912,
-          912,
+          944,
           944,
           944,
           944,
@@ -2933,12 +2933,6 @@ window.BENCHMARK_DATA = {
   },
   "StringArray": {
     "commits": [
-      {
-        "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
-        "message": "feat: pretty-print content with a \u002Bjson media type suffix in failure messages (#2246)"
-      },
       {
         "sha": "8fdcab14918e5262cdc3d363626bd47df0676d8f",
         "author": "Valentin Breu\u00DF",
@@ -3232,10 +3226,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
-      "c9f9d7b3",
       "8fdcab14",
       "4300826c",
       "2ad6489b",
@@ -3284,14 +3283,14 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          367.8223155461825,
           682.8813734735761,
           389.0264209747314,
           705.49670530955,
@@ -3340,7 +3339,8 @@ window.BENCHMARK_DATA = {
           686.3041991551717,
           386.08234748840334,
           539.8619921366374,
-          677.8765443166097
+          677.8765443166097,
+          669.1809658050537
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3416,7 +3416,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          680.8944663320269,
           1332.4117373057775,
           738.0507176262992,
           1348.664133199056,
@@ -3465,7 +3464,8 @@ window.BENCHMARK_DATA = {
           1414.082491938273,
           692.5790970666068,
           1126.6211559589092,
-          1325.0274977002825
+          1325.0274977002825,
+          1342.9171071370442
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3541,7 +3541,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          387.4808829307556,
           643.1820964813232,
           358.30675509770714,
           650.7082723617553,
@@ -3590,7 +3589,8 @@ window.BENCHMARK_DATA = {
           680.5357559204101,
           353.618727684021,
           522.7281597773234,
-          630.3915491898855
+          630.3915491898855,
+          641.4202173233032
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -3622,7 +3622,6 @@ window.BENCHMARK_DATA = {
           1264,
           1264,
           1264,
-          1264,
           1248,
           1248,
           1248,
@@ -3646,6 +3645,7 @@ window.BENCHMARK_DATA = {
           1248,
           1248,
           1248,
+          1280,
           1280,
           1280,
           1280,
@@ -3666,12 +3666,6 @@ window.BENCHMARK_DATA = {
   },
   "StringArrayInAnyOrder": {
     "commits": [
-      {
-        "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
-        "message": "feat: pretty-print content with a \u002Bjson media type suffix in failure messages (#2246)"
-      },
       {
         "sha": "8fdcab14918e5262cdc3d363626bd47df0676d8f",
         "author": "Valentin Breu\u00DF",
@@ -3965,10 +3959,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
-      "c9f9d7b3",
       "8fdcab14",
       "4300826c",
       "2ad6489b",
@@ -4017,14 +4016,14 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          397.69488634381975,
           684.1131469286405,
           357.2406534048227,
           715.5455803871155,
@@ -4073,7 +4072,8 @@ window.BENCHMARK_DATA = {
           691.0876234054565,
           380.10988548823764,
           527.7217306137085,
-          681.4032913208008
+          681.4032913208008,
+          663.0588651384626
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -4149,7 +4149,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          11447.92987874349,
           28222.254121907554,
           11594.601102388822,
           28389.67851139949,
@@ -4198,7 +4197,8 @@ window.BENCHMARK_DATA = {
           26609.6532816569,
           10951.83209330241,
           16580.05208129883,
-          27520.21222795759
+          27520.21222795759,
+          26935.251172746932
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4212,7 +4212,6 @@ window.BENCHMARK_DATA = {
         "data": [
           33471,
           33471,
-          33471,
           33367,
           33367,
           33367,
@@ -4252,6 +4251,7 @@ window.BENCHMARK_DATA = {
           33367,
           33367,
           33361,
+          33367,
           33367,
           33367,
           33367,
@@ -4274,7 +4274,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          489.4987859725952,
           806.4933979851859,
           440.3179729666029,
           783.8583316167195,
@@ -4323,7 +4322,8 @@ window.BENCHMARK_DATA = {
           866.2926208496094,
           462.2622239112854,
           616.9944405555725,
-          792.4163281758626
+          792.4163281758626,
+          802.2828937258039
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -4355,7 +4355,6 @@ window.BENCHMARK_DATA = {
           1408,
           1408,
           1408,
-          1408,
           1392,
           1392,
           1392,
@@ -4379,6 +4378,7 @@ window.BENCHMARK_DATA = {
           1392,
           1392,
           1392,
+          1424,
           1424,
           1424,
           1424,
@@ -4399,12 +4399,6 @@ window.BENCHMARK_DATA = {
   },
   "EventTriggered": {
     "commits": [
-      {
-        "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
-        "message": "feat: pretty-print content with a \u002Bjson media type suffix in failure messages (#2246)"
-      },
       {
         "sha": "8fdcab14918e5262cdc3d363626bd47df0676d8f",
         "author": "Valentin Breu\u00DF",
@@ -4698,10 +4692,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
-      "c9f9d7b3",
       "8fdcab14",
       "4300826c",
       "2ad6489b",
@@ -4750,14 +4749,14 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          313.7595352104732,
           707.2518057456383,
           377.88018767038983,
           706.3446550369263,
@@ -4806,7 +4805,8 @@ window.BENCHMARK_DATA = {
           786.7843185152326,
           338.7225167910258,
           473.9870558125632,
-          611.6593796866281
+          611.6593796866281,
+          697.5193525041852
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -4882,7 +4882,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          29947.889711507163,
           85344.13065592448,
           30260.820627065805,
           84306.33377278646,
@@ -4931,7 +4930,8 @@ window.BENCHMARK_DATA = {
           83976.2430826823,
           28943.982674153645,
           54136.82886178153,
-          82262.93078613281
+          82262.93078613281,
+          84889.93739420573
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4943,7 +4943,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          5256,
           5252,
           5256,
           5252,
@@ -4992,6 +4991,7 @@ window.BENCHMARK_DATA = {
           5252,
           5256,
           5256,
+          5252,
           5252
         ],
         "borderColor": "#FF671B",
@@ -5007,12 +5007,6 @@ window.BENCHMARK_DATA = {
   },
   "Satisfies": {
     "commits": [
-      {
-        "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
-        "message": "feat: pretty-print content with a \u002Bjson media type suffix in failure messages (#2246)"
-      },
       {
         "sha": "8fdcab14918e5262cdc3d363626bd47df0676d8f",
         "author": "Valentin Breu\u00DF",
@@ -5306,10 +5300,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
-      "c9f9d7b3",
       "8fdcab14",
       "4300826c",
       "2ad6489b",
@@ -5358,14 +5357,14 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          69.64764895439149,
           162.51938932736715,
           81.81054503184099,
           130.17936023076376,
@@ -5414,7 +5413,8 @@ window.BENCHMARK_DATA = {
           148.60973003705342,
           70.7146094640096,
           100.26745474338531,
-          133.41627151171366
+          133.41627151171366,
+          142.5683666666349
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -5490,7 +5490,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          10399.23122253418,
           32527.681415264422,
           11773.935746256511,
           31607.925154622397,
@@ -5539,7 +5538,8 @@ window.BENCHMARK_DATA = {
           32406.402010091148,
           10710.493543352399,
           15418.66291402181,
-          31006.73505452474
+          31006.73505452474,
+          31226.43161621094
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -5551,7 +5551,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          5615,
           5614,
           5615,
           5614,
@@ -5600,6 +5599,7 @@ window.BENCHMARK_DATA = {
           5614,
           5615,
           5615,
+          5614,
           5614
         ],
         "borderColor": "#FF671B",
@@ -5615,7 +5615,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          129.45620617866516,
           263.13593002728055,
           144.20030841827392,
           245.83721437454224,
@@ -5664,7 +5663,8 @@ window.BENCHMARK_DATA = {
           252.19292266552264,
           136.8339725274306,
           191.75486535292404,
-          237.04662812550862
+          237.04662812550862,
+          250.97552936417716
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -5719,7 +5719,7 @@ window.BENCHMARK_DATA = {
           712,
           712,
           712,
-          712,
+          744,
           744,
           744,
           744,
@@ -5740,12 +5740,6 @@ window.BENCHMARK_DATA = {
   },
   "Contains": {
     "commits": [
-      {
-        "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
-        "message": "feat: pretty-print content with a \u002Bjson media type suffix in failure messages (#2246)"
-      },
       {
         "sha": "8fdcab14918e5262cdc3d363626bd47df0676d8f",
         "author": "Valentin Breu\u00DF",
@@ -6039,10 +6033,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
-      "c9f9d7b3",
       "8fdcab14",
       "4300826c",
       "2ad6489b",
@@ -6091,14 +6090,14 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          146.5660949150721,
           317.3720327445439,
           166.99628950868333,
           286.44761063502386,
@@ -6147,7 +6146,8 @@ window.BENCHMARK_DATA = {
           334.46175479888916,
           151.02598148584366,
           219.3571490730558,
-          293.2609171526773
+          293.2609171526773,
+          320.3941297213236
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6223,7 +6223,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          203.04091816682083,
           402.8846879641215,
           222.01794697688177,
           413.2564380645752,
@@ -6272,7 +6271,8 @@ window.BENCHMARK_DATA = {
           379.4978187424796,
           221.90177202224731,
           315.1675846417745,
-          376.9626081784566
+          376.9626081784566,
+          391.1210715611776
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -6348,7 +6348,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          199.43734630516596,
           401.6282820020403,
           225.42775944301061,
           414.16840216318764,
@@ -6397,7 +6396,8 @@ window.BENCHMARK_DATA = {
           440.99072217941284,
           207.29849231243134,
           318.9822268486023,
-          409.92121481895447
+          409.92121481895447,
+          398.61164677937825
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -6429,7 +6429,6 @@ window.BENCHMARK_DATA = {
           848,
           848,
           848,
-          848,
           832,
           832,
           832,
@@ -6453,6 +6452,7 @@ window.BENCHMARK_DATA = {
           832,
           832,
           832,
+          864,
           864,
           864,
           864,
@@ -6473,12 +6473,6 @@ window.BENCHMARK_DATA = {
   },
   "Multiple": {
     "commits": [
-      {
-        "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
-        "message": "feat: pretty-print content with a \u002Bjson media type suffix in failure messages (#2246)"
-      },
       {
         "sha": "8fdcab14918e5262cdc3d363626bd47df0676d8f",
         "author": "Valentin Breu\u00DF",
@@ -6772,10 +6766,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
-      "c9f9d7b3",
       "8fdcab14",
       "4300826c",
       "2ad6489b",
@@ -6824,14 +6823,14 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          343.17482665606906,
           781.8336554209392,
           404.122732264655,
           710.7851082938058,
@@ -6880,7 +6879,8 @@ window.BENCHMARK_DATA = {
           724.1226466496786,
           382.9781172434489,
           578.1873965263367,
-          697.354755783081
+          697.354755783081,
+          718.4299570083618
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6956,7 +6956,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          983.1754955878624,
           1895.9992743900843,
           1185.5268632253012,
           1856.8427927834648,
@@ -7005,7 +7004,8 @@ window.BENCHMARK_DATA = {
           2102.017507680257,
           1145.930948638916,
           1550.5445427213397,
-          1846.54512991224
+          1846.54512991224,
+          1927.850388935634
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -7081,7 +7081,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          477.8124357541402,
           928.0684673309327,
           515.1612516811916,
           922.0684377670289,
@@ -7130,7 +7129,8 @@ window.BENCHMARK_DATA = {
           1333.8507503509522,
           685.0919632230487,
           979.3142583029611,
-          1200.4019095102947
+          1200.4019095102947,
+          1232.5726139068604
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -7185,7 +7185,7 @@ window.BENCHMARK_DATA = {
           2240,
           2240,
           2240,
-          2240,
+          3008,
           3008,
           3008,
           3008,
@@ -7206,12 +7206,6 @@ window.BENCHMARK_DATA = {
   },
   "Throws": {
     "commits": [
-      {
-        "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
-        "message": "feat: pretty-print content with a \u002Bjson media type suffix in failure messages (#2246)"
-      },
       {
         "sha": "8fdcab14918e5262cdc3d363626bd47df0676d8f",
         "author": "Valentin Breu\u00DF",
@@ -7505,10 +7499,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
-      "c9f9d7b3",
       "8fdcab14",
       "4300826c",
       "2ad6489b",
@@ -7557,14 +7556,14 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          5952.243912251791,
           11831.89854313777,
           6053.894266401018,
           11929.802173614502,
@@ -7613,7 +7612,8 @@ window.BENCHMARK_DATA = {
           11939.532963344029,
           6005.690511263334,
           8561.946523393903,
-          12131.348399861654
+          12131.348399861654,
+          11809.145261492047
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -7689,7 +7689,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          18540.377931722007,
           41107.21991780599,
           18992.433955601282,
           40882.51792689732,
@@ -7738,7 +7737,8 @@ window.BENCHMARK_DATA = {
           41327.3514444987,
           18796.88504464286,
           27219.638368733726,
-          42256.20699201311
+          42256.20699201311,
+          41721.607764610875
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -7763,7 +7763,6 @@ window.BENCHMARK_DATA = {
           18609,
           18609,
           18609,
-          18609,
           18608,
           18609,
           18609,
@@ -7792,6 +7791,7 @@ window.BENCHMARK_DATA = {
           18609,
           18609,
           18608,
+          18609,
           18609,
           18609,
           18609,
@@ -7814,7 +7814,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          5555.698782784598,
           10460.201848347982,
           5822.833602905273,
           10593.936210123698,
@@ -7863,7 +7862,8 @@ window.BENCHMARK_DATA = {
           10578.607348850795,
           5746.465143643893,
           7869.582498168946,
-          10733.503689357212
+          10733.503689357212,
+          10753.40680367606
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -7918,7 +7918,7 @@ window.BENCHMARK_DATA = {
           1824,
           1824,
           1824,
-          1824,
+          1888,
           1888,
           1888,
           1888,
@@ -7939,12 +7939,6 @@ window.BENCHMARK_DATA = {
   },
   "ThrowsAsync": {
     "commits": [
-      {
-        "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
-        "message": "feat: pretty-print content with a \u002Bjson media type suffix in failure messages (#2246)"
-      },
       {
         "sha": "8fdcab14918e5262cdc3d363626bd47df0676d8f",
         "author": "Valentin Breu\u00DF",
@@ -8238,10 +8232,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
-      "c9f9d7b3",
       "8fdcab14",
       "4300826c",
       "2ad6489b",
@@ -8290,14 +8289,14 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          5734.733288104718,
           11131.640948704311,
           5862.777759552002,
           11587.241180419922,
@@ -8346,7 +8345,8 @@ window.BENCHMARK_DATA = {
           11189.647673543293,
           5912.147093636649,
           7964.2218434651695,
-          11831.157851082939
+          11831.157851082939,
+          11680.128120422363
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -8422,7 +8422,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          26628.76614176432,
           59655.16999511719,
           28098.499629429407,
           59315.206970214844,
@@ -8471,7 +8470,8 @@ window.BENCHMARK_DATA = {
           59506.04734700521,
           27398.289188929968,
           38551.282006835936,
-          60812.80733235677
+          60812.80733235677,
+          59087.26255915715
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -8531,8 +8531,8 @@ window.BENCHMARK_DATA = {
           23553,
           23553,
           23553,
-          23553,
-          23554
+          23554,
+          23553
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -8547,7 +8547,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          11137.969436645508,
           20914.108328683036,
           11643.890658569337,
           20958.612368070164,
@@ -8596,7 +8595,8 @@ window.BENCHMARK_DATA = {
           20906.8555462177,
           11569.859233601888,
           15344.047138759068,
-          21138.085946219308
+          21138.085946219308,
+          21049.066040039062
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -8651,7 +8651,7 @@ window.BENCHMARK_DATA = {
           2920,
           2920,
           2920,
-          2920,
+          2992,
           2992,
           2992,
           2992,
@@ -8672,12 +8672,6 @@ window.BENCHMARK_DATA = {
   },
   "Int_IsOneOf": {
     "commits": [
-      {
-        "sha": "c9f9d7b3bb45acb9825ce5b40f04e084ced4548f",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 09:08:30 2026 \u002B0100",
-        "message": "feat: pretty-print content with a \u002Bjson media type suffix in failure messages (#2246)"
-      },
       {
         "sha": "8fdcab14918e5262cdc3d363626bd47df0676d8f",
         "author": "Valentin Breu\u00DF",
@@ -8971,10 +8965,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:03 2026 \u002B0100",
         "message": "fix: do not hide a failure when the message of a content processor exception throws (#2302)"
+      },
+      {
+        "sha": "4b4452c4b7ee037c96bed1beb9fdc60196f92f2f",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
+        "message": "fix: reset the parsed document when re-validating XML (#2301)"
       }
     ],
     "labels": [
-      "c9f9d7b3",
       "8fdcab14",
       "4300826c",
       "2ad6489b",
@@ -9023,14 +9022,14 @@ window.BENCHMARK_DATA = {
       "e4c36fff",
       "ae38274b",
       "d03cf4dd",
-      "f803268c"
+      "f803268c",
+      "4b4452c4"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          106.00931198780353,
           204.23780902226767,
           117.63215805803027,
           196.98170164426168,
@@ -9079,7 +9078,8 @@ window.BENCHMARK_DATA = {
           204.07960869471233,
           113.66355141003926,
           152.78780182202658,
-          190.44916476806006
+          190.44916476806006,
+          195.99853450457255
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -9093,7 +9093,7 @@ window.BENCHMARK_DATA = {
         "data": [
           280,
           280,
-          280,
+          208,
           208,
           208,
           208,
@@ -9155,7 +9155,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          105.51290760040283,
           213.3630438486735,
           121.02724599838257,
           227.73593422571818,
@@ -9204,7 +9203,8 @@ window.BENCHMARK_DATA = {
           209.98222863674164,
           116.68485306104024,
           169.33663192817144,
-          200.54477888743082
+          200.54477888743082,
+          203.69742669378007
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -9280,7 +9280,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          131.34225497245788,
           399.74751529693606,
           147.30713952382405,
           366.35662943522135,
@@ -9329,7 +9328,8 @@ window.BENCHMARK_DATA = {
           352.6736681461334,
           135.51871422358923,
           198.2961516539256,
-          357.38815815108165
+          357.38815815108165,
+          367.90665362675986
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -9343,7 +9343,6 @@ window.BENCHMARK_DATA = {
         "data": [
           704,
           704,
-          704,
           488,
           488,
           488,
@@ -9385,6 +9384,7 @@ window.BENCHMARK_DATA = {
           488,
           488,
           488,
+          520,
           520,
           520,
           520,
