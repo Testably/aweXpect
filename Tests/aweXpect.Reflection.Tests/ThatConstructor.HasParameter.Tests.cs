@@ -484,6 +484,28 @@ public sealed partial class ThatConstructor
 			}
 
 			[Test]
+			public async Task WithMatchTypeContext_WhenParameterDoesNotExist_ShouldListContext()
+			{
+				ConstructorInfo constructorInfo = typeof(TestClass).GetConstructor([typeof(string),])!;
+
+				async Task Act()
+				{
+					await That(constructorInfo).HasParameter("VALUE").AsCaseFoldedWithContext();
+				}
+
+				await That(Act).Throws<FailException>()
+					.WithMessage("""
+					             Expected that constructorInfo
+					             has parameter with name "VALUE",
+					             but it did not
+
+					             Case folding:
+					             invariant culture
+					             """)
+					.Because("the match type of the name comparison is evaluated per assertion and explains the failure, like for a collection of constructors");
+			}
+
+			[Test]
 			public async Task WithoutDefaultValue_WhenParameterHasNoDefault_ShouldSucceed()
 			{
 				ConstructorInfo constructorInfo = typeof(TestClass).GetConstructor([typeof(int), typeof(string),])!;

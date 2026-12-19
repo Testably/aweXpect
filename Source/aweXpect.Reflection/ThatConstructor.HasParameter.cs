@@ -6,6 +6,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using aweXpect.Core;
 using aweXpect.Core.Constraints;
+using aweXpect.Core.EvaluationContext;
 using aweXpect.Core.Extending;
 using aweXpect.Options;
 using aweXpect.Reflection.Helpers;
@@ -48,21 +49,22 @@ public static partial class ThatConstructor
 		this IThat<ConstructorInfo?> subject, string expected)
 	{
 		Type parameterType = typeof(TParameter);
-		OptionsHolder<StringEqualityOptions> stringEqualityOptions = new(StringEqualityOptions.Default);
+		ParameterNameMatch nameMatch = new(expected, nameof(expected));
 		OptionsHolder<CollectionIndexOptions> collectionIndexOptions = new(CollectionIndexOptions.Default);
 		OptionsHolder<ParameterFilterOptions> parameterFilterOptions =
 			new(new ParameterFilterOptions(p => p.GetUnderlyingType().IsOrInheritsFrom(parameterType)));
-		parameterFilterOptions.Value = parameterFilterOptions.Value.WithPredicate(p => stringEqualityOptions.Value.AreConsideredEqual(p.Name, expected, nameof(expected)));
+		parameterFilterOptions.Value = parameterFilterOptions.Value.WithPredicate(p => nameMatch.Matches(p));
 		return new NamedParameterCollectionResult<ConstructorInfo, ConstructorInfo?, TParameter>(subject.Get().ExpectationBuilder
-				.AddConstraint((ParameterType: parameterType, Expected: expected, CollectionIndexOptions: collectionIndexOptions, ParameterFilterOptions: parameterFilterOptions),
+				.AddConstraint((ParameterType: parameterType, Expected: expected, CollectionIndexOptions: collectionIndexOptions, ParameterFilterOptions: parameterFilterOptions, NameMatch: nameMatch),
 					static (s, it, grammars)
 					=> new HasParameterConstraint(it, grammars, s.ParameterType, s.Expected,
 						s.CollectionIndexOptions,
-						s.ParameterFilterOptions)),
+						s.ParameterFilterOptions,
+						nameMatch: s.NameMatch)),
 			subject,
 			collectionIndexOptions,
 			parameterFilterOptions,
-			stringEqualityOptions);
+			nameMatch.Options);
 	}
 
 	/// <summary>
@@ -95,21 +97,22 @@ public static partial class ThatConstructor
 	public static NamedParameterCollectionResult<ConstructorInfo, ConstructorInfo?, object?> HasParameter(
 		this IThat<ConstructorInfo?> subject, Type parameterType, string expected)
 	{
-		OptionsHolder<StringEqualityOptions> stringEqualityOptions = new(StringEqualityOptions.Default);
+		ParameterNameMatch nameMatch = new(expected, nameof(expected));
 		OptionsHolder<CollectionIndexOptions> collectionIndexOptions = new(CollectionIndexOptions.Default);
 		OptionsHolder<ParameterFilterOptions> parameterFilterOptions =
 			new(new ParameterFilterOptions(p => p.GetUnderlyingType().IsOrInheritsFrom(parameterType)));
-		parameterFilterOptions.Value = parameterFilterOptions.Value.WithPredicate(p => stringEqualityOptions.Value.AreConsideredEqual(p.Name, expected, nameof(expected)));
+		parameterFilterOptions.Value = parameterFilterOptions.Value.WithPredicate(p => nameMatch.Matches(p));
 		return new NamedParameterCollectionResult<ConstructorInfo, ConstructorInfo?, object?>(subject.Get().ExpectationBuilder
-				.AddConstraint((ParameterType: parameterType, Expected: expected, CollectionIndexOptions: collectionIndexOptions, ParameterFilterOptions: parameterFilterOptions),
+				.AddConstraint((ParameterType: parameterType, Expected: expected, CollectionIndexOptions: collectionIndexOptions, ParameterFilterOptions: parameterFilterOptions, NameMatch: nameMatch),
 					static (s, it, grammars)
 					=> new HasParameterConstraint(it, grammars, s.ParameterType, s.Expected,
 						s.CollectionIndexOptions,
-						s.ParameterFilterOptions)),
+						s.ParameterFilterOptions,
+						nameMatch: s.NameMatch)),
 			subject,
 			collectionIndexOptions,
 			parameterFilterOptions,
-			stringEqualityOptions);
+			nameMatch.Options);
 	}
 
 	/// <summary>
@@ -120,19 +123,20 @@ public static partial class ThatConstructor
 		this IThat<ConstructorInfo?> subject,
 		string expected)
 	{
-		OptionsHolder<StringEqualityOptions> stringEqualityOptions = new(StringEqualityOptions.Default);
+		ParameterNameMatch nameMatch = new(expected, nameof(expected));
 		OptionsHolder<CollectionIndexOptions> collectionIndexOptions = new(CollectionIndexOptions.Default);
-		OptionsHolder<ParameterFilterOptions> parameterFilterOptions = new(new ParameterFilterOptions(p => stringEqualityOptions.Value.AreConsideredEqual(p.Name, expected, nameof(expected))));
+		OptionsHolder<ParameterFilterOptions> parameterFilterOptions = new(new ParameterFilterOptions(p => nameMatch.Matches(p)));
 		return new NamedParameterCollectionResult<ConstructorInfo, ConstructorInfo?, object?>(subject.Get().ExpectationBuilder
-				.AddConstraint((Expected: expected, CollectionIndexOptions: collectionIndexOptions, ParameterFilterOptions: parameterFilterOptions),
+				.AddConstraint((Expected: expected, CollectionIndexOptions: collectionIndexOptions, ParameterFilterOptions: parameterFilterOptions, NameMatch: nameMatch),
 					static (s, it, grammars)
 					=> new HasParameterConstraint(it, grammars, null, s.Expected,
 						s.CollectionIndexOptions,
-						s.ParameterFilterOptions)),
+						s.ParameterFilterOptions,
+						nameMatch: s.NameMatch)),
 			subject,
 			collectionIndexOptions,
 			parameterFilterOptions,
-			stringEqualityOptions);
+			nameMatch.Options);
 	}
 
 	/// <summary>
@@ -214,24 +218,25 @@ public static partial class ThatConstructor
 	private static NamedParameterCollectionResult<ConstructorInfo, ConstructorInfo?, TParameter> DoesNotHaveNamedParameter<TParameter>(
 		IThat<ConstructorInfo?> subject, Type? parameterType, string unexpected)
 	{
-		OptionsHolder<StringEqualityOptions> stringEqualityOptions = new(StringEqualityOptions.Default);
+		ParameterNameMatch nameMatch = new(unexpected, nameof(unexpected));
 		OptionsHolder<CollectionIndexOptions> collectionIndexOptions = new(CollectionIndexOptions.Default);
-		OptionsHolder<ParameterFilterOptions> parameterFilterOptions = new(new ParameterFilterOptions(p => stringEqualityOptions.Value.AreConsideredEqual(p.Name, unexpected, nameof(unexpected))));
+		OptionsHolder<ParameterFilterOptions> parameterFilterOptions = new(new ParameterFilterOptions(p => nameMatch.Matches(p)));
 		if (parameterType is not null)
 		{
 			parameterFilterOptions.Value = parameterFilterOptions.Value.WithPredicate(p => p.GetUnderlyingType().IsOrInheritsFrom(parameterType));
 		}
 
 		return new NamedParameterCollectionResult<ConstructorInfo, ConstructorInfo?, TParameter>(subject.Get().ExpectationBuilder
-				.AddConstraint((ParameterType: parameterType, Unexpected: unexpected, CollectionIndexOptions: collectionIndexOptions, ParameterFilterOptions: parameterFilterOptions),
+				.AddConstraint((ParameterType: parameterType, Unexpected: unexpected, CollectionIndexOptions: collectionIndexOptions, ParameterFilterOptions: parameterFilterOptions, NameMatch: nameMatch),
 					static (s, it, grammars)
 					=> new HasParameterConstraint(it, grammars, s.ParameterType, s.Unexpected,
 						s.CollectionIndexOptions,
-						s.ParameterFilterOptions).Invert()),
+						s.ParameterFilterOptions,
+						nameMatch: s.NameMatch).Invert()),
 			subject,
 			collectionIndexOptions,
 			parameterFilterOptions,
-			stringEqualityOptions);
+			nameMatch.Options);
 	}
 
 	private sealed class HasParameterConstraint(
@@ -242,12 +247,15 @@ public static partial class ThatConstructor
 		OptionsHolder<CollectionIndexOptions> collectionIndexOptions,
 		IReadOnlyOptionsHolder<ParameterFilterOptions> parameterFilterOptions,
 		bool exactType = false,
-		string? kind = null)
+		string? kind = null,
+		ParameterNameMatch? nameMatch = null)
 		: ConstraintResult.WithNotNullValue<ConstructorInfo?>(it, grammars),
-			IAsyncConstraint<ConstructorInfo?>
+			IAsyncContextConstraint<ConstructorInfo?>
 	{
-		public async ValueTask<ConstraintResult> IsMetBy(ConstructorInfo? actual, CancellationToken cancellationToken)
+		public async ValueTask<ConstraintResult> IsMetBy(ConstructorInfo? actual, IEvaluationContext context,
+			CancellationToken cancellationToken)
 		{
+			nameMatch?.OnEvaluating(context, cancellationToken);
 			Actual = actual;
 			if (actual is null)
 			{
@@ -264,6 +272,9 @@ public static partial class ThatConstructor
 			Outcome = hasParameter ? Outcome.Success : Outcome.Failure;
 			return this;
 		}
+
+		public override void AppendContexts(ResultContextCollector contexts)
+			=> nameMatch?.AppendContexts(contexts);
 
 		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
 		{

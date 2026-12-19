@@ -124,6 +124,35 @@ internal sealed class HaveParameterExpectation<TMethod> : ItemExpectation<TMetho
 }
 
 /// <summary>
+///     The comparison of a parameter name with the <paramref name="expected" /> name, shared by the singular
+///     expectations on a method or constructor.
+/// </summary>
+/// <remarks>
+///     The parameter filter is created before the constraint, so the constraint prepares the options for its
+///     evaluation here, like <see cref="HaveParameterExpectation{TMethod}" /> does for a collection.
+/// </remarks>
+internal sealed class ParameterNameMatch(string expected, string parameterName)
+{
+	private StringEqualityOptions? _evaluationOptions;
+
+	/// <summary>
+	///     The options of the name comparison of the result, e.g. <c>IgnoringCase()</c>.
+	/// </summary>
+	public OptionsHolder<StringEqualityOptions> Options { get; } = new(StringEqualityOptions.Default);
+
+	private StringEqualityOptions EvaluationOptions => _evaluationOptions ?? Options.Value;
+
+	public ValueTask<bool> Matches(ParameterInfo parameter)
+		=> EvaluationOptions.AreConsideredEqual(parameter.Name, expected, parameterName);
+
+	public void OnEvaluating(IEvaluationContext context, CancellationToken cancellationToken)
+		=> _evaluationOptions = Options.Value.ForEvaluation(context, cancellationToken);
+
+	public void AppendContexts(ResultContextCollector contexts)
+		=> EvaluationOptions.AppendContexts(contexts);
+}
+
+/// <summary>
 ///     The expectation that a method or constructor has the <paramref name="expected" /> number of parameters, shared
 ///     by the plural expectations on methods and constructors.
 /// </summary>
