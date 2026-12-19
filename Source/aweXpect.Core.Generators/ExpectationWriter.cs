@@ -124,10 +124,63 @@ internal static class ExpectationWriter
 			sb.AppendLine("\t/// </remarks>");
 		}
 
+		AppendExpectationAttributes(sb, model.Attributes);
 		if (negated ? overload.NegatedGuaranteesNotNull : overload.PositiveGuaranteesNotNull)
 		{
 			sb.AppendLine("\t[global::aweXpect.Core.GuaranteesNotNull]");
 		}
+	}
+
+	/// <summary>
+	///     Appends the attributes of the marked method that a generated expectation repeats.
+	/// </summary>
+	internal static void AppendExpectationAttributes(StringBuilder sb, PredicateAttributes attributes)
+	{
+		foreach (string? attribute in new[]
+		         {
+			         attributes.Obsolete, attributes.RequiresUnreferencedCode, attributes.RequiresDynamicCode,
+		         })
+		{
+			if (attribute is not null)
+			{
+				sb.Append('\t').AppendLine(attribute);
+			}
+		}
+	}
+
+	/// <summary>
+	///     Appends the attributes of a constraint, which calls the marked method on behalf of the expectations that
+	///     already carry its attributes.
+	/// </summary>
+	/// <remarks>
+	///     Trimming and AOT warnings exist only on .NET 5 or later, where the suppression attribute is available.
+	/// </remarks>
+	internal static void AppendConstraintAttributes(StringBuilder sb, PredicateAttributes attributes)
+	{
+		if (attributes.Obsolete is not null)
+		{
+			sb.Append('\t').AppendLine(attributes.Obsolete);
+		}
+
+		if (attributes.RequiresUnreferencedCode is null && attributes.RequiresDynamicCode is null)
+		{
+			return;
+		}
+
+		sb.AppendLine("#if NET5_0_OR_GREATER");
+		if (attributes.RequiresUnreferencedCode is not null)
+		{
+			sb.AppendLine(
+				"\t[global::System.Diagnostics.CodeAnalysis.UnconditionalSuppressMessage(\"Trimming\", \"IL2026\", Justification = \"The expectations require unreferenced code like the predicate.\")]");
+		}
+
+		if (attributes.RequiresDynamicCode is not null)
+		{
+			sb.AppendLine(
+				"\t[global::System.Diagnostics.CodeAnalysis.UnconditionalSuppressMessage(\"AOT\", \"IL3050\", Justification = \"The expectations require dynamic code like the predicate.\")]");
+		}
+
+		sb.AppendLine("#endif");
 	}
 
 	internal static void AppendNullChecks(StringBuilder sb, EquatableArray<ParameterModel> parameters, bool negated)
@@ -187,6 +240,7 @@ internal static class ExpectationWriter
 			? "IAsyncConstraint"
 			: "IValueConstraint";
 
+		AppendConstraintAttributes(sb, model.Attributes);
 		sb.Append("\tprivate sealed class ").Append(overload.ConstraintName).Append(" : ")
 			.Append(ConstraintResult).Append('.').Append(helper).Append('<').Append(overload.ThatType).AppendLine(">,");
 		sb.Append("\t\tglobal::aweXpect.Core.Constraints.").Append(constraintInterface).Append('<')

@@ -583,6 +583,34 @@ public sealed class CoreCollectionExpectationGeneratorTests
 	}
 
 	[Test]
+	public async Task Obsolete_ShouldBeForwardedToTheExpectations()
+	{
+		GeneratorRunner.GeneratorResult result = RunOn(
+			"""
+			[GenerateCollectionExpectation("AreZero", "is zero", "are zero", NullableOverload = false,
+				CollectionOverload = true, NegatedName = "AreNotZero")]
+			[Obsolete("Use AreNil instead.", true)]
+			private static bool IsZero(int value) => value == 0;
+			""");
+
+		await ThatCompiles(result);
+		await ThatContainsLines(result,
+			"""
+				/// </summary>
+				[global::System.ObsoleteAttribute("Use AreNil instead.", true)]
+				public static global::aweXpect.Results.AndOrResult<global::System.Collections.Generic.IEnumerable<int>, global::aweXpect.Core.IThat<global::System.Collections.Generic.IEnumerable<int>?>> AreZero(this global::aweXpect.IEnumerableItems<int> items)
+			""");
+		await ThatContainsLines(result,
+			"""
+				[global::System.ObsoleteAttribute("Use AreNil instead.", true)]
+				[global::aweXpect.Core.GuaranteesNotNull]
+				public static global::aweXpect.Results.AndOrResult<global::System.Collections.Generic.IEnumerable<int>, global::aweXpect.Core.IThat<global::System.Collections.Generic.IEnumerable<int>?>> AreNotZero(this global::aweXpect.Core.IThat<global::System.Collections.Generic.IEnumerable<int>?> subject)
+			""");
+		await That(result.Generated).Contains("[global::System.ObsoleteAttribute(").Exactly(9)
+			.Because("the seven expectations and the two constraints that call the predicate are obsolete");
+	}
+
+	[Test]
 	public async Task Options_BeforeOtherParameters_ShouldBePassedAtTheirPosition()
 	{
 		GeneratorRunner.GeneratorResult result = RunOn(
@@ -889,6 +917,34 @@ public sealed class CoreCollectionExpectationGeneratorTests
 			.Contains("public static global::aweXpect.Results.AndOrResult<global::System.Collections.Generic.IAsyncEnumerable<global::Lib.Track?>, global::aweXpect.Core.IThat<global::System.Collections.Generic.IAsyncEnumerable<global::Lib.Track?>?>> AreLong(this global::aweXpect.IAsyncEnumerableItems<global::Lib.Track?> items)");
 		await That(result.Generated).Contains("!(item is null) && global::Lib.ThatTrack.IsLong(item)").Exactly(2)
 			.Because("a null item does not match");
+	}
+
+	[Test]
+	public async Task RequiresUnreferencedAndDynamicCode_ShouldBeForwardedToTheExpectations()
+	{
+		GeneratorRunner.GeneratorResult result = RunOn(
+			"""
+			[GenerateCollectionExpectation("AreZero", "is zero", "are zero", NullableOverload = false)]
+			[RequiresUnreferencedCode("Reads members.", Url = "https://example.com/trim")]
+			[RequiresDynamicCode("Emits code.")]
+			private static bool IsZero(int value) => value == 0;
+			""");
+
+		await ThatCompiles(result);
+		await ThatContainsLines(result,
+			"""
+				[global::System.Diagnostics.CodeAnalysis.RequiresUnreferencedCodeAttribute("Reads members.", Url = "https://example.com/trim")]
+				[global::System.Diagnostics.CodeAnalysis.RequiresDynamicCodeAttribute("Emits code.")]
+				public static global::aweXpect.Results.AndOrResult<global::System.Collections.Generic.IEnumerable<int>, global::aweXpect.Core.IThat<global::System.Collections.Generic.IEnumerable<int>?>> AreZero(this global::aweXpect.IEnumerableItems<int> items)
+			""");
+		await ThatContainsLines(result,
+			"""
+			#if NET5_0_OR_GREATER
+				[global::System.Diagnostics.CodeAnalysis.UnconditionalSuppressMessage("Trimming", "IL2026", Justification = "The expectations require unreferenced code like the predicate.")]
+				[global::System.Diagnostics.CodeAnalysis.UnconditionalSuppressMessage("AOT", "IL3050", Justification = "The expectations require dynamic code like the predicate.")]
+			#endif
+				private sealed class IsZero_GeneratedItemsConstraint<TCollection>
+			""");
 	}
 
 	[Test]
