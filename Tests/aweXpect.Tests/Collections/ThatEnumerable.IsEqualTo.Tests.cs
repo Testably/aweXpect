@@ -3649,6 +3649,36 @@ public sealed partial class ThatEnumerable
 
 				await That(Act).DoesNotThrow();
 			}
+
+			[Test]
+			public async Task WhenExpectedContainsNull_ShouldFail()
+			{
+				IEnumerable<string?> subject = ["a", "b",];
+				string?[] expected = ["a", null,];
+
+				async Task Act()
+					=> await That(subject).IsEqualTo(expected);
+
+				await That(Act).Throws<FailException>()
+					.WithMessage("""
+					             Expected that subject
+					             is equal to collection expected in order,
+					             but it contained item "b" at index 1 instead of <null>
+
+					             Collection:
+					             [
+					               "a",
+					               "b"
+					             ]
+
+					             Expected:
+					             [
+					               "a",
+					               <null>
+					             ]
+					             """)
+					.Because("a null item must be shown as null, not as an empty value");
+			}
 		}
 
 		public sealed class NegatedTests

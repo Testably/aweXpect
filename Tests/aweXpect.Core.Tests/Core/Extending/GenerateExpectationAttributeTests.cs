@@ -372,6 +372,21 @@ public sealed class GenerateExpectationAttributeTests
 	}
 
 	[Test]
+	public async Task PredicateThrows_ShouldThrowTheOriginalExceptionWithItsStackTrace()
+	{
+		int subject = -1;
+
+		async Task Act()
+			=> await That(subject).IsASingleDigit();
+
+		await That(Act).Throws<ArgumentOutOfRangeException>()
+			.WithParamName("value").And
+			.WithMessage("must not be negative*").AsWildcard().And
+			.Whose(e => e.StackTrace, stackTrace => stackTrace.Contains("IsSingleDigit"))
+			.Because("the exception of the predicate must not be reduced to its type name");
+	}
+
+	[Test]
 	public async Task Result_ShouldDescribeTheSubject()
 	{
 		Account subject = new("Alice", 1);

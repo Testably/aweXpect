@@ -100,6 +100,53 @@ public sealed partial class ThatGeneric
 			}
 
 			[Test]
+			public async Task WhenPredicateRunsAFailingExpectation_ShouldFailWithItsFailureAsInnerException()
+			{
+				Other subject = new();
+
+				bool HasValueOne(Other other)
+				{
+					That(other.Value).IsEqualTo(1).GetAwaiter().GetResult();
+					return true;
+				}
+
+				async Task Act()
+					=> await That(subject).Satisfies(HasValueOne);
+
+				await That(Act).Throws<FailException>()
+					.WithMessage("""
+					             Expected that subject
+					             satisfies HasValueOne,
+					             but the predicate did throw a FailException:
+					             """).AsPrefix().And
+					.Whose(e => e.InnerException, i => i.Is<FailException>())
+					.Because("a failing expectation inside the predicate must fail the outer expectation instead of being taken for a pass");
+			}
+
+			[Test]
+			public async Task WhenPredicateRunsAFailingExpectation_WhenNegated_ShouldAlsoFail()
+			{
+				Other subject = new();
+
+				bool HasValueOne(Other other)
+				{
+					That(other.Value).IsEqualTo(1).GetAwaiter().GetResult();
+					return true;
+				}
+
+				async Task Act()
+					=> await That(subject).DoesNotSatisfy(HasValueOne);
+
+				await That(Act).Throws<FailException>()
+					.WithMessage("""
+					             Expected that subject
+					             does not satisfy HasValueOne,
+					             but the predicate did throw a FailException:
+					             """).AsPrefix()
+					.Because("a failing expectation inside the predicate answered nothing, so it must not make the negation pass");
+			}
+
+			[Test]
 			public async Task WhenMessageOfThePredicateExceptionThrows_ShouldFailWithAPlaceholderForTheMessage()
 			{
 				ThrowingMessageException exception = new();
