@@ -1986,6 +1986,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
         "message": "fix: reset the parsed document when re-validating XML (#2301)"
+      },
+      {
+        "sha": "8f628f1da8d15fe742341d6313b46d1c6b7bacd6",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
+        "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
       }
     ],
     "labels": [
@@ -2319,7 +2325,8 @@ window.BENCHMARK_DATA = {
       "ae38274b",
       "d03cf4dd",
       "f803268c",
-      "4b4452c4"
+      "4b4452c4",
+      "8f628f1d"
     ],
     "datasets": [
       {
@@ -2656,7 +2663,8 @@ window.BENCHMARK_DATA = {
           567.525539334615,
           389.64030269214084,
           353.0083004951477,
-          712.4638949121747
+          712.4638949121747,
+          477.07133327211653
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2880,6 +2888,7 @@ window.BENCHMARK_DATA = {
           368,
           368,
           368,
+          544,
           544,
           544,
           544,
@@ -3343,7 +3352,8 @@ window.BENCHMARK_DATA = {
           608.7846443812052,
           501.65214913686117,
           485.8406025813176,
-          849.2733896119254
+          849.2733896119254,
+          573.1677780151367
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3355,6 +3365,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1248,
           1248,
           1248,
           1248,
@@ -5685,6 +5696,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
         "message": "fix: reset the parsed document when re-validating XML (#2301)"
+      },
+      {
+        "sha": "8f628f1da8d15fe742341d6313b46d1c6b7bacd6",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
+        "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
       }
     ],
     "labels": [
@@ -6018,7 +6035,8 @@ window.BENCHMARK_DATA = {
       "ae38274b",
       "d03cf4dd",
       "f803268c",
-      "4b4452c4"
+      "4b4452c4",
+      "8f628f1d"
     ],
     "datasets": [
       {
@@ -6355,7 +6373,8 @@ window.BENCHMARK_DATA = {
           80.20414616266886,
           56.60086722459112,
           51.04496173773493,
-          99.33199625015259
+          99.33199625015259,
+          66.76561251481374
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6502,6 +6521,7 @@ window.BENCHMARK_DATA = {
           296,
           296,
           296,
+          168,
           168,
           168,
           168,
@@ -7042,7 +7062,8 @@ window.BENCHMARK_DATA = {
           166.49546817143758,
           123.95860028266907,
           119.11608226299286,
-          214.59354044840887
+          214.59354044840887,
+          155.537939675649
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -7054,6 +7075,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1032,
           1032,
           1032,
           1032,
@@ -9384,6 +9406,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
         "message": "fix: reset the parsed document when re-validating XML (#2301)"
+      },
+      {
+        "sha": "8f628f1da8d15fe742341d6313b46d1c6b7bacd6",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
+        "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
       }
     ],
     "labels": [
@@ -9717,7 +9745,8 @@ window.BENCHMARK_DATA = {
       "ae38274b",
       "d03cf4dd",
       "f803268c",
-      "4b4452c4"
+      "4b4452c4",
+      "8f628f1d"
     ],
     "datasets": [
       {
@@ -10054,7 +10083,8 @@ window.BENCHMARK_DATA = {
           1106.220397822062,
           944.4836021150861,
           914.8783536275228,
-          1775.764860534668
+          1775.764860534668,
+          1125.3415808359782
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -10249,6 +10279,7 @@ window.BENCHMARK_DATA = {
           1808,
           1808,
           1808,
+          1856,
           1856,
           1856,
           1856,
@@ -10741,7 +10772,8 @@ window.BENCHMARK_DATA = {
           1020.2258594512939,
           843.386545308431,
           808.8735158284505,
-          1452.2992285410562
+          1452.2992285410562,
+          1060.1312438964844
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -11082,6 +11114,7 @@ window.BENCHMARK_DATA = {
           1864,
           1864,
           1864,
+          1953,
           1953,
           1953
         ],
@@ -13023,6 +13056,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
         "message": "fix: reset the parsed document when re-validating XML (#2301)"
+      },
+      {
+        "sha": "8f628f1da8d15fe742341d6313b46d1c6b7bacd6",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
+        "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
       }
     ],
     "labels": [
@@ -13346,7 +13385,8 @@ window.BENCHMARK_DATA = {
       "ae38274b",
       "d03cf4dd",
       "f803268c",
-      "4b4452c4"
+      "4b4452c4",
+      "8f628f1d"
     ],
     "datasets": [
       {
@@ -13673,7 +13713,8 @@ window.BENCHMARK_DATA = {
           1701.3117200215659,
           1390.9957060132708,
           1332.907747777303,
-          2638.745821126302
+          2638.745821126302,
+          1678.2589005788168
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -13858,6 +13899,7 @@ window.BENCHMARK_DATA = {
           3104,
           3104,
           3104,
+          3152,
           3152,
           3152,
           3152,
@@ -14340,7 +14382,8 @@ window.BENCHMARK_DATA = {
           2608.838507788522,
           2133.6574589655947,
           2078.197873335618,
-          3888.985195704869
+          3888.985195704869,
+          2618.38756275177
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -14672,6 +14715,7 @@ window.BENCHMARK_DATA = {
           3977,
           3980,
           3981,
+          3980,
           3980
         ],
         "borderColor": "#FF671B",
@@ -16612,6 +16656,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
         "message": "fix: reset the parsed document when re-validating XML (#2301)"
+      },
+      {
+        "sha": "8f628f1da8d15fe742341d6313b46d1c6b7bacd6",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
+        "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
       }
     ],
     "labels": [
@@ -16935,7 +16985,8 @@ window.BENCHMARK_DATA = {
       "ae38274b",
       "d03cf4dd",
       "f803268c",
-      "4b4452c4"
+      "4b4452c4",
+      "8f628f1d"
     ],
     "datasets": [
       {
@@ -17262,7 +17313,8 @@ window.BENCHMARK_DATA = {
           261.24629062016805,
           196.75394913128443,
           172.60461917945318,
-          347.07397346496583
+          347.07397346496583,
+          239.3404772122701
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -17399,6 +17451,7 @@ window.BENCHMARK_DATA = {
           696,
           696,
           696,
+          568,
           568,
           568,
           568,
@@ -17929,7 +17982,8 @@ window.BENCHMARK_DATA = {
           1551.9099646250406,
           1331.6421566009521,
           1182.5016613006592,
-          2163.916928100586
+          2163.916928100586,
+          1587.647071456909
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -17941,6 +17995,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          3288,
           3288,
           3288,
           3288,
@@ -20201,6 +20256,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:53:48 2026 \u002B0100",
         "message": "fix: reset the parsed document when re-validating XML (#2301)"
+      },
+      {
+        "sha": "8f628f1da8d15fe742341d6313b46d1c6b7bacd6",
+        "author": "Valentin Breu\u00DF",
+        "date": "Sat Dec 19 15:57:09 2026 \u002B0100",
+        "message": "fix: prepare the name comparison of a single method or constructor parameter per evaluation (#2303)"
       }
     ],
     "labels": [
@@ -20524,7 +20585,8 @@ window.BENCHMARK_DATA = {
       "ae38274b",
       "d03cf4dd",
       "f803268c",
-      "4b4452c4"
+      "4b4452c4",
+      "8f628f1d"
     ],
     "datasets": [
       {
@@ -20851,7 +20913,8 @@ window.BENCHMARK_DATA = {
           1660.6943655747634,
           1494.5626480919975,
           1370.7936436789375,
-          2723.890190941947
+          2723.890190941947,
+          1771.6964907328288
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -21132,6 +21195,7 @@ window.BENCHMARK_DATA = {
           2752,
           2752,
           2752,
+          2760,
           2760,
           2760,
           2760,
@@ -21518,7 +21582,8 @@ window.BENCHMARK_DATA = {
           191522.80188802083,
           164888.25799153646,
           170848.45068359375,
-          298640.7409830729
+          298640.7409830729,
+          207593.96949869793
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -21850,7 +21915,8 @@ window.BENCHMARK_DATA = {
           17528,
           17574,
           17576,
-          17719
+          17719,
+          17577
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
