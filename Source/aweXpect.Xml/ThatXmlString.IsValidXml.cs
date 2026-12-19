@@ -91,6 +91,7 @@ public static partial class ThatXmlString
 		{
 			Actual = actual;
 			_containsDtd = false;
+			_document = null;
 			_parseError = null;
 			if (actual is null)
 			{
