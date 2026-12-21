@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Equivalency": {
     "commits": [
       {
-        "sha": "2ad6489b85b79a8a00577498cdb2fee06d33c531",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 14:23:39 2026 \u002B0100",
-        "message": "refactor: use the music theme in all benchmarks (#2248)"
-      },
-      {
         "sha": "727c55200144c4b559f50bd9d671be1d102cd840",
         "author": "Valentin Breu\u00DF",
         "date": "Sun Nov 15 14:25:03 2026 \u002B0100",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
-      "2ad6489b",
       "727c5520",
       "c7e470c5",
       "c3a5defc",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          11283.176567077637,
           7786.337127685547,
           10881.961720784506,
           7725.828825730544,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           10697.556829833984,
           10916.883131917317,
           8209.270757039389,
-          5559.395075988769
+          5559.395075988769,
+          5832.089717610677
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          379907.243359375,
           258089.2572544643,
           354188.12906901044,
           265978.758203125,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           372299.67030552455,
           363207.27415364585,
           304182.5669320914,
-          187846.36181640625
+          187846.36181640625,
+          219930.2960611979
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -545,7 +545,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          590292,
           590288,
           590292,
           590288,
@@ -594,7 +593,8 @@ window.BENCHMARK_DATA = {
           590287,
           590287,
           590226,
-          590288
+          590288,
+          590224
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -609,7 +609,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          20830.950709416316,
           14015.054443359375,
           19971.056040445965,
           14666.130574544271,
@@ -658,7 +657,8 @@ window.BENCHMARK_DATA = {
           19330.291029866537,
           19400.820518493652,
           17986.25627572196,
-          10290.4337111253
+          10290.4337111253,
+          13575.962999471029
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -710,7 +710,6 @@ window.BENCHMARK_DATA = {
           15680,
           15680,
           15680,
-          15680,
           15712,
           15712,
           15712,
@@ -719,7 +718,8 @@ window.BENCHMARK_DATA = {
           15712,
           15712,
           15712,
-          15712
+          15712,
+          15608
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -734,12 +734,6 @@ window.BENCHMARK_DATA = {
   },
   "ItemsCount_AtLeast": {
     "commits": [
-      {
-        "sha": "2ad6489b85b79a8a00577498cdb2fee06d33c531",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 14:23:39 2026 \u002B0100",
-        "message": "refactor: use the music theme in all benchmarks (#2248)"
-      },
       {
         "sha": "727c55200144c4b559f50bd9d671be1d102cd840",
         "author": "Valentin Breu\u00DF",
@@ -1033,10 +1027,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
-      "2ad6489b",
       "727c5520",
       "c7e470c5",
       "c3a5defc",
@@ -1085,14 +1084,14 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          303.5646327336629,
           168.0652672926585,
           217.65196855862936,
           186.15514845848082,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           233.51476287841797,
           216.30904410566603,
           233.9756893157959,
-          121.33786915143331
+          121.33786915143331,
+          162.08164213498432
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1217,7 +1217,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          483.2353582382202,
           412.47844044367474,
           480.7244559015547,
           446.40052808125813,
@@ -1266,7 +1265,8 @@ window.BENCHMARK_DATA = {
           474.8600079218547,
           496.6719290415446,
           611.8271979649861,
-          277.09891478220624
+          277.09891478220624,
+          425.79640064239504
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1342,7 +1342,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          384.14970305987765,
           289.0543597085135,
           367.9972962966332,
           306.8319716453552,
@@ -1391,7 +1390,8 @@ window.BENCHMARK_DATA = {
           393.36731392996654,
           395.8058328287942,
           441.9496348454402,
-          218.84298929146357
+          218.84298929146357,
+          219.25274385724748
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -1420,7 +1420,6 @@ window.BENCHMARK_DATA = {
           1064,
           1064,
           1064,
-          1064,
           1048,
           1048,
           1048,
@@ -1452,7 +1451,8 @@ window.BENCHMARK_DATA = {
           1080,
           1080,
           1080,
-          1080
+          1080,
+          976
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -1467,12 +1467,6 @@ window.BENCHMARK_DATA = {
   },
   "Int_GreaterThan": {
     "commits": [
-      {
-        "sha": "2ad6489b85b79a8a00577498cdb2fee06d33c531",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 14:23:39 2026 \u002B0100",
-        "message": "refactor: use the music theme in all benchmarks (#2248)"
-      },
       {
         "sha": "727c55200144c4b559f50bd9d671be1d102cd840",
         "author": "Valentin Breu\u00DF",
@@ -1766,10 +1760,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
-      "2ad6489b",
       "727c5520",
       "c7e470c5",
       "c3a5defc",
@@ -1818,14 +1817,14 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          107.30825151602427,
           78.49626001944908,
           98.32832570586886,
           84.96287916501363,
@@ -1874,7 +1873,8 @@ window.BENCHMARK_DATA = {
           107.56675700040964,
           113.02378249168396,
           114.88005958398183,
-          54.612467547257744
+          54.612467547257744,
+          78.96040107409159
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1950,7 +1950,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          271.2481350558145,
           198.73417064348857,
           229.67377734184265,
           203.41069771693304,
@@ -1999,7 +1998,8 @@ window.BENCHMARK_DATA = {
           242.88161655834742,
           246.23566246032715,
           337.14618434906004,
-          138.28296157519023
+          138.28296157519023,
+          221.9711836973826
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2075,7 +2075,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          260.09573596318563,
           179.4108293567385,
           227.31986233393351,
           191.5358113875756,
@@ -2124,7 +2123,8 @@ window.BENCHMARK_DATA = {
           235.7870307649885,
           247.4632404645284,
           260.725079758962,
-          137.17037472724914
+          137.17037472724914,
+          125.797816046079
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -2176,7 +2176,6 @@ window.BENCHMARK_DATA = {
           776,
           776,
           776,
-          776,
           808,
           808,
           808,
@@ -2185,7 +2184,8 @@ window.BENCHMARK_DATA = {
           808,
           808,
           808,
-          808
+          808,
+          704
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -2200,12 +2200,6 @@ window.BENCHMARK_DATA = {
   },
   "String": {
     "commits": [
-      {
-        "sha": "2ad6489b85b79a8a00577498cdb2fee06d33c531",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 14:23:39 2026 \u002B0100",
-        "message": "refactor: use the music theme in all benchmarks (#2248)"
-      },
       {
         "sha": "727c55200144c4b559f50bd9d671be1d102cd840",
         "author": "Valentin Breu\u00DF",
@@ -2499,10 +2493,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
-      "2ad6489b",
       "727c5520",
       "c7e470c5",
       "c3a5defc",
@@ -2551,14 +2550,14 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          202.3151956399282,
           162.62540231432234,
           197.35337411562602,
           157.78079107602437,
@@ -2607,7 +2606,8 @@ window.BENCHMARK_DATA = {
           215.07709321975707,
           205.63057969411213,
           219.2038471698761,
-          107.51550953388214
+          107.51550953388214,
+          146.96421485287803
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2683,7 +2683,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          540.6407905578614,
           407.59209408078874,
           496.98234330690826,
           434.304903779711,
@@ -2732,7 +2731,8 @@ window.BENCHMARK_DATA = {
           496.5583695093791,
           509.17111320495604,
           677.5661200795855,
-          260.95212704340616
+          260.95212704340616,
+          422.46511789468616
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2808,7 +2808,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          328.47749315897624,
           278.11150588989256,
           327.1862882886614,
           274.79039777119954,
@@ -2857,7 +2856,8 @@ window.BENCHMARK_DATA = {
           331.39940989812214,
           340.68509697914124,
           383.2458731969198,
-          168.8783946954287
+          168.8783946954287,
+          196.4903660138448
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -2909,7 +2909,6 @@ window.BENCHMARK_DATA = {
           912,
           912,
           912,
-          912,
           944,
           944,
           944,
@@ -2918,7 +2917,8 @@ window.BENCHMARK_DATA = {
           944,
           944,
           944,
-          944
+          944,
+          840
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -2933,12 +2933,6 @@ window.BENCHMARK_DATA = {
   },
   "StringArray": {
     "commits": [
-      {
-        "sha": "2ad6489b85b79a8a00577498cdb2fee06d33c531",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 14:23:39 2026 \u002B0100",
-        "message": "refactor: use the music theme in all benchmarks (#2248)"
-      },
       {
         "sha": "727c55200144c4b559f50bd9d671be1d102cd840",
         "author": "Valentin Breu\u00DF",
@@ -3232,10 +3226,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
-      "2ad6489b",
       "727c5520",
       "c7e470c5",
       "c3a5defc",
@@ -3284,14 +3283,14 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          705.49670530955,
           554.0093506971995,
           674.8004852022443,
           549.8889215333121,
@@ -3340,7 +3339,8 @@ window.BENCHMARK_DATA = {
           677.8765443166097,
           669.1809658050537,
           610.1322099685669,
-          352.93166675567625
+          352.93166675567625,
+          449.2642294247945
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3416,7 +3416,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1348.664133199056,
           1122.1278003692628,
           1304.1927871704102,
           1149.5122067769369,
@@ -3465,7 +3464,8 @@ window.BENCHMARK_DATA = {
           1325.0274977002825,
           1342.9171071370442,
           1540.2555304307205,
-          707.5891544977824
+          707.5891544977824,
+          1026.928551864624
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3541,7 +3541,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          650.7082723617553,
           495.65020847320557,
           641.3451243914091,
           525.4735500471933,
@@ -3590,7 +3589,8 @@ window.BENCHMARK_DATA = {
           630.3915491898855,
           641.4202173233032,
           685.1981107166836,
-          319.4735478401184
+          319.4735478401184,
+          391.06722021102905
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -3619,7 +3619,6 @@ window.BENCHMARK_DATA = {
           1264,
           1264,
           1264,
-          1264,
           1248,
           1248,
           1248,
@@ -3651,7 +3650,8 @@ window.BENCHMARK_DATA = {
           1280,
           1280,
           1280,
-          1280
+          1280,
+          1176
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -3666,12 +3666,6 @@ window.BENCHMARK_DATA = {
   },
   "StringArrayInAnyOrder": {
     "commits": [
-      {
-        "sha": "2ad6489b85b79a8a00577498cdb2fee06d33c531",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 14:23:39 2026 \u002B0100",
-        "message": "refactor: use the music theme in all benchmarks (#2248)"
-      },
       {
         "sha": "727c55200144c4b559f50bd9d671be1d102cd840",
         "author": "Valentin Breu\u00DF",
@@ -3965,10 +3959,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
-      "2ad6489b",
       "727c5520",
       "c7e470c5",
       "c3a5defc",
@@ -4017,14 +4016,14 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          715.5455803871155,
           532.9337760380337,
           657.8301407496134,
           537.1877356937954,
@@ -4073,7 +4072,8 @@ window.BENCHMARK_DATA = {
           681.4032913208008,
           663.0588651384626,
           625.1941403071086,
-          340.58627118383134
+          340.58627118383134,
+          450.48701283137
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -4149,7 +4149,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          28389.67851139949,
           16239.23378499349,
           26813.661420549666,
           16505.567576090496,
@@ -4198,7 +4197,8 @@ window.BENCHMARK_DATA = {
           27520.21222795759,
           26935.251172746932,
           18515.204747517902,
-          10315.546529134115
+          10315.546529134115,
+          13306.166884358723
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4215,7 +4215,6 @@ window.BENCHMARK_DATA = {
           33367,
           33367,
           33367,
-          33367,
           33365,
           33367,
           33367,
@@ -4259,7 +4258,8 @@ window.BENCHMARK_DATA = {
           33367,
           33367,
           33361,
-          33367
+          33367,
+          33361
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4274,7 +4274,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          783.8583316167195,
           600.3010859807332,
           781.7243994932908,
           590.4581829479763,
@@ -4323,7 +4322,8 @@ window.BENCHMARK_DATA = {
           792.4163281758626,
           802.2828937258039,
           801.7933205877032,
-          383.1434587410518
+          383.1434587410518,
+          470.9273384730021
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -4352,7 +4352,6 @@ window.BENCHMARK_DATA = {
           1408,
           1408,
           1408,
-          1408,
           1392,
           1392,
           1392,
@@ -4384,7 +4383,8 @@ window.BENCHMARK_DATA = {
           1424,
           1424,
           1424,
-          1424
+          1424,
+          1320
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -4399,12 +4399,6 @@ window.BENCHMARK_DATA = {
   },
   "EventTriggered": {
     "commits": [
-      {
-        "sha": "2ad6489b85b79a8a00577498cdb2fee06d33c531",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 14:23:39 2026 \u002B0100",
-        "message": "refactor: use the music theme in all benchmarks (#2248)"
-      },
       {
         "sha": "727c55200144c4b559f50bd9d671be1d102cd840",
         "author": "Valentin Breu\u00DF",
@@ -4698,10 +4692,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
-      "2ad6489b",
       "727c5520",
       "c7e470c5",
       "c3a5defc",
@@ -4750,14 +4749,14 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          706.3446550369263,
           492.8691775639852,
           687.819206682841,
           522.3063416163127,
@@ -4806,7 +4805,8 @@ window.BENCHMARK_DATA = {
           611.6593796866281,
           697.5193525041852,
           665.9260190817026,
-          354.4219729716961
+          354.4219729716961,
+          477.49361483256024
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -4882,7 +4882,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          84306.33377278646,
           54605.64956665039,
           81312.55045572917,
           53907.07500813802,
@@ -4931,7 +4930,8 @@ window.BENCHMARK_DATA = {
           82262.93078613281,
           84889.93739420573,
           34771.7789469401,
-          28361.078713553292
+          28361.078713553292,
+          30053.066174316406
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4943,7 +4943,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          5252,
           5256,
           5252,
           5256,
@@ -4992,6 +4991,7 @@ window.BENCHMARK_DATA = {
           5252,
           5252,
           5256,
+          5256,
           5256
         ],
         "borderColor": "#FF671B",
@@ -5007,12 +5007,6 @@ window.BENCHMARK_DATA = {
   },
   "Satisfies": {
     "commits": [
-      {
-        "sha": "2ad6489b85b79a8a00577498cdb2fee06d33c531",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 14:23:39 2026 \u002B0100",
-        "message": "refactor: use the music theme in all benchmarks (#2248)"
-      },
       {
         "sha": "727c55200144c4b559f50bd9d671be1d102cd840",
         "author": "Valentin Breu\u00DF",
@@ -5306,10 +5300,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
-      "2ad6489b",
       "727c5520",
       "c7e470c5",
       "c3a5defc",
@@ -5358,14 +5357,14 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          130.17936023076376,
           101.87161766565762,
           125.95900718982404,
           101.02712866465251,
@@ -5414,7 +5413,8 @@ window.BENCHMARK_DATA = {
           133.41627151171366,
           142.5683666666349,
           162.93281265667505,
-          67.39919919967652
+          67.39919919967652,
+          101.9377474308014
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -5490,7 +5490,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          31607.925154622397,
           15258.472881062826,
           31007.543326822917,
           15137.068521118164,
@@ -5539,7 +5538,8 @@ window.BENCHMARK_DATA = {
           31006.73505452474,
           31226.43161621094,
           17207.061641148157,
-          9508.564769199917
+          9508.564769199917,
+          13295.836955479213
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -5551,7 +5551,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          5614,
           5615,
           5614,
           5615,
@@ -5600,7 +5599,8 @@ window.BENCHMARK_DATA = {
           5614,
           5614,
           5614,
-          5615
+          5615,
+          5614
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -5615,7 +5615,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          245.83721437454224,
           178.8823502222697,
           228.49766694582425,
           186.3753058274587,
@@ -5664,7 +5663,8 @@ window.BENCHMARK_DATA = {
           237.04662812550862,
           250.97552936417716,
           262.17432788213097,
-          121.76223955835614
+          121.76223955835614,
+          104.98312883377075
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -5716,7 +5716,6 @@ window.BENCHMARK_DATA = {
           712,
           712,
           712,
-          712,
           744,
           744,
           744,
@@ -5725,7 +5724,8 @@ window.BENCHMARK_DATA = {
           744,
           744,
           744,
-          744
+          744,
+          640
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -5740,12 +5740,6 @@ window.BENCHMARK_DATA = {
   },
   "Contains": {
     "commits": [
-      {
-        "sha": "2ad6489b85b79a8a00577498cdb2fee06d33c531",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 14:23:39 2026 \u002B0100",
-        "message": "refactor: use the music theme in all benchmarks (#2248)"
-      },
       {
         "sha": "727c55200144c4b559f50bd9d671be1d102cd840",
         "author": "Valentin Breu\u00DF",
@@ -6039,10 +6033,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
-      "2ad6489b",
       "727c5520",
       "c7e470c5",
       "c3a5defc",
@@ -6091,14 +6090,14 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          286.44761063502386,
           246.1709875424703,
           284.61304102625166,
           241.54267149705154,
@@ -6147,7 +6146,8 @@ window.BENCHMARK_DATA = {
           293.2609171526773,
           320.3941297213236,
           294.8271934191386,
-          149.64254547754925
+          149.64254547754925,
+          213.8728511651357
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6223,7 +6223,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          413.2564380645752,
           317.1174627031599,
           368.5629457405635,
           333.6179276784261,
@@ -6272,7 +6271,8 @@ window.BENCHMARK_DATA = {
           376.9626081784566,
           391.1210715611776,
           494.96131304332187,
-          228.53537288078894
+          228.53537288078894,
+          337.6277996381124
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -6348,7 +6348,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          414.16840216318764,
           322.9714773098628,
           396.0151017506917,
           344.2480423927307,
@@ -6397,7 +6396,8 @@ window.BENCHMARK_DATA = {
           409.92121481895447,
           398.61164677937825,
           420.21378810065136,
-          214.6023304095635
+          214.6023304095635,
+          207.43681742350262
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -6426,7 +6426,6 @@ window.BENCHMARK_DATA = {
           848,
           848,
           848,
-          848,
           832,
           832,
           832,
@@ -6458,7 +6457,8 @@ window.BENCHMARK_DATA = {
           864,
           864,
           864,
-          864
+          864,
+          760
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -6473,12 +6473,6 @@ window.BENCHMARK_DATA = {
   },
   "Multiple": {
     "commits": [
-      {
-        "sha": "2ad6489b85b79a8a00577498cdb2fee06d33c531",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 14:23:39 2026 \u002B0100",
-        "message": "refactor: use the music theme in all benchmarks (#2248)"
-      },
       {
         "sha": "727c55200144c4b559f50bd9d671be1d102cd840",
         "author": "Valentin Breu\u00DF",
@@ -6772,10 +6766,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
-      "2ad6489b",
       "727c5520",
       "c7e470c5",
       "c3a5defc",
@@ -6824,14 +6823,14 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          710.7851082938058,
           556.8829371588571,
           691.4784773508708,
           557.4930598395212,
@@ -6880,7 +6879,8 @@ window.BENCHMARK_DATA = {
           697.354755783081,
           718.4299570083618,
           728.5915816170829,
-          368.2956239836557
+          368.2956239836557,
+          510.8952943166097
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6956,7 +6956,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1856.8427927834648,
           1469.3988891601562,
           1838.6735764821372,
           1551.410796991984,
@@ -7005,7 +7004,8 @@ window.BENCHMARK_DATA = {
           1846.54512991224,
           1927.850388935634,
           2239.939832305908,
-          985.381856918335
+          985.381856918335,
+          1462.3211306254068
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -7081,7 +7081,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          922.0684377670289,
           755.316841670445,
           868.8201722417559,
           727.7141534169515,
@@ -7130,7 +7129,8 @@ window.BENCHMARK_DATA = {
           1200.4019095102947,
           1232.5726139068604,
           1292.7994585673014,
-          593.9916819163731
+          593.9916819163731,
+          576.3155657904489
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -7182,7 +7182,6 @@ window.BENCHMARK_DATA = {
           2240,
           2240,
           2240,
-          2240,
           3008,
           3008,
           3008,
@@ -7191,7 +7190,8 @@ window.BENCHMARK_DATA = {
           3008,
           3008,
           3008,
-          3008
+          3008,
+          2016
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -7206,12 +7206,6 @@ window.BENCHMARK_DATA = {
   },
   "Throws": {
     "commits": [
-      {
-        "sha": "2ad6489b85b79a8a00577498cdb2fee06d33c531",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 14:23:39 2026 \u002B0100",
-        "message": "refactor: use the music theme in all benchmarks (#2248)"
-      },
       {
         "sha": "727c55200144c4b559f50bd9d671be1d102cd840",
         "author": "Valentin Breu\u00DF",
@@ -7505,10 +7499,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
-      "2ad6489b",
       "727c5520",
       "c7e470c5",
       "c3a5defc",
@@ -7557,14 +7556,14 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          11929.802173614502,
           8559.004533894857,
           12027.176817673902,
           8491.38618687221,
@@ -7613,7 +7612,8 @@ window.BENCHMARK_DATA = {
           12131.348399861654,
           11809.145261492047,
           9762.846333821615,
-          5838.833795674642
+          5838.833795674642,
+          7289.328605143229
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -7689,7 +7689,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          40882.51792689732,
           26695.802193196614,
           38801.17606201172,
           27088.379738943917,
@@ -7738,7 +7737,8 @@ window.BENCHMARK_DATA = {
           42256.20699201311,
           41721.607764610875,
           32484.915387834822,
-          17877.14550374349
+          17877.14550374349,
+          24180.052665201823
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -7760,7 +7760,6 @@ window.BENCHMARK_DATA = {
           18609,
           18609,
           18609,
-          18609,
           18608,
           18609,
           18609,
@@ -7799,7 +7798,8 @@ window.BENCHMARK_DATA = {
           18609,
           18609,
           18609,
-          18609
+          18609,
+          18608
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -7814,7 +7814,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          10593.936210123698,
           7785.221122154822,
           10566.155667622885,
           7869.198741367885,
@@ -7863,7 +7862,8 @@ window.BENCHMARK_DATA = {
           10733.503689357212,
           10753.40680367606,
           9106.363959757487,
-          5629.274173482259
+          5629.274173482259,
+          6730.577660624186
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -7915,7 +7915,6 @@ window.BENCHMARK_DATA = {
           1824,
           1824,
           1824,
-          1824,
           1888,
           1888,
           1888,
@@ -7924,7 +7923,8 @@ window.BENCHMARK_DATA = {
           1888,
           1888,
           1888,
-          1888
+          1888,
+          1912
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -7939,12 +7939,6 @@ window.BENCHMARK_DATA = {
   },
   "ThrowsAsync": {
     "commits": [
-      {
-        "sha": "2ad6489b85b79a8a00577498cdb2fee06d33c531",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 14:23:39 2026 \u002B0100",
-        "message": "refactor: use the music theme in all benchmarks (#2248)"
-      },
       {
         "sha": "727c55200144c4b559f50bd9d671be1d102cd840",
         "author": "Valentin Breu\u00DF",
@@ -8238,10 +8232,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
-      "2ad6489b",
       "727c5520",
       "c7e470c5",
       "c3a5defc",
@@ -8290,14 +8289,14 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          11587.241180419922,
           8003.931792039138,
           11639.7933077131,
           8001.52154976981,
@@ -8346,7 +8345,8 @@ window.BENCHMARK_DATA = {
           11831.157851082939,
           11680.128120422363,
           9444.280400594076,
-          5587.34765625
+          5587.34765625,
+          6919.465712483724
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -8422,7 +8422,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          59315.206970214844,
           38092.64940098354,
           56675.02381310096,
           38979.9505746024,
@@ -8471,7 +8470,8 @@ window.BENCHMARK_DATA = {
           60812.80733235677,
           59087.26255915715,
           46505.321713961086,
-          25759.431374104817
+          25759.431374104817,
+          34781.35153808594
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -8528,8 +8528,8 @@ window.BENCHMARK_DATA = {
           23553,
           23553,
           23553,
-          23553,
           23554,
+          23553,
           23553,
           23553,
           23553
@@ -8547,7 +8547,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          20958.612368070164,
           15323.596151498648,
           20881.989292689734,
           15288.179001871746,
@@ -8596,7 +8595,8 @@ window.BENCHMARK_DATA = {
           21138.085946219308,
           21049.066040039062,
           18030.01418457031,
-          11126.129321758564
+          11126.129321758564,
+          13208.871669514974
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -8648,7 +8648,6 @@ window.BENCHMARK_DATA = {
           2920,
           2920,
           2920,
-          2920,
           2992,
           2992,
           2992,
@@ -8657,7 +8656,8 @@ window.BENCHMARK_DATA = {
           2992,
           2992,
           2992,
-          2992
+          2992,
+          3064
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -8672,12 +8672,6 @@ window.BENCHMARK_DATA = {
   },
   "Int_IsOneOf": {
     "commits": [
-      {
-        "sha": "2ad6489b85b79a8a00577498cdb2fee06d33c531",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 14:23:39 2026 \u002B0100",
-        "message": "refactor: use the music theme in all benchmarks (#2248)"
-      },
       {
         "sha": "727c55200144c4b559f50bd9d671be1d102cd840",
         "author": "Valentin Breu\u00DF",
@@ -8971,10 +8965,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
-      "2ad6489b",
       "727c5520",
       "c7e470c5",
       "c3a5defc",
@@ -9023,14 +9022,14 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          196.98170164426168,
           159.18266547520955,
           189.9601080417633,
           165.9237376689911,
@@ -9079,7 +9078,8 @@ window.BENCHMARK_DATA = {
           190.44916476806006,
           195.99853450457255,
           163.20035391587479,
-          111.77493939949916
+          111.77493939949916,
+          127.29110924402873
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -9155,7 +9155,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          227.73593422571818,
           172.57184551556904,
           203.53131119410196,
           176.31545532544453,
@@ -9204,7 +9203,8 @@ window.BENCHMARK_DATA = {
           200.54477888743082,
           203.69742669378007,
           278.76618109430586,
-          129.38735717137655
+          129.38735717137655,
+          194.63044834136963
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -9280,7 +9280,6 @@ window.BENCHMARK_DATA = {
         "label": "TUnit time",
         "unit": "ns",
         "data": [
-          366.35662943522135,
           190.24208639349257,
           345.5947124276842,
           196.43688634725717,
@@ -9329,7 +9328,8 @@ window.BENCHMARK_DATA = {
           357.38815815108165,
           367.90665362675986,
           412.5988769190652,
-          142.88797573248544
+          142.88797573248544,
+          142.47681396802267
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -9381,7 +9381,6 @@ window.BENCHMARK_DATA = {
           488,
           488,
           488,
-          488,
           520,
           520,
           520,
@@ -9390,7 +9389,8 @@ window.BENCHMARK_DATA = {
           520,
           520,
           520,
-          520
+          520,
+          576
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
