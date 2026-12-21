@@ -2334,6 +2334,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
@@ -2725,7 +2731,8 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
@@ -3120,7 +3127,8 @@ window.BENCHMARK_DATA = {
           10697.556829833984,
           10916.883131917317,
           8209.270757039389,
-          5559.395075988769
+          5559.395075988769,
+          5832.089717610677
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3356,6 +3364,7 @@ window.BENCHMARK_DATA = {
           1984,
           1984,
           1984,
+          1968,
           1968,
           1968,
           1968,
@@ -3923,7 +3932,8 @@ window.BENCHMARK_DATA = {
           372299.67030552455,
           363207.27415364585,
           304182.5669320914,
-          187846.36181640625
+          187846.36181640625,
+          219930.2960611979
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4323,7 +4333,8 @@ window.BENCHMARK_DATA = {
           590287,
           590287,
           590226,
-          590288
+          590288,
+          590224
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4726,7 +4737,8 @@ window.BENCHMARK_DATA = {
           19330.291029866537,
           19400.820518493652,
           17986.25627572196,
-          10290.4337111253
+          10290.4337111253,
+          13575.962999471029
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -5126,7 +5138,8 @@ window.BENCHMARK_DATA = {
           15712,
           15712,
           15712,
-          15712
+          15712,
+          15608
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -7432,6 +7445,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
@@ -7816,7 +7835,8 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
@@ -8204,7 +8224,8 @@ window.BENCHMARK_DATA = {
           233.51476287841797,
           216.30904410566603,
           233.9756893157959,
-          121.33786915143331
+          121.33786915143331,
+          162.08164213498432
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -8400,6 +8421,7 @@ window.BENCHMARK_DATA = {
           512,
           512,
           512,
+          384,
           384,
           384,
           384,
@@ -8993,7 +9015,8 @@ window.BENCHMARK_DATA = {
           474.8600079218547,
           496.6719290415446,
           611.8271979649861,
-          277.09891478220624
+          277.09891478220624,
+          425.79640064239504
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -9005,6 +9028,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2008,
           2008,
           2008,
           2008,
@@ -9782,7 +9806,8 @@ window.BENCHMARK_DATA = {
           393.36731392996654,
           395.8058328287942,
           441.9496348454402,
-          218.84298929146357
+          218.84298929146357,
+          219.25274385724748
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -10175,7 +10200,8 @@ window.BENCHMARK_DATA = {
           1080,
           1080,
           1080,
-          1080
+          1080,
+          976
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -17101,6 +17127,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
@@ -18255,7 +18287,8 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
@@ -19413,7 +19446,8 @@ window.BENCHMARK_DATA = {
           107.56675700040964,
           113.02378249168396,
           114.88005958398183,
-          54.612467547257744
+          54.612467547257744,
+          78.96040107409159
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -20412,6 +20446,7 @@ window.BENCHMARK_DATA = {
           320,
           320,
           320,
+          272,
           272,
           272,
           272,
@@ -21742,7 +21777,8 @@ window.BENCHMARK_DATA = {
           242.88161655834742,
           246.23566246032715,
           337.14618434906004,
-          138.28296157519023
+          138.28296157519023,
+          221.9711836973826
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -21935,6 +21971,7 @@ window.BENCHMARK_DATA = {
           960,
           960,
           960,
+          1224,
           1224,
           1224,
           1224,
@@ -23352,7 +23389,8 @@ window.BENCHMARK_DATA = {
           235.7870307649885,
           247.4632404645284,
           260.725079758962,
-          137.17037472724914
+          137.17037472724914,
+          125.797816046079
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -23796,7 +23834,8 @@ window.BENCHMARK_DATA = {
           808,
           808,
           808,
-          808
+          808,
+          704
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -26144,6 +26183,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
@@ -26535,7 +26580,8 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
@@ -26930,7 +26976,8 @@ window.BENCHMARK_DATA = {
           215.07709321975707,
           205.63057969411213,
           219.2038471698761,
-          107.51550953388214
+          107.51550953388214,
+          146.96421485287803
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -27135,6 +27182,7 @@ window.BENCHMARK_DATA = {
           520,
           392,
           392,
+          344,
           344,
           344,
           344,
@@ -27733,7 +27781,8 @@ window.BENCHMARK_DATA = {
           496.5583695093791,
           509.17111320495604,
           677.5661200795855,
-          260.95212704340616
+          260.95212704340616,
+          422.46511789468616
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -27745,6 +27794,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2304,
           2304,
           2304,
           2304,
@@ -28536,7 +28586,8 @@ window.BENCHMARK_DATA = {
           331.39940989812214,
           340.68509697914124,
           383.2458731969198,
-          168.8783946954287
+          168.8783946954287,
+          196.4903660138448
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -28936,7 +28987,8 @@ window.BENCHMARK_DATA = {
           944,
           944,
           944,
-          944
+          944,
+          840
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -35862,6 +35914,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
@@ -37016,7 +37074,8 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
@@ -38174,7 +38233,8 @@ window.BENCHMARK_DATA = {
           677.8765443166097,
           669.1809658050537,
           610.1322099685669,
-          352.93166675567625
+          352.93166675567625,
+          449.2642294247945
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -39161,6 +39221,7 @@ window.BENCHMARK_DATA = {
           600,
           600,
           600,
+          632,
           632,
           632,
           632,
@@ -40503,7 +40564,8 @@ window.BENCHMARK_DATA = {
           1325.0274977002825,
           1342.9171071370442,
           1540.2555304307205,
-          707.5891544977824
+          707.5891544977824,
+          1026.928551864624
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -40696,6 +40758,7 @@ window.BENCHMARK_DATA = {
           3888,
           3888,
           3888,
+          4152,
           4152,
           4152,
           4152,
@@ -42113,7 +42176,8 @@ window.BENCHMARK_DATA = {
           630.3915491898855,
           641.4202173233032,
           685.1981107166836,
-          319.4735478401184
+          319.4735478401184,
+          391.06722021102905
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -42557,7 +42621,8 @@ window.BENCHMARK_DATA = {
           1280,
           1280,
           1280,
-          1280
+          1280,
+          1176
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -49483,6 +49548,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
@@ -50637,7 +50708,8 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
@@ -51795,7 +51867,8 @@ window.BENCHMARK_DATA = {
           681.4032913208008,
           663.0588651384626,
           625.1941403071086,
-          340.58627118383134
+          340.58627118383134,
+          450.48701283137
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -52782,6 +52855,7 @@ window.BENCHMARK_DATA = {
           648,
           648,
           648,
+          680,
           680,
           680,
           680,
@@ -54124,7 +54198,8 @@ window.BENCHMARK_DATA = {
           27520.21222795759,
           26935.251172746932,
           18515.204747517902,
-          10315.546529134115
+          10315.546529134115,
+          13306.166884358723
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -55287,7 +55362,8 @@ window.BENCHMARK_DATA = {
           33367,
           33367,
           33361,
-          33367
+          33367,
+          33361
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -55734,7 +55810,8 @@ window.BENCHMARK_DATA = {
           792.4163281758626,
           802.2828937258039,
           801.7933205877032,
-          383.1434587410518
+          383.1434587410518,
+          470.9273384730021
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -56178,7 +56255,8 @@ window.BENCHMARK_DATA = {
           1424,
           1424,
           1424,
-          1424
+          1424,
+          1320
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -58874,6 +58952,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
@@ -59323,7 +59407,8 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
@@ -59776,7 +59861,8 @@ window.BENCHMARK_DATA = {
           611.6593796866281,
           697.5193525041852,
           665.9260190817026,
-          354.4219729716961
+          354.4219729716961,
+          477.49361483256024
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -60070,6 +60156,7 @@ window.BENCHMARK_DATA = {
           1576,
           1576,
           1576,
+          1488,
           1488,
           1488,
           1488,
@@ -60695,7 +60782,8 @@ window.BENCHMARK_DATA = {
           82262.93078613281,
           84889.93739420573,
           34771.7789469401,
-          28361.078713553292
+          28361.078713553292,
+          30053.066174316406
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -61152,6 +61240,7 @@ window.BENCHMARK_DATA = {
           5256,
           5252,
           5252,
+          5256,
           5256,
           5256
         ],
@@ -63849,6 +63938,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
@@ -64298,7 +64393,8 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
@@ -64751,7 +64847,8 @@ window.BENCHMARK_DATA = {
           133.41627151171366,
           142.5683666666349,
           162.93281265667505,
-          67.39919919967652
+          67.39919919967652,
+          101.9377474308014
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -65045,6 +65142,7 @@ window.BENCHMARK_DATA = {
           320,
           320,
           320,
+          304,
           304,
           304,
           304,
@@ -65670,7 +65768,8 @@ window.BENCHMARK_DATA = {
           31006.73505452474,
           31226.43161621094,
           17207.061641148157,
-          9508.564769199917
+          9508.564769199917,
+          13295.836955479213
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -66128,7 +66227,8 @@ window.BENCHMARK_DATA = {
           5614,
           5614,
           5614,
-          5615
+          5615,
+          5614
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -66575,7 +66675,8 @@ window.BENCHMARK_DATA = {
           237.04662812550862,
           250.97552936417716,
           262.17432788213097,
-          121.76223955835614
+          121.76223955835614,
+          104.98312883377075
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -67019,7 +67120,8 @@ window.BENCHMARK_DATA = {
           744,
           744,
           744,
-          744
+          744,
+          640
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -69367,6 +69469,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
@@ -69758,7 +69866,8 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
@@ -70153,7 +70262,8 @@ window.BENCHMARK_DATA = {
           293.2609171526773,
           320.3941297213236,
           294.8271934191386,
-          149.64254547754925
+          149.64254547754925,
+          213.8728511651357
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -70358,6 +70468,7 @@ window.BENCHMARK_DATA = {
           656,
           528,
           528,
+          480,
           480,
           480,
           480,
@@ -70956,7 +71067,8 @@ window.BENCHMARK_DATA = {
           376.9626081784566,
           391.1210715611776,
           494.96131304332187,
-          228.53537288078894
+          228.53537288078894,
+          337.6277996381124
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -70968,6 +71080,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1608,
           1608,
           1608,
           1608,
@@ -71759,7 +71872,8 @@ window.BENCHMARK_DATA = {
           409.92121481895447,
           398.61164677937825,
           420.21378810065136,
-          214.6023304095635
+          214.6023304095635,
+          207.43681742350262
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -72159,7 +72273,8 @@ window.BENCHMARK_DATA = {
           864,
           864,
           864,
-          864
+          864,
+          760
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -74507,6 +74622,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
@@ -74898,7 +75019,8 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
@@ -75293,7 +75415,8 @@ window.BENCHMARK_DATA = {
           697.354755783081,
           718.4299570083618,
           728.5915816170829,
-          368.2956239836557
+          368.2956239836557,
+          510.8952943166097
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -75529,6 +75652,7 @@ window.BENCHMARK_DATA = {
           1280,
           1280,
           1280,
+          1232,
           1232,
           1232,
           1232,
@@ -76096,7 +76220,8 @@ window.BENCHMARK_DATA = {
           1846.54512991224,
           1927.850388935634,
           2239.939832305908,
-          985.381856918335
+          985.381856918335,
+          1462.3211306254068
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -76108,6 +76233,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          6744,
           6744,
           6744,
           6744,
@@ -76899,7 +77025,8 @@ window.BENCHMARK_DATA = {
           1200.4019095102947,
           1232.5726139068604,
           1292.7994585673014,
-          593.9916819163731
+          593.9916819163731,
+          576.3155657904489
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -77299,7 +77426,8 @@ window.BENCHMARK_DATA = {
           3008,
           3008,
           3008,
-          3008
+          3008,
+          2016
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -79647,6 +79775,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
@@ -80038,7 +80172,8 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
@@ -80433,7 +80568,8 @@ window.BENCHMARK_DATA = {
           12131.348399861654,
           11809.145261492047,
           9762.846333821615,
-          5838.833795674642
+          5838.833795674642,
+          7289.328605143229
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -80672,6 +80808,7 @@ window.BENCHMARK_DATA = {
           1712,
           1712,
           1712,
+          1720,
           1720,
           1720,
           1720,
@@ -81236,7 +81373,8 @@ window.BENCHMARK_DATA = {
           42256.20699201311,
           41721.607764610875,
           32484.915387834822,
-          17877.14550374349
+          17877.14550374349,
+          24180.052665201823
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -81636,7 +81774,8 @@ window.BENCHMARK_DATA = {
           18609,
           18609,
           18609,
-          18609
+          18609,
+          18608
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -82039,7 +82178,8 @@ window.BENCHMARK_DATA = {
           10733.503689357212,
           10753.40680367606,
           9106.363959757487,
-          5629.274173482259
+          5629.274173482259,
+          6730.577660624186
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -82439,7 +82579,8 @@ window.BENCHMARK_DATA = {
           1888,
           1888,
           1888,
-          1888
+          1888,
+          1912
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -84787,6 +84928,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
@@ -85178,7 +85325,8 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
@@ -85573,7 +85721,8 @@ window.BENCHMARK_DATA = {
           11831.157851082939,
           11680.128120422363,
           9444.280400594076,
-          5587.34765625
+          5587.34765625,
+          6919.465712483724
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -85812,6 +85961,7 @@ window.BENCHMARK_DATA = {
           2192,
           2192,
           2192,
+          2200,
           2200,
           2200,
           2200,
@@ -86376,7 +86526,8 @@ window.BENCHMARK_DATA = {
           60812.80733235677,
           59087.26255915715,
           46505.321713961086,
-          25759.431374104817
+          25759.431374104817,
+          34781.35153808594
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -86774,6 +86925,7 @@ window.BENCHMARK_DATA = {
           23553,
           23553,
           23554,
+          23553,
           23553,
           23553,
           23553
@@ -87179,7 +87331,8 @@ window.BENCHMARK_DATA = {
           21138.085946219308,
           21049.066040039062,
           18030.01418457031,
-          11126.129321758564
+          11126.129321758564,
+          13208.871669514974
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -87579,7 +87732,8 @@ window.BENCHMARK_DATA = {
           2992,
           2992,
           2992,
-          2992
+          2992,
+          3064
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -88007,6 +88161,12 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Sat Dec 19 15:58:08 2026 \u002B0100",
         "message": "fix: match closed generic types in WhichAreGeneric().WithArgument filters (#2305)"
+      },
+      {
+        "sha": "dbd11312cb2a873f5c2409368f6ce648d318b96c",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 21 23:05:45 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2307)"
       }
     ],
     "labels": [
@@ -88078,7 +88238,8 @@ window.BENCHMARK_DATA = {
       "f803268c",
       "4b4452c4",
       "8f628f1d",
-      "1498d7e8"
+      "1498d7e8",
+      "dbd11312"
     ],
     "datasets": [
       {
@@ -88153,7 +88314,8 @@ window.BENCHMARK_DATA = {
           190.44916476806006,
           195.99853450457255,
           163.20035391587479,
-          111.77493939949916
+          111.77493939949916,
+          127.29110924402873
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -88184,6 +88346,7 @@ window.BENCHMARK_DATA = {
           280,
           280,
           280,
+          208,
           208,
           208,
           208,
@@ -88316,7 +88479,8 @@ window.BENCHMARK_DATA = {
           200.54477888743082,
           203.69742669378007,
           278.76618109430586,
-          129.38735717137655
+          129.38735717137655,
+          194.63044834136963
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -88328,6 +88492,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          928,
           928,
           928,
           928,
@@ -88479,7 +88644,8 @@ window.BENCHMARK_DATA = {
           357.38815815108165,
           367.90665362675986,
           412.5988769190652,
-          142.88797573248544
+          142.88797573248544,
+          142.47681396802267
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
@@ -88559,7 +88725,8 @@ window.BENCHMARK_DATA = {
           520,
           520,
           520,
-          520
+          520,
+          576
         ],
         "borderColor": "#1A6029",
         "backgroundColor": "#1A6029",
