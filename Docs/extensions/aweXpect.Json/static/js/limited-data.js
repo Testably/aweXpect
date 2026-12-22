@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "JsonString": {
     "commits": [
       {
-        "sha": "c7e470c5c44d5c4ca9f012e63b50d88857501fc5",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 22:21:16 2026 \u002B0100",
-        "message": "docs: show the fix of each analyzer rule behind an \u0022Apply fix\u0022 button (#2251)"
-      },
-      {
         "sha": "c3a5defc5e3a53e131842af88434f850e1b6a8f4",
         "author": "dependabot[bot]",
         "date": "Mon Nov 16 22:50:32 2026 \u002B0000",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 22 08:26:21 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 21.2.2 to 21.2.4 (#2308)"
+      },
+      {
+        "sha": "29da9e69a3f940b76a716d1043d59c82f1937c26",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 22 08:29:48 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#2306)"
       }
     ],
     "labels": [
-      "c7e470c5",
       "c3a5defc",
       "2ae7ee43",
       "ce2186a2",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "8f628f1d",
       "1498d7e8",
       "dbd11312",
-      "aae0e102"
+      "aae0e102",
+      "29da9e69"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1989.6077699661255,
           1567.0479545593262,
           1441.658516223614,
           1249.2390333811443,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           2110.1763092041015,
           2169.0449303218297,
           1342.7856371561686,
-          2184.778485979353
+          2184.778485979353,
+          1705.7111528836763
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          16615.367903645834,
           10159.470987592425,
           9914.697369384765,
           8679.970069885254,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           15129.955142429897,
           15873.71628519694,
           9518.200482177734,
-          16793.79523925781
+          16793.79523925781,
+          11765.751025390626
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "ParsedJson": {
     "commits": [
       {
-        "sha": "c7e470c5c44d5c4ca9f012e63b50d88857501fc5",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 22:21:16 2026 \u002B0100",
-        "message": "docs: show the fix of each analyzer rule behind an \u0022Apply fix\u0022 button (#2251)"
-      },
-      {
         "sha": "c3a5defc5e3a53e131842af88434f850e1b6a8f4",
         "author": "dependabot[bot]",
         "date": "Mon Nov 16 22:50:32 2026 \u002B0000",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 22 08:26:21 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 21.2.2 to 21.2.4 (#2308)"
+      },
+      {
+        "sha": "29da9e69a3f940b76a716d1043d59c82f1937c26",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 22 08:29:48 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#2306)"
       }
     ],
     "labels": [
-      "c7e470c5",
       "c3a5defc",
       "2ae7ee43",
       "ce2186a2",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "8f628f1d",
       "1498d7e8",
       "dbd11312",
-      "aae0e102"
+      "aae0e102",
+      "29da9e69"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          1649.9122157778058,
           1219.0085327965874,
           1126.6157945905413,
           963.5280413309733,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           1708.8058706919353,
           1766.611913172404,
           1034.8829532350812,
-          1714.8589027949743
+          1714.8589027949743,
+          1361.202321733747
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          14451.721668788365,
           9344.171761145959,
           9165.310422770182,
           7750.882305908203,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           13855.806598369893,
           14591.151405334473,
           8826.15387471517,
-          15160.36497294108
+          15160.36497294108,
+          10614.583417619977
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "JsonArrayElements": {
     "commits": [
       {
-        "sha": "c7e470c5c44d5c4ca9f012e63b50d88857501fc5",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 22:21:16 2026 \u002B0100",
-        "message": "docs: show the fix of each analyzer rule behind an \u0022Apply fix\u0022 button (#2251)"
-      },
-      {
         "sha": "c3a5defc5e3a53e131842af88434f850e1b6a8f4",
         "author": "dependabot[bot]",
         "date": "Mon Nov 16 22:50:32 2026 \u002B0000",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 22 08:26:21 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 21.2.2 to 21.2.4 (#2308)"
+      },
+      {
+        "sha": "29da9e69a3f940b76a716d1043d59c82f1937c26",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 22 08:29:48 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#2306)"
       }
     ],
     "labels": [
-      "c7e470c5",
       "c3a5defc",
       "2ae7ee43",
       "ce2186a2",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "8f628f1d",
       "1498d7e8",
       "dbd11312",
-      "aae0e102"
+      "aae0e102",
+      "29da9e69"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          5559.634200541178,
           3930.481143951416,
           3485.338065846761,
           2944.7223007202147,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           5755.731239863804,
           5703.763320377895,
           3155.2975875309535,
-          5632.199203491211
+          5632.199203491211,
+          4133.303717041015
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          46739.72054617746,
           28056.927497355144,
           28902.504256184897,
           24809.676025390625,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           47659.94118390764,
           45754.046702067055,
           26326.52402750651,
-          48855.38367513021
+          48855.38367513021,
+          29876.04613821847
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1761,7 +1761,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          61926,
           61925,
           61925,
           61921,
@@ -1810,6 +1809,7 @@ window.BENCHMARK_DATA = {
           61926,
           61926,
           61921,
+          61926,
           61926
         ],
         "borderColor": "#FF671B",
@@ -1825,12 +1825,6 @@ window.BENCHMARK_DATA = {
   },
   "JsonArrayInAnyOrder": {
     "commits": [
-      {
-        "sha": "c7e470c5c44d5c4ca9f012e63b50d88857501fc5",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 22:21:16 2026 \u002B0100",
-        "message": "docs: show the fix of each analyzer rule behind an \u0022Apply fix\u0022 button (#2251)"
-      },
       {
         "sha": "c3a5defc5e3a53e131842af88434f850e1b6a8f4",
         "author": "dependabot[bot]",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 22 08:26:21 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 21.2.2 to 21.2.4 (#2308)"
+      },
+      {
+        "sha": "29da9e69a3f940b76a716d1043d59c82f1937c26",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 22 08:29:48 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#2306)"
       }
     ],
     "labels": [
-      "c7e470c5",
       "c3a5defc",
       "2ae7ee43",
       "ce2186a2",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "8f628f1d",
       "1498d7e8",
       "dbd11312",
-      "aae0e102"
+      "aae0e102",
+      "29da9e69"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          9448.228754679361,
           7278.533350263323,
           6933.687888081869,
           6022.732423909505,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           9852.963677039514,
           9442.038556780133,
           6378.434582010905,
-          9678.139364624023
+          9678.139364624023,
+          7796.832278442383
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          309560.621882512,
           201133.82610212054,
           193112.28367396764,
           167717.31201171875,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           300772.8865885417,
           297274.1054361979,
           185435.1366048177,
-          307754.9120768229
+          307754.9120768229,
+          216579.2047607422
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2370,7 +2370,6 @@ window.BENCHMARK_DATA = {
         "unit": "b",
         "data": [
           521594,
-          521594,
           521541,
           521542,
           521594,
@@ -2418,6 +2417,7 @@ window.BENCHMARK_DATA = {
           521594,
           521594,
           521542,
+          521594,
           521594
         ],
         "borderColor": "#FF671B",
@@ -2433,12 +2433,6 @@ window.BENCHMARK_DATA = {
   },
   "JsonEquality": {
     "commits": [
-      {
-        "sha": "c7e470c5c44d5c4ca9f012e63b50d88857501fc5",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 22:21:16 2026 \u002B0100",
-        "message": "docs: show the fix of each analyzer rule behind an \u0022Apply fix\u0022 button (#2251)"
-      },
       {
         "sha": "c3a5defc5e3a53e131842af88434f850e1b6a8f4",
         "author": "dependabot[bot]",
@@ -2732,10 +2726,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 22 08:26:21 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 21.2.2 to 21.2.4 (#2308)"
+      },
+      {
+        "sha": "29da9e69a3f940b76a716d1043d59c82f1937c26",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 22 08:29:48 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#2306)"
       }
     ],
     "labels": [
-      "c7e470c5",
       "c3a5defc",
       "2ae7ee43",
       "ce2186a2",
@@ -2784,14 +2783,14 @@ window.BENCHMARK_DATA = {
       "8f628f1d",
       "1498d7e8",
       "dbd11312",
-      "aae0e102"
+      "aae0e102",
+      "29da9e69"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2887.0414657592773,
           2183.0796673114482,
           2217.1312540690105,
           1957.005462137858,
@@ -2840,7 +2839,8 @@ window.BENCHMARK_DATA = {
           2950.157804171244,
           3048.7686183636006,
           2032.89440037654,
-          3095.724148050944
+          3095.724148050944,
+          2404.0741772969563
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2916,7 +2916,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1943.9779823303222,
           1432.6801464374248,
           1550.8821870168051,
           1384.559862645467,
@@ -2965,7 +2964,8 @@ window.BENCHMARK_DATA = {
           2115.1008745829263,
           2015.1648544311524,
           1473.6375052134197,
-          2037.3642804463705
+          2037.3642804463705,
+          1666.1857292811076
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3042,12 +3042,6 @@ window.BENCHMARK_DATA = {
   "JsonProperty": {
     "commits": [
       {
-        "sha": "c7e470c5c44d5c4ca9f012e63b50d88857501fc5",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 22:21:16 2026 \u002B0100",
-        "message": "docs: show the fix of each analyzer rule behind an \u0022Apply fix\u0022 button (#2251)"
-      },
-      {
         "sha": "c3a5defc5e3a53e131842af88434f850e1b6a8f4",
         "author": "dependabot[bot]",
         "date": "Mon Nov 16 22:50:32 2026 \u002B0000",
@@ -3340,10 +3334,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 22 08:26:21 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 21.2.2 to 21.2.4 (#2308)"
+      },
+      {
+        "sha": "29da9e69a3f940b76a716d1043d59c82f1937c26",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 22 08:29:48 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#2306)"
       }
     ],
     "labels": [
-      "c7e470c5",
       "c3a5defc",
       "2ae7ee43",
       "ce2186a2",
@@ -3392,14 +3391,14 @@ window.BENCHMARK_DATA = {
       "8f628f1d",
       "1498d7e8",
       "dbd11312",
-      "aae0e102"
+      "aae0e102",
+      "29da9e69"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2992.0010787963865,
           2179.5279591878257,
           1960.4299883524577,
           1653.6488684336343,
@@ -3448,7 +3447,8 @@ window.BENCHMARK_DATA = {
           2857.165528869629,
           3040.36076763698,
           1899.3595901489257,
-          3077.247414180211
+          3077.247414180211,
+          2290.735281117757
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3524,7 +3524,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1900.921873219808,
           1325.1518877574376,
           1477.4626786549886,
           1674.7171237945556,
@@ -3573,7 +3572,8 @@ window.BENCHMARK_DATA = {
           1772.172099939982,
           1737.1245801289876,
           1330.5335581643242,
-          2116.400066962609
+          2116.400066962609,
+          1574.5444986979167
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3650,12 +3650,6 @@ window.BENCHMARK_DATA = {
   "JsonNestedPropertyChain": {
     "commits": [
       {
-        "sha": "c7e470c5c44d5c4ca9f012e63b50d88857501fc5",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 22:21:16 2026 \u002B0100",
-        "message": "docs: show the fix of each analyzer rule behind an \u0022Apply fix\u0022 button (#2251)"
-      },
-      {
         "sha": "c3a5defc5e3a53e131842af88434f850e1b6a8f4",
         "author": "dependabot[bot]",
         "date": "Mon Nov 16 22:50:32 2026 \u002B0000",
@@ -3948,10 +3942,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 22 08:26:21 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 21.2.2 to 21.2.4 (#2308)"
+      },
+      {
+        "sha": "29da9e69a3f940b76a716d1043d59c82f1937c26",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 22 08:29:48 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#2306)"
       }
     ],
     "labels": [
-      "c7e470c5",
       "c3a5defc",
       "2ae7ee43",
       "ce2186a2",
@@ -4000,14 +3999,14 @@ window.BENCHMARK_DATA = {
       "8f628f1d",
       "1498d7e8",
       "dbd11312",
-      "aae0e102"
+      "aae0e102",
+      "29da9e69"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2413.3453216552734,
           1730.9716250101726,
           1595.1299140930175,
           1352.170308303833,
@@ -4056,7 +4055,8 @@ window.BENCHMARK_DATA = {
           2330.87890141805,
           2399.1342849731445,
           1393.4589049021404,
-          2396.16109085083
+          2396.16109085083,
+          1864.1378152211507
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -4132,7 +4132,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1152.4242350260417,
           907.6308310215289,
           1020.9613711039225,
           1015.8167278289795,
@@ -4181,7 +4180,8 @@ window.BENCHMARK_DATA = {
           1243.5730701446532,
           1129.8645503997802,
           955.5137843404498,
-          1287.3576276143392
+          1287.3576276143392,
+          954.633817354838
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4258,12 +4258,6 @@ window.BENCHMARK_DATA = {
   "JsonPropertyChain": {
     "commits": [
       {
-        "sha": "c7e470c5c44d5c4ca9f012e63b50d88857501fc5",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 22:21:16 2026 \u002B0100",
-        "message": "docs: show the fix of each analyzer rule behind an \u0022Apply fix\u0022 button (#2251)"
-      },
-      {
         "sha": "c3a5defc5e3a53e131842af88434f850e1b6a8f4",
         "author": "dependabot[bot]",
         "date": "Mon Nov 16 22:50:32 2026 \u002B0000",
@@ -4556,10 +4550,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 22 08:26:21 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 21.2.2 to 21.2.4 (#2308)"
+      },
+      {
+        "sha": "29da9e69a3f940b76a716d1043d59c82f1937c26",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 22 08:29:48 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#2306)"
       }
     ],
     "labels": [
-      "c7e470c5",
       "c3a5defc",
       "2ae7ee43",
       "ce2186a2",
@@ -4608,14 +4607,14 @@ window.BENCHMARK_DATA = {
       "8f628f1d",
       "1498d7e8",
       "dbd11312",
-      "aae0e102"
+      "aae0e102",
+      "29da9e69"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          3081.9924466451007,
           2289.4311221440635,
           2173.643751144409,
           2024.3011441548665,
@@ -4664,7 +4663,8 @@ window.BENCHMARK_DATA = {
           3133.4677835192,
           3092.2807181222097,
           2053.3839351109095,
-          3251.851883951823
+          3251.851883951823,
+          2471.586627451579
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -4740,7 +4740,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1334.4355269840785,
           1028.7155975341798,
           1141.0512537638347,
           1057.4019269307455,
@@ -4789,7 +4788,8 @@ window.BENCHMARK_DATA = {
           1292.602406946818,
           1277.878943663377,
           1053.5441949208578,
-          1426.9620545705159
+          1426.9620545705159,
+          1131.3628269195556
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -4866,12 +4866,6 @@ window.BENCHMARK_DATA = {
   "JsonStringCollection": {
     "commits": [
       {
-        "sha": "c7e470c5c44d5c4ca9f012e63b50d88857501fc5",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 22:21:16 2026 \u002B0100",
-        "message": "docs: show the fix of each analyzer rule behind an \u0022Apply fix\u0022 button (#2251)"
-      },
-      {
         "sha": "c3a5defc5e3a53e131842af88434f850e1b6a8f4",
         "author": "dependabot[bot]",
         "date": "Mon Nov 16 22:50:32 2026 \u002B0000",
@@ -5164,10 +5158,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 22 08:26:21 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 21.2.2 to 21.2.4 (#2308)"
+      },
+      {
+        "sha": "29da9e69a3f940b76a716d1043d59c82f1937c26",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 22 08:29:48 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#2306)"
       }
     ],
     "labels": [
-      "c7e470c5",
       "c3a5defc",
       "2ae7ee43",
       "ce2186a2",
@@ -5216,14 +5215,14 @@ window.BENCHMARK_DATA = {
       "8f628f1d",
       "1498d7e8",
       "dbd11312",
-      "aae0e102"
+      "aae0e102",
+      "29da9e69"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          166219.0934307392,
           125784.44950358073,
           124491.33166503906,
           107500.19400227864,
@@ -5272,7 +5271,8 @@ window.BENCHMARK_DATA = {
           169065.85346330915,
           173587.48331705728,
           111659.73678152902,
-          174027.95559895833
+          174027.95559895833,
+          136824.80011858259
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -5348,7 +5348,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          192040.26663643974,
           144191.98375651042,
           142559.69365985578,
           121563.08912004743,
@@ -5397,7 +5396,8 @@ window.BENCHMARK_DATA = {
           198112.66854654948,
           195893.291796875,
           132756.7222167969,
-          198377.23714773994
+          198377.23714773994,
+          161863.51135253906
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -5410,7 +5410,6 @@ window.BENCHMARK_DATA = {
         "unit": "b",
         "data": [
           266950,
-          266950,
           266882,
           266882,
           266950,
@@ -5458,6 +5457,7 @@ window.BENCHMARK_DATA = {
           266951,
           266950,
           266883,
+          266950,
           266950
         ],
         "borderColor": "#FF671B",
@@ -5473,12 +5473,6 @@ window.BENCHMARK_DATA = {
   },
   "JsonStringExpectations": {
     "commits": [
-      {
-        "sha": "c7e470c5c44d5c4ca9f012e63b50d88857501fc5",
-        "author": "Valentin Breu\u00DF",
-        "date": "Sun Nov 15 22:21:16 2026 \u002B0100",
-        "message": "docs: show the fix of each analyzer rule behind an \u0022Apply fix\u0022 button (#2251)"
-      },
       {
         "sha": "c3a5defc5e3a53e131842af88434f850e1b6a8f4",
         "author": "dependabot[bot]",
@@ -5772,10 +5766,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 22 08:26:21 2026 \u002B0000",
         "message": "chore: Bump DiffEngine from 21.2.2 to 21.2.4 (#2308)"
+      },
+      {
+        "sha": "29da9e69a3f940b76a716d1043d59c82f1937c26",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 22 08:29:48 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#2306)"
       }
     ],
     "labels": [
-      "c7e470c5",
       "c3a5defc",
       "2ae7ee43",
       "ce2186a2",
@@ -5824,14 +5823,14 @@ window.BENCHMARK_DATA = {
       "8f628f1d",
       "1498d7e8",
       "dbd11312",
-      "aae0e102"
+      "aae0e102",
+      "29da9e69"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2806.0460123697917,
           2024.1291506840632,
           1743.075824192592,
           1480.5594699859619,
@@ -5880,7 +5879,8 @@ window.BENCHMARK_DATA = {
           2809.8823099772135,
           2883.7682790120443,
           1566.9243542989095,
-          2842.135143915812
+          2842.135143915812,
+          2164.5758440653485
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -5956,7 +5956,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1850.9162314097086,
           1356.3893432617188,
           1405.7507025400798,
           1590.8072422027587,
@@ -6005,7 +6004,8 @@ window.BENCHMARK_DATA = {
           1814.2087149620056,
           1874.8400105067662,
           1382.533938217163,
-          2010.1322110493977
+          2010.1322110493977,
+          1592.6545511245727
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
