@@ -2016,6 +2016,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 22 08:29:48 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#2306)"
+      },
+      {
+        "sha": "a10623d0c56dd7182629da8b79d14a9bbb6962bb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Wed Dec 23 08:42:00 2026 \u002B0100",
+        "message": "refactor: share the number constraints across target frameworks (#2304)"
       }
     ],
     "labels": [
@@ -2354,7 +2360,8 @@ window.BENCHMARK_DATA = {
       "1498d7e8",
       "dbd11312",
       "aae0e102",
-      "29da9e69"
+      "29da9e69",
+      "a10623d0"
     ],
     "datasets": [
       {
@@ -2696,7 +2703,8 @@ window.BENCHMARK_DATA = {
           381.4408530871073,
           676.7117752075195,
           734.3226817937998,
-          602.1579065322876
+          602.1579065322876,
+          541.6841805775961
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2920,6 +2928,7 @@ window.BENCHMARK_DATA = {
           368,
           368,
           368,
+          544,
           544,
           544,
           544,
@@ -3393,7 +3402,8 @@ window.BENCHMARK_DATA = {
           485.01344563410834,
           637.524849764506,
           887.2870668411255,
-          608.9168067296346
+          608.9168067296346,
+          680.8922464506967
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3405,6 +3415,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1248,
           1248,
           1248,
           1248,
@@ -5770,6 +5781,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 22 08:29:48 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#2306)"
+      },
+      {
+        "sha": "a10623d0c56dd7182629da8b79d14a9bbb6962bb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Wed Dec 23 08:42:00 2026 \u002B0100",
+        "message": "refactor: share the number constraints across target frameworks (#2304)"
       }
     ],
     "labels": [
@@ -6108,7 +6125,8 @@ window.BENCHMARK_DATA = {
       "1498d7e8",
       "dbd11312",
       "aae0e102",
-      "29da9e69"
+      "29da9e69",
+      "a10623d0"
     ],
     "datasets": [
       {
@@ -6450,7 +6468,8 @@ window.BENCHMARK_DATA = {
           51.153421088059744,
           93.00597062905629,
           98.27256509462993,
-          77.3667520682017
+          77.3667520682017,
+          79.59534991582235
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6597,6 +6616,7 @@ window.BENCHMARK_DATA = {
           296,
           296,
           296,
+          168,
           168,
           168,
           168,
@@ -7147,7 +7167,8 @@ window.BENCHMARK_DATA = {
           113.81361138820648,
           180.791494846344,
           198.7732543627421,
-          175.35279205640157
+          175.35279205640157,
+          184.92491805553436
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -7159,6 +7180,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1032,
           1032,
           1032,
           1032,
@@ -9524,6 +9546,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 22 08:29:48 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#2306)"
+      },
+      {
+        "sha": "a10623d0c56dd7182629da8b79d14a9bbb6962bb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Wed Dec 23 08:42:00 2026 \u002B0100",
+        "message": "refactor: share the number constraints across target frameworks (#2304)"
       }
     ],
     "labels": [
@@ -9862,7 +9890,8 @@ window.BENCHMARK_DATA = {
       "1498d7e8",
       "dbd11312",
       "aae0e102",
-      "29da9e69"
+      "29da9e69",
+      "a10623d0"
     ],
     "datasets": [
       {
@@ -10204,7 +10233,8 @@ window.BENCHMARK_DATA = {
           888.5025729451861,
           1161.2672078268868,
           1887.992606163025,
-          1099.6086303710938
+          1099.6086303710938,
+          1422.486423083714
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -10399,6 +10429,7 @@ window.BENCHMARK_DATA = {
           1808,
           1808,
           1808,
+          1856,
           1856,
           1856,
           1856,
@@ -10901,7 +10932,8 @@ window.BENCHMARK_DATA = {
           771.7326976776124,
           1113.588787206014,
           1468.5347518920898,
-          1059.296569697062
+          1059.296569697062,
+          1195.6503918965657
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -11248,7 +11280,8 @@ window.BENCHMARK_DATA = {
           1864,
           1864,
           1864,
-          1952
+          1952,
+          1864
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -13218,6 +13251,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 22 08:29:48 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#2306)"
+      },
+      {
+        "sha": "a10623d0c56dd7182629da8b79d14a9bbb6962bb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Wed Dec 23 08:42:00 2026 \u002B0100",
+        "message": "refactor: share the number constraints across target frameworks (#2304)"
       }
     ],
     "labels": [
@@ -13546,7 +13585,8 @@ window.BENCHMARK_DATA = {
       "1498d7e8",
       "dbd11312",
       "aae0e102",
-      "29da9e69"
+      "29da9e69",
+      "a10623d0"
     ],
     "datasets": [
       {
@@ -13878,7 +13918,8 @@ window.BENCHMARK_DATA = {
           1288.8216295975906,
           1753.5949099222819,
           2740.4662192208425,
-          1705.8051352183024
+          1705.8051352183024,
+          2145.618663787842
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -14063,6 +14104,7 @@ window.BENCHMARK_DATA = {
           3104,
           3104,
           3104,
+          3152,
           3152,
           3152,
           3152,
@@ -14555,7 +14597,8 @@ window.BENCHMARK_DATA = {
           1989.2269385201591,
           2789.2880183628627,
           3810.5142457144602,
-          2683.3263870239257
+          2683.3263870239257,
+          3047.923215230306
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -14892,7 +14935,8 @@ window.BENCHMARK_DATA = {
           3981,
           3977,
           3981,
-          3977
+          3977,
+          3981
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -16862,6 +16906,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 22 08:29:48 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#2306)"
+      },
+      {
+        "sha": "a10623d0c56dd7182629da8b79d14a9bbb6962bb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Wed Dec 23 08:42:00 2026 \u002B0100",
+        "message": "refactor: share the number constraints across target frameworks (#2304)"
       }
     ],
     "labels": [
@@ -17190,7 +17240,8 @@ window.BENCHMARK_DATA = {
       "1498d7e8",
       "dbd11312",
       "aae0e102",
-      "29da9e69"
+      "29da9e69",
+      "a10623d0"
     ],
     "datasets": [
       {
@@ -17522,7 +17573,8 @@ window.BENCHMARK_DATA = {
           182.09506074587503,
           291.5879815987178,
           379.29051465254565,
-          269.72607381003246
+          269.72607381003246,
+          296.0638762201582
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -17659,6 +17711,7 @@ window.BENCHMARK_DATA = {
           696,
           696,
           696,
+          568,
           568,
           568,
           568,
@@ -18199,7 +18252,8 @@ window.BENCHMARK_DATA = {
           1164.9574612208776,
           1627.3049254099528,
           2338.003385925293,
-          1543.917446009318
+          1543.917446009318,
+          1735.3572830200196
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -18211,6 +18265,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          3288,
           3288,
           3288,
           3288,
@@ -20506,6 +20561,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 22 08:29:48 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.5 to 3.0.6 (#2306)"
+      },
+      {
+        "sha": "a10623d0c56dd7182629da8b79d14a9bbb6962bb",
+        "author": "Valentin Breu\u00DF",
+        "date": "Wed Dec 23 08:42:00 2026 \u002B0100",
+        "message": "refactor: share the number constraints across target frameworks (#2304)"
       }
     ],
     "labels": [
@@ -20834,7 +20895,8 @@ window.BENCHMARK_DATA = {
       "1498d7e8",
       "dbd11312",
       "aae0e102",
-      "29da9e69"
+      "29da9e69",
+      "a10623d0"
     ],
     "datasets": [
       {
@@ -21166,7 +21228,8 @@ window.BENCHMARK_DATA = {
           1383.6678291956584,
           1734.9574436187745,
           2875.848545074463,
-          1684.8116036823817
+          1684.8116036823817,
+          2286.9202021280926
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -21447,6 +21510,7 @@ window.BENCHMARK_DATA = {
           2752,
           2752,
           2752,
+          2760,
           2760,
           2760,
           2760,
@@ -21843,7 +21907,8 @@ window.BENCHMARK_DATA = {
           155220.67067057293,
           226339.59833984374,
           279890.7362304687,
-          185159.86350911457
+          185159.86350911457,
+          243238.2318359375
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -22180,7 +22245,8 @@ window.BENCHMARK_DATA = {
           17574,
           17528,
           17577,
-          17528
+          17528,
+          17577
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
