@@ -1,10 +1,8 @@
 ﻿using aweXpect.Core;
-using aweXpect.Core.Constraints;
-using aweXpect.Core.Extending;
-using aweXpect.Helpers;
 using aweXpect.Results;
 #if !NET8_0_OR_GREATER
 using System;
+using aweXpect.Helpers;
 using aweXpect.SourceGenerators;
 #endif
 
@@ -12,10 +10,8 @@ namespace aweXpect;
 
 public static partial class ThatNumber
 {
-	private const string ExpectIsNegative = "is negative";
-	private const string ExpectIsNotNegative = "is not negative";
-	private const string ExpectAreNegative = "are negative";
-	private const string ExpectAreNotNegative = "are not negative";
+	private static readonly PredicateTexts NegativeTexts =
+		new("is negative", "are negative", "is not negative", "are not negative");
 
 #if NET8_0_OR_GREATER
 	/// <summary>
@@ -28,9 +24,7 @@ public static partial class ThatNumber
 	public static AndOrResult<TNumber, IThat<TNumber>> IsNegative<TNumber>(
 		this IThat<TNumber> subject)
 		where TNumber : struct, INumber<TNumber>
-		=> new(subject.Get().ExpectationBuilder.AddConstraint((it, grammars) =>
-				new IsNegativeConstraint<TNumber>(it, grammars)),
-			subject);
+		=> Satisfies(subject, static actual => actual < default(TNumber), NegativeTexts, false);
 
 	/// <summary>
 	///     Verifies that the subject is negative.
@@ -43,9 +37,7 @@ public static partial class ThatNumber
 	public static AndOrResult<TNumber, IThat<TNumber?>> IsNegative<TNumber>(
 		this IThat<TNumber?> subject)
 		where TNumber : struct, INumber<TNumber>
-		=> new(subject.Get().ExpectationBuilder.AddConstraint((it, grammars) =>
-				new NullableIsNegativeConstraint<TNumber>(it, grammars)),
-			subject);
+		=> Satisfies(subject, static actual => actual < default(TNumber), NegativeTexts, false);
 
 	/// <summary>
 	///     Verifies that the subject is not negative.
@@ -57,9 +49,7 @@ public static partial class ThatNumber
 	public static AndOrResult<TNumber, IThat<TNumber>> IsNotNegative<TNumber>(
 		this IThat<TNumber> subject)
 		where TNumber : struct, INumber<TNumber>
-		=> new(subject.Get().ExpectationBuilder.AddConstraint((it, grammars) =>
-				new IsNegativeConstraint<TNumber>(it, grammars).Invert()),
-			subject);
+		=> Satisfies(subject, static actual => actual < default(TNumber), NegativeTexts, true);
 
 	/// <summary>
 	///     Verifies that the subject is not negative.
@@ -72,65 +62,7 @@ public static partial class ThatNumber
 	public static AndOrResult<TNumber, IThat<TNumber?>> IsNotNegative<TNumber>(
 		this IThat<TNumber?> subject)
 		where TNumber : struct, INumber<TNumber>
-		=> new(subject.Get().ExpectationBuilder.AddConstraint((it, grammars) =>
-				new NullableIsNegativeConstraint<TNumber>(it, grammars).Invert()),
-			subject);
-
-	private sealed class IsNegativeConstraint<TNumber>(string it, ExpectationGrammars grammars)
-		: ConstraintResult.WithValue<TNumber>(it, grammars),
-			IValueConstraint<TNumber>
-		where TNumber : struct, INumber<TNumber>
-	{
-		public ConstraintResult IsMetBy(TNumber actual)
-		{
-			Actual = actual;
-			Outcome = actual < default(TNumber)
-				? Outcome.Success
-				: Outcome.Failure;
-			return this;
-		}
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-			=> stringBuilder.Append(Grammars.Verb(ExpectIsNegative, ExpectAreNegative));
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-			=> stringBuilder.Append(Grammars.Verb(ExpectIsNotNegative, ExpectAreNotNegative));
-	}
-
-	private sealed class NullableIsNegativeConstraint<TNumber>(
-		string it,
-		ExpectationGrammars grammars)
-		: ConstraintResult.WithNotNullValue<TNumber?>(it, grammars),
-			IValueConstraint<TNumber?>
-		where TNumber : struct, INumber<TNumber>
-	{
-		public ConstraintResult IsMetBy(TNumber? actual)
-		{
-			Actual = actual;
-			Outcome = actual is not null && actual < default(TNumber)
-				? Outcome.Success
-				: Outcome.Failure;
-			return this;
-		}
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-			=> stringBuilder.Append(Grammars.Verb(ExpectIsNegative, ExpectAreNegative));
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-			=> stringBuilder.Append(Grammars.Verb(ExpectIsNotNegative, ExpectAreNotNegative));
-	}
+		=> Satisfies(subject, static actual => actual < default(TNumber), NegativeTexts, true);
 #else
 	private const string IsNegativeSummary = "Verifies that the subject is negative.";
 	private const string IsNotNegativeSummary = "Verifies that the subject is not negative.";
@@ -146,10 +78,7 @@ public static partial class ThatNumber
 		NumberSign<TNumber> sign,
 		bool negated)
 		where TNumber : struct, IComparable<TNumber>
-		=> new(subject.Get().ExpectationBuilder.AddConstraint((Sign: sign, Negated: negated),
-				static (state, it, grammars) =>
-					new IsNegativeConstraint<TNumber>(it, grammars, state.Sign.IsNegative).InvertIf(state.Negated)),
-			subject);
+		=> Satisfies(subject, sign.IsNegative, NegativeTexts, negated);
 
 	[CreateExpectationFamily("Is{Not}Negative", Factory = typeof(SignedNumberFactory), GuaranteesNotNull = true,
 		Summary = IsNegativeSummary, NegatedSummary = IsNotNegativeSummary, Remarks = IsNegativeRemarks)]
@@ -158,66 +87,6 @@ public static partial class ThatNumber
 		NumberSign<TNumber> sign,
 		bool negated)
 		where TNumber : struct, IComparable<TNumber>
-		=> new(subject.Get().ExpectationBuilder.AddConstraint((Sign: sign, Negated: negated),
-				static (state, it, grammars) =>
-					new NullableIsNegativeConstraint<TNumber>(it, grammars, state.Sign.IsNegative)
-						.InvertIf(state.Negated)),
-			subject);
-
-	private sealed class IsNegativeConstraint<TNumber>(
-		string it,
-		ExpectationGrammars grammars,
-		Func<TNumber, bool> predicate)
-		: ConstraintResult.WithValue<TNumber>(it, grammars),
-			IValueConstraint<TNumber>
-		where TNumber : struct, IComparable<TNumber>
-	{
-		public ConstraintResult IsMetBy(TNumber actual)
-		{
-			Actual = actual;
-			Outcome = predicate(actual) ? Outcome.Success : Outcome.Failure;
-			return this;
-		}
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-			=> stringBuilder.Append(Grammars.Verb(ExpectIsNegative, ExpectAreNegative));
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-			=> stringBuilder.Append(Grammars.Verb(ExpectIsNotNegative, ExpectAreNotNegative));
-	}
-
-	private sealed class NullableIsNegativeConstraint<TNumber>(
-		string it,
-		ExpectationGrammars grammars,
-		Func<TNumber, bool> predicate)
-		: ConstraintResult.WithNotNullValue<TNumber?>(it, grammars),
-			IValueConstraint<TNumber?>
-		where TNumber : struct, IComparable<TNumber>
-	{
-		public ConstraintResult IsMetBy(TNumber? actual)
-		{
-			Actual = actual;
-			Outcome = actual is not null && predicate(actual.Value) ? Outcome.Success : Outcome.Failure;
-			return this;
-		}
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-			=> stringBuilder.Append(Grammars.Verb(ExpectIsNegative, ExpectAreNegative));
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-			=> stringBuilder.Append(Grammars.Verb(ExpectIsNotNegative, ExpectAreNotNegative));
-	}
+		=> Satisfies(subject, sign.IsNegative, NegativeTexts, negated);
 #endif
 }

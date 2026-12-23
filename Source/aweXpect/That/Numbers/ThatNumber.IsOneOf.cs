@@ -26,17 +26,7 @@ public static partial class ThatNumber
 		this IThat<TNumber> subject,
 		params TNumber?[] expected)
 		where TNumber : struct, INumber<TNumber>
-	{
-		IEnumerable<TNumber?> expectedValues = expected.ToNonEmptyValues(false);
-		return new NumberToleranceResult<TNumber, IThat<TNumber>>(
-			subject.Get().ExpectationBuilder.AddConstraint(expectedValues,
-				static (expectedValues, it, grammars) =>
-					new IsOneOfConstraintWithNullable<TNumber>(it, grammars, expectedValues,
-						null),
-				out IsOneOfConstraintWithNullable<TNumber> constraint),
-			subject,
-			constraint);
-	}
+		=> OneOf(subject, expected, null, new NumberTolerance<TNumber>(CalculateDifference), false);
 
 	/// <summary>
 	///     Verifies that the subject is one of the <paramref name="expected" /> values.
@@ -45,17 +35,7 @@ public static partial class ThatNumber
 		this IThat<TNumber?> subject,
 		params TNumber?[] expected)
 		where TNumber : struct, INumber<TNumber>
-	{
-		IEnumerable<TNumber?> expectedValues = expected.ToNonEmptyValues(false);
-		return new NullableNumberToleranceResult<TNumber, IThat<TNumber?>>(
-			subject.Get().ExpectationBuilder.AddConstraint(expectedValues,
-				static (expectedValues, it, grammars) =>
-					new NullableIsOneOfConstraintWithNullable<TNumber>(it, grammars, expectedValues,
-						null),
-				out NullableIsOneOfConstraintWithNullable<TNumber> constraint),
-			subject,
-			constraint);
-	}
+		=> OneOf(subject, expected, null, new NumberTolerance<TNumber>(CalculateDifference), false);
 
 	/// <summary>
 	///     Verifies that the subject is one of the <paramref name="expected" /> values.
@@ -65,18 +45,8 @@ public static partial class ThatNumber
 		IEnumerable<TNumber> expected,
 		[CallerArgumentExpression("expected")] string doNotPopulateThisValue = "")
 		where TNumber : struct, INumber<TNumber>
-	{
-		IEnumerable<TNumber> expectedValues = expected.ToNonEmptyValues(false);
-		return new NumberToleranceResult<TNumber, IThat<TNumber>>(
-			subject.Get().ExpectationBuilder.AddConstraint(
-				(ExpectedValues: expectedValues, DoNotPopulateThisValue: doNotPopulateThisValue),
-				static (state, it, grammars) =>
-					new IsOneOfConstraint<TNumber>(it, grammars, state.ExpectedValues,
-						state.DoNotPopulateThisValue),
-				out IsOneOfConstraint<TNumber> constraint),
-			subject,
-			constraint);
-	}
+		=> OneOf(subject, expected, doNotPopulateThisValue, new NumberTolerance<TNumber>(CalculateDifference),
+			false);
 
 	/// <summary>
 	///     Verifies that the subject is one of the <paramref name="expected" /> values.
@@ -86,18 +56,8 @@ public static partial class ThatNumber
 		IEnumerable<TNumber> expected,
 		[CallerArgumentExpression("expected")] string doNotPopulateThisValue = "")
 		where TNumber : struct, INumber<TNumber>
-	{
-		IEnumerable<TNumber> expectedValues = expected.ToNonEmptyValues(false);
-		return new NullableNumberToleranceResult<TNumber, IThat<TNumber?>>(
-			subject.Get().ExpectationBuilder.AddConstraint(
-				(ExpectedValues: expectedValues, DoNotPopulateThisValue: doNotPopulateThisValue),
-				static (state, it, grammars) =>
-					new NullableIsOneOfConstraint<TNumber>(it, grammars, state.ExpectedValues,
-						state.DoNotPopulateThisValue),
-				out NullableIsOneOfConstraint<TNumber> constraint),
-			subject,
-			constraint);
-	}
+		=> OneOf(subject, expected, doNotPopulateThisValue, new NumberTolerance<TNumber>(CalculateDifference),
+			false);
 
 	/// <summary>
 	///     Verifies that the subject is one of the <paramref name="expected" /> values.
@@ -107,18 +67,8 @@ public static partial class ThatNumber
 		IEnumerable<TNumber?> expected,
 		[CallerArgumentExpression("expected")] string doNotPopulateThisValue = "")
 		where TNumber : struct, INumber<TNumber>
-	{
-		IEnumerable<TNumber?> expectedValues = expected.ToNonEmptyValues(false);
-		return new NumberToleranceResult<TNumber, IThat<TNumber>>(
-			subject.Get().ExpectationBuilder.AddConstraint(
-				(ExpectedValues: expectedValues, DoNotPopulateThisValue: doNotPopulateThisValue),
-				static (state, it, grammars) =>
-					new IsOneOfConstraintWithNullable<TNumber>(it, grammars, state.ExpectedValues,
-						state.DoNotPopulateThisValue),
-				out IsOneOfConstraintWithNullable<TNumber> constraint),
-			subject,
-			constraint);
-	}
+		=> OneOf(subject, expected, doNotPopulateThisValue, new NumberTolerance<TNumber>(CalculateDifference),
+			false);
 
 	/// <summary>
 	///     Verifies that the subject is one of the <paramref name="expected" /> values.
@@ -128,18 +78,8 @@ public static partial class ThatNumber
 		IEnumerable<TNumber?> expected,
 		[CallerArgumentExpression("expected")] string doNotPopulateThisValue = "")
 		where TNumber : struct, INumber<TNumber>
-	{
-		IEnumerable<TNumber?> expectedValues = expected.ToNonEmptyValues(false);
-		return new NullableNumberToleranceResult<TNumber, IThat<TNumber?>>(
-			subject.Get().ExpectationBuilder.AddConstraint(
-				(ExpectedValues: expectedValues, DoNotPopulateThisValue: doNotPopulateThisValue),
-				static (state, it, grammars) =>
-					new NullableIsOneOfConstraintWithNullable<TNumber>(it, grammars, state.ExpectedValues,
-						state.DoNotPopulateThisValue),
-				out NullableIsOneOfConstraintWithNullable<TNumber> constraint),
-			subject,
-			constraint);
-	}
+		=> OneOf(subject, expected, doNotPopulateThisValue, new NumberTolerance<TNumber>(CalculateDifference),
+			false);
 
 	/// <summary>
 	///     Verifies that the subject is not one of the <paramref name="unexpected" /> values.
@@ -148,17 +88,7 @@ public static partial class ThatNumber
 		this IThat<TNumber> subject,
 		params TNumber?[] unexpected)
 		where TNumber : struct, INumber<TNumber>
-	{
-		IEnumerable<TNumber?> unexpectedValues = unexpected.ToNonEmptyValues(true);
-		return new NumberToleranceResult<TNumber, IThat<TNumber>>(
-			subject.Get().ExpectationBuilder.AddConstraint(unexpectedValues,
-				static (unexpectedValues, it, grammars) =>
-					new IsOneOfConstraintWithNullable<TNumber>(it, grammars, unexpectedValues,
-						null).Invert(),
-				out IsOneOfConstraintWithNullable<TNumber> constraint),
-			subject,
-			constraint);
-	}
+		=> OneOf(subject, unexpected, null, new NumberTolerance<TNumber>(CalculateDifference), true);
 
 	/// <summary>
 	///     Verifies that the subject is not one of the <paramref name="unexpected" /> values.
@@ -167,18 +97,7 @@ public static partial class ThatNumber
 		this IThat<TNumber?> subject,
 		params TNumber?[] unexpected)
 		where TNumber : struct, INumber<TNumber>
-	{
-		IEnumerable<TNumber?> unexpectedValues = unexpected.ToNonEmptyValues(true);
-		return new NullableNumberToleranceResult<TNumber, IThat<TNumber?>>(
-			subject.Get().ExpectationBuilder.AddConstraint(unexpectedValues,
-				static (unexpectedValues, it, grammars) =>
-					new NullableIsOneOfConstraintWithNullable<TNumber>(it, grammars, unexpectedValues,
-							null)
-						.Invert(),
-				out NullableIsOneOfConstraintWithNullable<TNumber> constraint),
-			subject,
-			constraint);
-	}
+		=> OneOf(subject, unexpected, null, new NumberTolerance<TNumber>(CalculateDifference), true);
 
 	/// <summary>
 	///     Verifies that the subject is not one of the <paramref name="unexpected" /> values.
@@ -189,19 +108,8 @@ public static partial class ThatNumber
 		[CallerArgumentExpression("unexpected")]
 		string doNotPopulateThisValue = "")
 		where TNumber : struct, INumber<TNumber>
-	{
-		IEnumerable<TNumber> unexpectedValues = unexpected.ToNonEmptyValues(true);
-		return new NumberToleranceResult<TNumber, IThat<TNumber>>(
-			subject.Get().ExpectationBuilder.AddConstraint(
-				(UnexpectedValues: unexpectedValues, DoNotPopulateThisValue: doNotPopulateThisValue),
-				static (state, it, grammars) =>
-					new IsOneOfConstraint<TNumber>(it, grammars, state.UnexpectedValues,
-							state.DoNotPopulateThisValue)
-						.Invert(),
-				out IsOneOfConstraint<TNumber> constraint),
-			subject,
-			constraint);
-	}
+		=> OneOf(subject, unexpected, doNotPopulateThisValue, new NumberTolerance<TNumber>(CalculateDifference),
+			true);
 
 	/// <summary>
 	///     Verifies that the subject is not one of the <paramref name="unexpected" /> values.
@@ -212,19 +120,8 @@ public static partial class ThatNumber
 		[CallerArgumentExpression("unexpected")]
 		string doNotPopulateThisValue = "")
 		where TNumber : struct, INumber<TNumber>
-	{
-		IEnumerable<TNumber> unexpectedValues = unexpected.ToNonEmptyValues(true);
-		return new NullableNumberToleranceResult<TNumber, IThat<TNumber?>>(
-			subject.Get().ExpectationBuilder.AddConstraint(
-				(UnexpectedValues: unexpectedValues, DoNotPopulateThisValue: doNotPopulateThisValue),
-				static (state, it, grammars) =>
-					new NullableIsOneOfConstraint<TNumber>(it, grammars, state.UnexpectedValues,
-							state.DoNotPopulateThisValue)
-						.Invert(),
-				out NullableIsOneOfConstraint<TNumber> constraint),
-			subject,
-			constraint);
-	}
+		=> OneOf(subject, unexpected, doNotPopulateThisValue, new NumberTolerance<TNumber>(CalculateDifference),
+			true);
 
 	/// <summary>
 	///     Verifies that the subject is not one of the <paramref name="unexpected" /> values.
@@ -235,19 +132,8 @@ public static partial class ThatNumber
 		[CallerArgumentExpression("unexpected")]
 		string doNotPopulateThisValue = "")
 		where TNumber : struct, INumber<TNumber>
-	{
-		IEnumerable<TNumber?> unexpectedValues = unexpected.ToNonEmptyValues(true);
-		return new NumberToleranceResult<TNumber, IThat<TNumber>>(
-			subject.Get().ExpectationBuilder.AddConstraint(
-				(UnexpectedValues: unexpectedValues, DoNotPopulateThisValue: doNotPopulateThisValue),
-				static (state, it, grammars) =>
-					new IsOneOfConstraintWithNullable<TNumber>(it, grammars, state.UnexpectedValues,
-							state.DoNotPopulateThisValue)
-						.Invert(),
-				out IsOneOfConstraintWithNullable<TNumber> constraint),
-			subject,
-			constraint);
-	}
+		=> OneOf(subject, unexpected, doNotPopulateThisValue, new NumberTolerance<TNumber>(CalculateDifference),
+			true);
 
 	/// <summary>
 	///     Verifies that the subject is not one of the <paramref name="unexpected" /> values.
@@ -258,227 +144,8 @@ public static partial class ThatNumber
 		[CallerArgumentExpression("unexpected")]
 		string doNotPopulateThisValue = "")
 		where TNumber : struct, INumber<TNumber>
-	{
-		IEnumerable<TNumber?> unexpectedValues = unexpected.ToNonEmptyValues(true);
-		return new NullableNumberToleranceResult<TNumber, IThat<TNumber?>>(
-			subject.Get().ExpectationBuilder.AddConstraint(
-				(UnexpectedValues: unexpectedValues, DoNotPopulateThisValue: doNotPopulateThisValue),
-				static (state, it, grammars) =>
-					new NullableIsOneOfConstraintWithNullable<TNumber>(it, grammars, state.UnexpectedValues,
-							state.DoNotPopulateThisValue)
-						.Invert(),
-				out NullableIsOneOfConstraintWithNullable<TNumber> constraint),
-			subject,
-			constraint);
-	}
-
-	private sealed class IsOneOfConstraint<TNumber>(
-		string it,
-		ExpectationGrammars grammars,
-		IEnumerable<TNumber> expected,
-		string? expectedExpression)
-		: ConstraintResult.WithValue<TNumber>(it, grammars),
-			IValueConstraint<TNumber>,
-			IOptionsHolderSource<NumberTolerance<TNumber>>
-		where TNumber : struct, INumber<TNumber>
-	{
-		private OptionsHolder<NumberTolerance<TNumber>>? _optionsHolder;
-
-		private NumberTolerance<TNumber> CurrentOptions
-			=> _optionsHolder is null ? new NumberTolerance<TNumber>(CalculateDifference) : _optionsHolder.Value;
-
-		/// <inheritdoc cref="IOptionsHolderSource{TOptions}.Holder" />
-		OptionsHolder<NumberTolerance<TNumber>> IOptionsHolderSource<NumberTolerance<TNumber>>.Holder
-			=> _optionsHolder ??= new OptionsHolder<NumberTolerance<TNumber>>(new NumberTolerance<TNumber>(CalculateDifference));
-
-		public ConstraintResult IsMetBy(TNumber actual)
-		{
-			Actual = actual;
-			Outcome = IsWithinToleranceOfAny(CurrentOptions, actual, expected);
-			return this;
-		}
-
-		/// <inheritdoc />
-		public override void AppendContexts(ResultContextCollector contexts)
-			=> contexts.AddExpectedValuesContext(expectedExpression, expected, Grammars);
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is one of ", "are one of "));
-			stringBuilder.Append(expectedExpression?.TrimCommonWhiteSpace() ?? Formatter.Format(expected));
-			stringBuilder.Append(CurrentOptions);
-		}
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-			AppendDifferenceToClosest(stringBuilder, Actual, expected.Select(value => (TNumber?)value), CurrentOptions);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is not one of ", "are not one of "));
-			stringBuilder.Append(expectedExpression?.TrimCommonWhiteSpace() ?? Formatter.Format(expected));
-			stringBuilder.Append(CurrentOptions);
-		}
-	}
-
-	private sealed class NullableIsOneOfConstraint<TNumber>(
-		string it,
-		ExpectationGrammars grammars,
-		IEnumerable<TNumber> expected,
-		string? expectedExpression)
-		: ConstraintResult.WithValue<TNumber?>(it, grammars),
-			IValueConstraint<TNumber?>,
-			IOptionsHolderSource<NumberTolerance<TNumber>>
-		where TNumber : struct, INumber<TNumber>
-	{
-		private OptionsHolder<NumberTolerance<TNumber>>? _optionsHolder;
-
-		private NumberTolerance<TNumber> CurrentOptions
-			=> _optionsHolder is null ? new NumberTolerance<TNumber>(CalculateDifference) : _optionsHolder.Value;
-
-		/// <inheritdoc cref="IOptionsHolderSource{TOptions}.Holder" />
-		OptionsHolder<NumberTolerance<TNumber>> IOptionsHolderSource<NumberTolerance<TNumber>>.Holder
-			=> _optionsHolder ??= new OptionsHolder<NumberTolerance<TNumber>>(new NumberTolerance<TNumber>(CalculateDifference));
-
-		public ConstraintResult IsMetBy(TNumber? actual)
-		{
-			Actual = actual;
-			Outcome = IsWithinToleranceOfAny(CurrentOptions, actual, expected);
-			return this;
-		}
-
-		/// <inheritdoc />
-		public override void AppendContexts(ResultContextCollector contexts)
-			=> contexts.AddExpectedValuesContext(expectedExpression, expected, Grammars);
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is one of ", "are one of "));
-			stringBuilder.Append(expectedExpression?.TrimCommonWhiteSpace() ?? Formatter.Format(expected));
-			stringBuilder.Append(CurrentOptions);
-		}
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-			AppendDifferenceToClosest(stringBuilder, Actual, expected.Select(value => (TNumber?)value), CurrentOptions);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is not one of ", "are not one of "));
-			stringBuilder.Append(expectedExpression?.TrimCommonWhiteSpace() ?? Formatter.Format(expected));
-			stringBuilder.Append(CurrentOptions);
-		}
-	}
-
-	private sealed class IsOneOfConstraintWithNullable<TNumber>(
-		string it,
-		ExpectationGrammars grammars,
-		IEnumerable<TNumber?> expected,
-		string? expectedExpression)
-		: ConstraintResult.WithValue<TNumber>(it, grammars),
-			IValueConstraint<TNumber>,
-			IOptionsHolderSource<NumberTolerance<TNumber>>
-		where TNumber : struct, INumber<TNumber>
-	{
-		private OptionsHolder<NumberTolerance<TNumber>>? _optionsHolder;
-
-		private NumberTolerance<TNumber> CurrentOptions
-			=> _optionsHolder is null ? new NumberTolerance<TNumber>(CalculateDifference) : _optionsHolder.Value;
-
-		/// <inheritdoc cref="IOptionsHolderSource{TOptions}.Holder" />
-		OptionsHolder<NumberTolerance<TNumber>> IOptionsHolderSource<NumberTolerance<TNumber>>.Holder
-			=> _optionsHolder ??= new OptionsHolder<NumberTolerance<TNumber>>(new NumberTolerance<TNumber>(CalculateDifference));
-
-		public ConstraintResult IsMetBy(TNumber actual)
-		{
-			Actual = actual;
-			Outcome = IsWithinToleranceOfAny(CurrentOptions, actual, expected);
-			return this;
-		}
-
-		/// <inheritdoc />
-		public override void AppendContexts(ResultContextCollector contexts)
-			=> contexts.AddExpectedValuesContext(expectedExpression, expected, Grammars);
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is one of ", "are one of "));
-			stringBuilder.Append(expectedExpression?.TrimCommonWhiteSpace() ?? Formatter.Format(expected));
-			stringBuilder.Append(CurrentOptions);
-		}
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-			AppendDifferenceToClosest(stringBuilder, Actual, expected, CurrentOptions);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is not one of ", "are not one of "));
-			stringBuilder.Append(expectedExpression?.TrimCommonWhiteSpace() ?? Formatter.Format(expected));
-			stringBuilder.Append(CurrentOptions);
-		}
-	}
-
-	private sealed class NullableIsOneOfConstraintWithNullable<TNumber>(
-		string it,
-		ExpectationGrammars grammars,
-		IEnumerable<TNumber?> expected,
-		string? expectedExpression)
-		: ConstraintResult.WithValue<TNumber?>(it, grammars),
-			IValueConstraint<TNumber?>,
-			IOptionsHolderSource<NumberTolerance<TNumber>>
-		where TNumber : struct, INumber<TNumber>
-	{
-		private OptionsHolder<NumberTolerance<TNumber>>? _optionsHolder;
-
-		private NumberTolerance<TNumber> CurrentOptions
-			=> _optionsHolder is null ? new NumberTolerance<TNumber>(CalculateDifference) : _optionsHolder.Value;
-
-		/// <inheritdoc cref="IOptionsHolderSource{TOptions}.Holder" />
-		OptionsHolder<NumberTolerance<TNumber>> IOptionsHolderSource<NumberTolerance<TNumber>>.Holder
-			=> _optionsHolder ??= new OptionsHolder<NumberTolerance<TNumber>>(new NumberTolerance<TNumber>(CalculateDifference));
-
-		public ConstraintResult IsMetBy(TNumber? actual)
-		{
-			Actual = actual;
-			Outcome = IsWithinToleranceOfAny(CurrentOptions, actual, expected);
-			return this;
-		}
-
-		/// <inheritdoc />
-		public override void AppendContexts(ResultContextCollector contexts)
-			=> contexts.AddExpectedValuesContext(expectedExpression, expected, Grammars);
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is one of ", "are one of "));
-			stringBuilder.Append(expectedExpression?.TrimCommonWhiteSpace() ?? Formatter.Format(expected));
-			stringBuilder.Append(CurrentOptions);
-		}
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-			AppendDifferenceToClosest(stringBuilder, Actual, expected, CurrentOptions);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is not one of ", "are not one of "));
-			stringBuilder.Append(expectedExpression?.TrimCommonWhiteSpace() ?? Formatter.Format(expected));
-			stringBuilder.Append(CurrentOptions);
-		}
-	}
+		=> OneOf(subject, unexpected, doNotPopulateThisValue, new NumberTolerance<TNumber>(CalculateDifference),
+			true);
 #else
 	private const string IsOneOfSummary =
 		"Verifies that the subject is one of the <paramref name=\"expected\" /> values.";
@@ -497,21 +164,7 @@ public static partial class ThatNumber
 		string? expectedExpression,
 		bool negated)
 		where TNumber : struct, IComparable<TNumber>
-	{
-		NumberTolerance<TNumber> options = initialOptions;
-		IEnumerable<TNumber?> expectedValues = expected.ToNonEmptyValues(negated);
-		return new NumberToleranceResult<TNumber, IThat<TNumber>>(
-			subject.Get().ExpectationBuilder.AddConstraint(
-				(ExpectedValues: expectedValues, ExpectedExpression: expectedExpression, Options: options,
-					Negated: negated),
-				static (state, it, grammars) =>
-					new IsOneOfConstraintWithNullable<TNumber>(it, grammars, state.ExpectedValues,
-						state.ExpectedExpression, state.Options)
-						.InvertIf(state.Negated),
-				out IsOneOfConstraintWithNullable<TNumber> constraint),
-			subject,
-			constraint);
-	}
+		=> OneOf(subject, expected, expectedExpression, initialOptions, negated);
 
 	[CreateExpectationFamily("Is{Not}OneOf", Factory = typeof(NumberToleranceFactory),
 		Summary = IsOneOfSummary, NegatedSummary = IsNotOneOfSummary)]
@@ -522,21 +175,7 @@ public static partial class ThatNumber
 		string? expectedExpression,
 		bool negated)
 		where TNumber : struct, IComparable<TNumber>
-	{
-		NumberTolerance<TNumber> options = initialOptions;
-		IEnumerable<TNumber> expectedValues = expected.ToNonEmptyValues(negated);
-		return new NumberToleranceResult<TNumber, IThat<TNumber>>(
-			subject.Get().ExpectationBuilder.AddConstraint(
-				(ExpectedValues: expectedValues, ExpectedExpression: expectedExpression, Options: options,
-					Negated: negated),
-				static (state, it, grammars) =>
-					new IsOneOfConstraint<TNumber>(it, grammars, state.ExpectedValues,
-						state.ExpectedExpression, state.Options)
-						.InvertIf(state.Negated),
-				out IsOneOfConstraint<TNumber> constraint),
-			subject,
-			constraint);
-	}
+		=> OneOf(subject, expected, expectedExpression, initialOptions, negated);
 
 	[CreateExpectationFamily("Is{Not}OneOf", Factory = typeof(NumberToleranceFactory),
 		Summary = IsOneOfSummary, NegatedSummary = IsNotOneOfSummary)]
@@ -550,21 +189,7 @@ public static partial class ThatNumber
 			string? expectedExpression,
 			bool negated)
 		where TNumber : struct, IComparable<TNumber>
-	{
-		NumberTolerance<TNumber> options = initialOptions;
-		IEnumerable<TNumber?> expectedValues = expected.ToNonEmptyValues(negated);
-		return new NullableNumberToleranceResult<TNumber, IThat<TNumber?>>(
-			subject.Get().ExpectationBuilder.AddConstraint(
-				(ExpectedValues: expectedValues, ExpectedExpression: expectedExpression, Options: options,
-					Negated: negated),
-				static (state, it, grammars) =>
-					new NullableIsOneOfConstraintWithNullable<TNumber>(it, grammars, state.ExpectedValues,
-						state.ExpectedExpression, state.Options)
-						.InvertIf(state.Negated),
-				out NullableIsOneOfConstraintWithNullable<TNumber> constraint),
-			subject,
-			constraint);
-	}
+		=> OneOf(subject, expected, expectedExpression, initialOptions, negated);
 
 	[CreateExpectationFamily("Is{Not}OneOf", Factory = typeof(NumberToleranceFactory),
 		Summary = IsOneOfSummary, NegatedSummary = IsNotOneOfSummary)]
@@ -575,21 +200,76 @@ public static partial class ThatNumber
 		string? expectedExpression,
 		bool negated)
 		where TNumber : struct, IComparable<TNumber>
-	{
-		NumberTolerance<TNumber> options = initialOptions;
-		IEnumerable<TNumber> expectedValues = expected.ToNonEmptyValues(negated);
-		return new NullableNumberToleranceResult<TNumber, IThat<TNumber?>>(
-			subject.Get().ExpectationBuilder.AddConstraint(
-				(ExpectedValues: expectedValues, ExpectedExpression: expectedExpression, Options: options,
+		=> OneOf(subject, expected, expectedExpression, initialOptions, negated);
+#endif
+
+	private static NumberToleranceResult<TNumber, IThat<TNumber>> OneOf<TNumber>(IThat<TNumber> subject,
+		IEnumerable<TNumber> expected, string? expectedExpression, NumberTolerance<TNumber> options, bool negated)
+#if NET8_0_OR_GREATER
+		where TNumber : struct, INumber<TNumber>
+#else
+		where TNumber : struct, IComparable<TNumber>
+#endif
+		=> new(subject.Get().ExpectationBuilder.AddConstraint(
+				(Expected: expected.ToNonEmptyValues(negated), Expression: expectedExpression, Options: options,
 					Negated: negated),
 				static (state, it, grammars) =>
-					new NullableIsOneOfConstraint<TNumber>(it, grammars, state.ExpectedValues,
-						state.ExpectedExpression, state.Options)
+					new IsOneOfConstraint<TNumber>(it, grammars, state.Expected, state.Expression, state.Options)
 						.InvertIf(state.Negated),
+				out IsOneOfConstraint<TNumber> constraint),
+			subject,
+			constraint);
+
+	private static NullableNumberToleranceResult<TNumber, IThat<TNumber?>> OneOf<TNumber>(IThat<TNumber?> subject,
+		IEnumerable<TNumber> expected, string? expectedExpression, NumberTolerance<TNumber> options, bool negated)
+#if NET8_0_OR_GREATER
+		where TNumber : struct, INumber<TNumber>
+#else
+		where TNumber : struct, IComparable<TNumber>
+#endif
+		=> new(subject.Get().ExpectationBuilder.AddConstraint(
+				(Expected: expected.ToNonEmptyValues(negated), Expression: expectedExpression, Options: options,
+					Negated: negated),
+				static (state, it, grammars) =>
+					new NullableIsOneOfConstraint<TNumber>(it, grammars, state.Expected, state.Expression,
+						state.Options).InvertIf(state.Negated),
 				out NullableIsOneOfConstraint<TNumber> constraint),
 			subject,
 			constraint);
-	}
+
+	private static NumberToleranceResult<TNumber, IThat<TNumber>> OneOf<TNumber>(IThat<TNumber> subject,
+		IEnumerable<TNumber?> expected, string? expectedExpression, NumberTolerance<TNumber> options, bool negated)
+#if NET8_0_OR_GREATER
+		where TNumber : struct, INumber<TNumber>
+#else
+		where TNumber : struct, IComparable<TNumber>
+#endif
+		=> new(subject.Get().ExpectationBuilder.AddConstraint(
+				(Expected: expected.ToNonEmptyValues(negated), Expression: expectedExpression, Options: options,
+					Negated: negated),
+				static (state, it, grammars) =>
+					new IsOneOfConstraintWithNullable<TNumber>(it, grammars, state.Expected, state.Expression,
+						state.Options).InvertIf(state.Negated),
+				out IsOneOfConstraintWithNullable<TNumber> constraint),
+			subject,
+			constraint);
+
+	private static NullableNumberToleranceResult<TNumber, IThat<TNumber?>> OneOf<TNumber>(IThat<TNumber?> subject,
+		IEnumerable<TNumber?> expected, string? expectedExpression, NumberTolerance<TNumber> options, bool negated)
+#if NET8_0_OR_GREATER
+		where TNumber : struct, INumber<TNumber>
+#else
+		where TNumber : struct, IComparable<TNumber>
+#endif
+		=> new(subject.Get().ExpectationBuilder.AddConstraint(
+				(Expected: expected.ToNonEmptyValues(negated), Expression: expectedExpression, Options: options,
+					Negated: negated),
+				static (state, it, grammars) =>
+					new NullableIsOneOfConstraintWithNullable<TNumber>(it, grammars, state.Expected,
+						state.Expression, state.Options).InvertIf(state.Negated),
+				out NullableIsOneOfConstraintWithNullable<TNumber> constraint),
+			subject,
+			constraint);
 
 	private sealed class IsOneOfConstraint<TNumber>(
 		string it,
@@ -597,52 +277,20 @@ public static partial class ThatNumber
 		IEnumerable<TNumber> expected,
 		string? expectedExpression,
 		NumberTolerance<TNumber> options)
-		: ConstraintResult.WithValue<TNumber>(it, grammars),
-			IValueConstraint<TNumber>,
-			IOptionsHolderSource<NumberTolerance<TNumber>>
+		: IsOneOfConstraintBase<TNumber, TNumber, TNumber>(it, grammars, expected, expectedExpression, options),
+			IValueConstraint<TNumber>
+#if NET8_0_OR_GREATER
+		where TNumber : struct, INumber<TNumber>
+#else
 		where TNumber : struct, IComparable<TNumber>
+#endif
 	{
-		private OptionsHolder<NumberTolerance<TNumber>>? _optionsHolder;
-
-		private NumberTolerance<TNumber> CurrentOptions => _optionsHolder is null ? options : _optionsHolder.Value;
-
-		/// <inheritdoc cref="IOptionsHolderSource{TOptions}.Holder" />
-		OptionsHolder<NumberTolerance<TNumber>> IOptionsHolderSource<NumberTolerance<TNumber>>.Holder
-			=> _optionsHolder ??= new OptionsHolder<NumberTolerance<TNumber>>(options);
-
-		/// <inheritdoc />
-		public override void AppendContexts(ResultContextCollector contexts)
-			=> contexts.AddExpectedValuesContext(expectedExpression, expected, Grammars);
-
 		public ConstraintResult IsMetBy(TNumber actual)
-		{
-			Actual = actual;
-			Outcome = IsWithinToleranceOfAny(CurrentOptions, actual, expected);
-			return this;
-		}
+			=> Evaluate(actual, IsWithinToleranceOfAny(CurrentOptions, actual, Expected));
 
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is one of ", "are one of "));
-			stringBuilder.Append(expectedExpression?.TrimCommonWhiteSpace()
-			                     ?? ValueFormatters.Format(Formatter, expected));
-			stringBuilder.Append(CurrentOptions);
-		}
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-			AppendDifferenceToClosest(stringBuilder, Actual, expected.Select(value => (TNumber?)value), CurrentOptions);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is not one of ", "are not one of "));
-			stringBuilder.Append(expectedExpression?.TrimCommonWhiteSpace()
-			                     ?? ValueFormatters.Format(Formatter, expected));
-			stringBuilder.Append(CurrentOptions);
-		}
+		protected override void AppendDifferenceToExpected(StringBuilder stringBuilder)
+			=> AppendDifferenceToClosest(stringBuilder, Actual, Expected.Select(value => (TNumber?)value),
+				CurrentOptions);
 	}
 
 	private sealed class NullableIsOneOfConstraint<TNumber>(
@@ -651,52 +299,20 @@ public static partial class ThatNumber
 		IEnumerable<TNumber> expected,
 		string? expectedExpression,
 		NumberTolerance<TNumber> options)
-		: ConstraintResult.WithValue<TNumber?>(it, grammars),
-			IValueConstraint<TNumber?>,
-			IOptionsHolderSource<NumberTolerance<TNumber>>
+		: IsOneOfConstraintBase<TNumber?, TNumber, TNumber>(it, grammars, expected, expectedExpression, options),
+			IValueConstraint<TNumber?>
+#if NET8_0_OR_GREATER
+		where TNumber : struct, INumber<TNumber>
+#else
 		where TNumber : struct, IComparable<TNumber>
+#endif
 	{
-		private OptionsHolder<NumberTolerance<TNumber>>? _optionsHolder;
-
-		private NumberTolerance<TNumber> CurrentOptions => _optionsHolder is null ? options : _optionsHolder.Value;
-
-		/// <inheritdoc cref="IOptionsHolderSource{TOptions}.Holder" />
-		OptionsHolder<NumberTolerance<TNumber>> IOptionsHolderSource<NumberTolerance<TNumber>>.Holder
-			=> _optionsHolder ??= new OptionsHolder<NumberTolerance<TNumber>>(options);
-
-		/// <inheritdoc />
-		public override void AppendContexts(ResultContextCollector contexts)
-			=> contexts.AddExpectedValuesContext(expectedExpression, expected, Grammars);
-
 		public ConstraintResult IsMetBy(TNumber? actual)
-		{
-			Actual = actual;
-			Outcome = IsWithinToleranceOfAny(CurrentOptions, actual, expected);
-			return this;
-		}
+			=> Evaluate(actual, IsWithinToleranceOfAny(CurrentOptions, actual, Expected));
 
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is one of ", "are one of "));
-			stringBuilder.Append(expectedExpression?.TrimCommonWhiteSpace()
-			                     ?? ValueFormatters.Format(Formatter, expected));
-			stringBuilder.Append(CurrentOptions);
-		}
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-			AppendDifferenceToClosest(stringBuilder, Actual, expected.Select(value => (TNumber?)value), CurrentOptions);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is not one of ", "are not one of "));
-			stringBuilder.Append(expectedExpression?.TrimCommonWhiteSpace()
-			                     ?? ValueFormatters.Format(Formatter, expected));
-			stringBuilder.Append(CurrentOptions);
-		}
+		protected override void AppendDifferenceToExpected(StringBuilder stringBuilder)
+			=> AppendDifferenceToClosest(stringBuilder, Actual, Expected.Select(value => (TNumber?)value),
+				CurrentOptions);
 	}
 
 	private sealed class IsOneOfConstraintWithNullable<TNumber>(
@@ -705,52 +321,19 @@ public static partial class ThatNumber
 		IEnumerable<TNumber?> expected,
 		string? expectedExpression,
 		NumberTolerance<TNumber> options)
-		: ConstraintResult.WithValue<TNumber>(it, grammars),
-			IValueConstraint<TNumber>,
-			IOptionsHolderSource<NumberTolerance<TNumber>>
+		: IsOneOfConstraintBase<TNumber, TNumber, TNumber?>(it, grammars, expected, expectedExpression, options),
+			IValueConstraint<TNumber>
+#if NET8_0_OR_GREATER
+		where TNumber : struct, INumber<TNumber>
+#else
 		where TNumber : struct, IComparable<TNumber>
+#endif
 	{
-		private OptionsHolder<NumberTolerance<TNumber>>? _optionsHolder;
-
-		private NumberTolerance<TNumber> CurrentOptions => _optionsHolder is null ? options : _optionsHolder.Value;
-
-		/// <inheritdoc cref="IOptionsHolderSource{TOptions}.Holder" />
-		OptionsHolder<NumberTolerance<TNumber>> IOptionsHolderSource<NumberTolerance<TNumber>>.Holder
-			=> _optionsHolder ??= new OptionsHolder<NumberTolerance<TNumber>>(options);
-
-		/// <inheritdoc />
-		public override void AppendContexts(ResultContextCollector contexts)
-			=> contexts.AddExpectedValuesContext(expectedExpression, expected, Grammars);
-
 		public ConstraintResult IsMetBy(TNumber actual)
-		{
-			Actual = actual;
-			Outcome = IsWithinToleranceOfAny(CurrentOptions, actual, expected);
-			return this;
-		}
+			=> Evaluate(actual, IsWithinToleranceOfAny(CurrentOptions, actual, Expected));
 
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is one of ", "are one of "));
-			stringBuilder.Append(expectedExpression?.TrimCommonWhiteSpace()
-			                     ?? ValueFormatters.Format(Formatter, expected));
-			stringBuilder.Append(CurrentOptions);
-		}
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-			AppendDifferenceToClosest(stringBuilder, Actual, expected, CurrentOptions);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is not one of ", "are not one of "));
-			stringBuilder.Append(expectedExpression?.TrimCommonWhiteSpace()
-			                     ?? ValueFormatters.Format(Formatter, expected));
-			stringBuilder.Append(CurrentOptions);
-		}
+		protected override void AppendDifferenceToExpected(StringBuilder stringBuilder)
+			=> AppendDifferenceToClosest(stringBuilder, Actual, Expected, CurrentOptions);
 	}
 
 	private sealed class NullableIsOneOfConstraintWithNullable<TNumber>(
@@ -759,35 +342,62 @@ public static partial class ThatNumber
 		IEnumerable<TNumber?> expected,
 		string? expectedExpression,
 		NumberTolerance<TNumber> options)
-		: ConstraintResult.WithValue<TNumber?>(it, grammars),
-			IValueConstraint<TNumber?>,
-			IOptionsHolderSource<NumberTolerance<TNumber>>
+		: IsOneOfConstraintBase<TNumber?, TNumber, TNumber?>(it, grammars, expected, expectedExpression, options),
+			IValueConstraint<TNumber?>
+#if NET8_0_OR_GREATER
+		where TNumber : struct, INumber<TNumber>
+#else
 		where TNumber : struct, IComparable<TNumber>
+#endif
+	{
+		public ConstraintResult IsMetBy(TNumber? actual)
+			=> Evaluate(actual, IsWithinToleranceOfAny(CurrentOptions, actual, Expected));
+
+		protected override void AppendDifferenceToExpected(StringBuilder stringBuilder)
+			=> AppendDifferenceToClosest(stringBuilder, Actual, Expected, CurrentOptions);
+	}
+
+	private abstract class IsOneOfConstraintBase<TSubject, TNumber, TExpected>(
+		string it,
+		ExpectationGrammars grammars,
+		IEnumerable<TExpected> expected,
+		string? expectedExpression,
+		NumberTolerance<TNumber> options)
+		: ConstraintResult.WithValue<TSubject>(it, grammars),
+			IOptionsHolderSource<NumberTolerance<TNumber>>
+#if NET8_0_OR_GREATER
+		where TNumber : struct, INumber<TNumber>
+#else
+		where TNumber : struct, IComparable<TNumber>
+#endif
 	{
 		private OptionsHolder<NumberTolerance<TNumber>>? _optionsHolder;
 
-		private NumberTolerance<TNumber> CurrentOptions => _optionsHolder is null ? options : _optionsHolder.Value;
+		protected NumberTolerance<TNumber> CurrentOptions => _optionsHolder is null ? options : _optionsHolder.Value;
 
 		/// <inheritdoc cref="IOptionsHolderSource{TOptions}.Holder" />
 		OptionsHolder<NumberTolerance<TNumber>> IOptionsHolderSource<NumberTolerance<TNumber>>.Holder
 			=> _optionsHolder ??= new OptionsHolder<NumberTolerance<TNumber>>(options);
 
+		protected IsOneOfConstraintBase<TSubject, TNumber, TExpected> Evaluate(TSubject actual, Outcome outcome)
+		{
+			Actual = actual;
+			Outcome = outcome;
+			return this;
+		}
+
+		protected IEnumerable<TExpected> Expected => expected;
+
+		protected abstract void AppendDifferenceToExpected(StringBuilder stringBuilder);
+
 		/// <inheritdoc />
 		public override void AppendContexts(ResultContextCollector contexts)
 			=> contexts.AddExpectedValuesContext(expectedExpression, expected, Grammars);
 
-		public ConstraintResult IsMetBy(TNumber? actual)
-		{
-			Actual = actual;
-			Outcome = IsWithinToleranceOfAny(CurrentOptions, actual, expected);
-			return this;
-		}
-
 		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
 		{
 			stringBuilder.Append(Grammars.Verb("is one of ", "are one of "));
-			stringBuilder.Append(expectedExpression?.TrimCommonWhiteSpace()
-			                     ?? ValueFormatters.Format(Formatter, expected));
+			stringBuilder.Append(expectedExpression?.TrimCommonWhiteSpace() ?? Formatter.Format(expected));
 			stringBuilder.Append(CurrentOptions);
 		}
 
@@ -795,18 +405,16 @@ public static partial class ThatNumber
 		{
 			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
 			Formatter.Format(stringBuilder, Actual);
-			AppendDifferenceToClosest(stringBuilder, Actual, expected, CurrentOptions);
+			AppendDifferenceToExpected(stringBuilder);
 		}
 
 		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
 		{
 			stringBuilder.Append(Grammars.Verb("is not one of ", "are not one of "));
-			stringBuilder.Append(expectedExpression?.TrimCommonWhiteSpace()
-			                     ?? ValueFormatters.Format(Formatter, expected));
+			stringBuilder.Append(expectedExpression?.TrimCommonWhiteSpace() ?? Formatter.Format(expected));
 			stringBuilder.Append(CurrentOptions);
 		}
 	}
-#endif
 
 	/// <remarks>
 	///     The options are read once and the candidates are checked without a closure, because this runs for every

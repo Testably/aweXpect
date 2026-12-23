@@ -25,17 +25,7 @@ public static partial class ThatNumber
 	public static BetweenResult<NumberToleranceResult<TNumber, IThat<TNumber>>, TNumber?> IsBetween<TNumber>(
 		this IThat<TNumber> subject, TNumber? minimum)
 		where TNumber : struct, INumber<TNumber>
-		=> new(maximum =>
-		{
-			return new NumberToleranceResult<TNumber, IThat<TNumber>>(
-				subject.Get().ExpectationBuilder.AddConstraint(
-					(Minimum: minimum, Maximum: maximum),
-					static (state, it, grammars) =>
-						new IsBetweenConstraint<TNumber>(it, grammars, state.Minimum, state.Maximum),
-					out IsBetweenConstraint<TNumber> constraint),
-				subject,
-				constraint);
-		});
+		=> Between(subject, minimum, new NumberTolerance<TNumber>(CalculateDifference), false);
 
 	/// <summary>
 	///     Verifies that the subject is between the <paramref name="minimum" />…
@@ -49,17 +39,7 @@ public static partial class ThatNumber
 	public static BetweenResult<NumberToleranceResult<TNumber, IThat<TNumber?>>, TNumber?> IsBetween<TNumber>(
 		this IThat<TNumber?> subject, TNumber? minimum)
 		where TNumber : struct, INumber<TNumber>
-		=> new(maximum =>
-		{
-			return new NumberToleranceResult<TNumber, IThat<TNumber?>>(
-				subject.Get().ExpectationBuilder.AddConstraint(
-					(Minimum: minimum, Maximum: maximum),
-					static (state, it, grammars) =>
-						new NullableIsBetweenConstraint<TNumber>(it, grammars, state.Minimum, state.Maximum),
-					out NullableIsBetweenConstraint<TNumber> constraint),
-				subject,
-				constraint);
-		});
+		=> Between(subject, minimum, new NumberTolerance<TNumber>(CalculateDifference), false);
 
 	/// <summary>
 	///     Verifies that the subject is not between the <paramref name="minimum" />…
@@ -72,18 +52,7 @@ public static partial class ThatNumber
 	public static BetweenResult<NumberToleranceResult<TNumber, IThat<TNumber>>, TNumber?> IsNotBetween<TNumber>(
 		this IThat<TNumber> subject, TNumber? minimum)
 		where TNumber : struct, INumber<TNumber>
-		=> new(maximum =>
-		{
-			return new NumberToleranceResult<TNumber, IThat<TNumber>>(
-				subject.Get().ExpectationBuilder.AddConstraint(
-					(Minimum: minimum, Maximum: maximum),
-					static (state, it, grammars) =>
-						new IsBetweenConstraint<TNumber>(it, grammars, state.Minimum, state.Maximum)
-							.Invert(),
-					out IsBetweenConstraint<TNumber> constraint),
-				subject,
-				constraint);
-		});
+		=> Between(subject, minimum, new NumberTolerance<TNumber>(CalculateDifference), true);
 
 	/// <summary>
 	///     Verifies that the subject is not between the <paramref name="minimum" />…
@@ -97,167 +66,7 @@ public static partial class ThatNumber
 	public static BetweenResult<NumberToleranceResult<TNumber, IThat<TNumber?>>, TNumber?> IsNotBetween<TNumber>(
 		this IThat<TNumber?> subject, TNumber? minimum)
 		where TNumber : struct, INumber<TNumber>
-		=> new(maximum =>
-		{
-			return new NumberToleranceResult<TNumber, IThat<TNumber?>>(
-				subject.Get().ExpectationBuilder.AddConstraint(
-					(Minimum: minimum, Maximum: maximum),
-					static (state, it, grammars) =>
-						new NullableIsBetweenConstraint<TNumber>(it, grammars, state.Minimum, state.Maximum).Invert(),
-					out NullableIsBetweenConstraint<TNumber> constraint),
-				subject,
-				constraint);
-		});
-
-	private sealed class IsBetweenConstraint<TNumber> : OrderingConstraint<TNumber>,
-		IValueConstraint<TNumber>,
-		IOptionsHolderSource<NumberTolerance<TNumber>>
-		where TNumber : struct, INumber<TNumber>
-	{
-		private readonly TNumber? _maximum;
-		private readonly TNumber? _minimum;
-
-		private OptionsHolder<NumberTolerance<TNumber>>? _optionsHolder;
-
-		private NumberTolerance<TNumber> CurrentOptions
-			=> _optionsHolder is null ? new NumberTolerance<TNumber>(CalculateDifference) : _optionsHolder.Value;
-
-		/// <inheritdoc cref="IOptionsHolderSource{TOptions}.Holder" />
-		OptionsHolder<NumberTolerance<TNumber>> IOptionsHolderSource<NumberTolerance<TNumber>>.Holder
-			=> _optionsHolder ??= new OptionsHolder<NumberTolerance<TNumber>>(new NumberTolerance<TNumber>(CalculateDifference));
-
-		public IsBetweenConstraint(string it,
-			ExpectationGrammars grammars,
-			TNumber? minimum,
-			TNumber? maximum) : base(it, grammars, minimum is null || maximum is null)
-		{
-			minimum.ThrowIfNaN();
-			maximum.ThrowIfNaN();
-			if (maximum < minimum)
-			{
-				// ReSharper disable once LocalizableElement
-				throw Tracing.WriteException(
-					new ArgumentOutOfRangeException(nameof(maximum),
-						"The maximum must be greater than or equal to the minimum."));
-			}
-
-			_minimum = minimum;
-			_maximum = maximum;
-		}
-
-		public ConstraintResult IsMetBy(TNumber actual)
-		{
-			Actual = actual;
-			if (IsIncomparable)
-			{
-				Outcome = Outcome.FailureBothWays;
-				return this;
-			}
-
-			Outcome = CurrentOptions.IsInRange(actual, _minimum, _maximum) ? Outcome.Success : Outcome.Failure;
-			return this;
-		}
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is between ", "are between "));
-			Formatter.Format(stringBuilder, _minimum);
-			stringBuilder.Append(" and ");
-			Formatter.Format(stringBuilder, _maximum);
-			stringBuilder.Append(CurrentOptions);
-		}
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-			AppendDifferenceToRange(stringBuilder, Actual, _minimum, _maximum);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is not between ", "are not between "));
-			Formatter.Format(stringBuilder, _minimum);
-			stringBuilder.Append(" and ");
-			Formatter.Format(stringBuilder, _maximum);
-			stringBuilder.Append(CurrentOptions);
-		}
-	}
-
-	private sealed class NullableIsBetweenConstraint<TNumber> : OrderingConstraint<TNumber?>,
-		IValueConstraint<TNumber?>,
-		IOptionsHolderSource<NumberTolerance<TNumber>>
-		where TNumber : struct, INumber<TNumber>
-	{
-		private readonly TNumber? _maximum;
-		private readonly TNumber? _minimum;
-
-		private OptionsHolder<NumberTolerance<TNumber>>? _optionsHolder;
-
-		private NumberTolerance<TNumber> CurrentOptions
-			=> _optionsHolder is null ? new NumberTolerance<TNumber>(CalculateDifference) : _optionsHolder.Value;
-
-		/// <inheritdoc cref="IOptionsHolderSource{TOptions}.Holder" />
-		OptionsHolder<NumberTolerance<TNumber>> IOptionsHolderSource<NumberTolerance<TNumber>>.Holder
-			=> _optionsHolder ??= new OptionsHolder<NumberTolerance<TNumber>>(new NumberTolerance<TNumber>(CalculateDifference));
-
-		public NullableIsBetweenConstraint(string it,
-			ExpectationGrammars grammars,
-			TNumber? minimum,
-			TNumber? maximum) : base(it, grammars, minimum is null || maximum is null)
-		{
-			minimum.ThrowIfNaN();
-			maximum.ThrowIfNaN();
-			if (maximum < minimum)
-			{
-				// ReSharper disable once LocalizableElement
-				throw Tracing.WriteException(
-					new ArgumentOutOfRangeException(nameof(maximum),
-						"The maximum must be greater than or equal to the minimum."));
-			}
-
-			_minimum = minimum;
-			_maximum = maximum;
-		}
-
-		public ConstraintResult IsMetBy(TNumber? actual)
-		{
-			Actual = actual;
-			if (IsIncomparable)
-			{
-				Outcome = Outcome.FailureBothWays;
-				return this;
-			}
-
-			Outcome = CurrentOptions.IsInRange(actual, _minimum, _maximum) ? Outcome.Success : Outcome.Failure;
-			return this;
-		}
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is between ", "are between "));
-			Formatter.Format(stringBuilder, _minimum);
-			stringBuilder.Append(" and ");
-			Formatter.Format(stringBuilder, _maximum);
-			stringBuilder.Append(CurrentOptions);
-		}
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-			AppendDifferenceToRange(stringBuilder, Actual, _minimum, _maximum);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is not between ", "are not between "));
-			Formatter.Format(stringBuilder, _minimum);
-			stringBuilder.Append(" and ");
-			Formatter.Format(stringBuilder, _maximum);
-			stringBuilder.Append(CurrentOptions);
-		}
-	}
+		=> Between(subject, minimum, new NumberTolerance<TNumber>(CalculateDifference), true);
 #else
 	private const string IsBetweenSummary =
 		"Verifies that the subject is between the <paramref name=\"minimum\" />…";
@@ -278,18 +87,7 @@ public static partial class ThatNumber
 		NumberTolerance<TNumber> initialOptions,
 		bool negated)
 		where TNumber : struct, IComparable<TNumber>
-	{
-		NumberTolerance<TNumber> options = initialOptions;
-		return new(maximum => new NumberToleranceResult<TNumber, IThat<TNumber>>(
-			subject.Get().ExpectationBuilder.AddConstraint(
-				(Minimum: minimum, Maximum: maximum, Options: options, Negated: negated),
-				static (state, it, grammars) =>
-					new IsBetweenConstraint<TNumber>(it, grammars, state.Minimum, state.Maximum, state.Options)
-						.InvertIf(state.Negated),
-				out IsBetweenConstraint<TNumber> constraint),
-			subject,
-			constraint));
-	}
+		=> Between(subject, minimum, initialOptions, negated);
 
 	[CreateExpectationFamily("Is{Not}Between", Factory = typeof(NumberToleranceFactory), GuaranteesNotNull = true,
 		Summary = IsBetweenSummary, NegatedSummary = IsNotBetweenSummary, Remarks = IsBetweenRemarks)]
@@ -300,173 +98,157 @@ public static partial class ThatNumber
 			NumberTolerance<TNumber> initialOptions,
 			bool negated)
 		where TNumber : struct, IComparable<TNumber>
-	{
-		NumberTolerance<TNumber> options = initialOptions;
-		return new(maximum => new NumberToleranceResult<TNumber, IThat<TNumber?>>(
+		=> Between(subject, minimum, initialOptions, negated);
+#endif
+
+	private static BetweenResult<NumberToleranceResult<TNumber, IThat<TNumber>>, TNumber?> Between<TNumber>(
+		IThat<TNumber> subject, TNumber? minimum, NumberTolerance<TNumber> options, bool negated)
+#if NET8_0_OR_GREATER
+		where TNumber : struct, INumber<TNumber>
+#else
+		where TNumber : struct, IComparable<TNumber>
+#endif
+		=> new(maximum => new NumberToleranceResult<TNumber, IThat<TNumber>>(
 			subject.Get().ExpectationBuilder.AddConstraint(
 				(Minimum: minimum, Maximum: maximum, Options: options, Negated: negated),
 				static (state, it, grammars) =>
-					new NullableIsBetweenConstraint<TNumber>(it, grammars, state.Minimum, state.Maximum, state.Options)
+					new IsBetweenConstraint<TNumber>(it, grammars, state.Minimum, state.Maximum, state.Options)
 						.InvertIf(state.Negated),
+				out IsBetweenConstraint<TNumber> constraint),
+			subject,
+			constraint));
+
+	private static BetweenResult<NumberToleranceResult<TNumber, IThat<TNumber?>>, TNumber?> Between<TNumber>(
+		IThat<TNumber?> subject, TNumber? minimum, NumberTolerance<TNumber> options, bool negated)
+#if NET8_0_OR_GREATER
+		where TNumber : struct, INumber<TNumber>
+#else
+		where TNumber : struct, IComparable<TNumber>
+#endif
+		=> new(maximum => new NumberToleranceResult<TNumber, IThat<TNumber?>>(
+			subject.Get().ExpectationBuilder.AddConstraint(
+				(Minimum: minimum, Maximum: maximum, Options: options, Negated: negated),
+				static (state, it, grammars) =>
+					new NullableIsBetweenConstraint<TNumber>(it, grammars, state.Minimum, state.Maximum,
+						state.Options).InvertIf(state.Negated),
 				out NullableIsBetweenConstraint<TNumber> constraint),
 			subject,
 			constraint));
-	}
 
-	private sealed class IsBetweenConstraint<TNumber> : OrderingConstraint<TNumber>,
-		IValueConstraint<TNumber>,
-		IOptionsHolderSource<NumberTolerance<TNumber>>
+	private sealed class IsBetweenConstraint<TNumber>(
+		string it,
+		ExpectationGrammars grammars,
+		TNumber? minimum,
+		TNumber? maximum,
+		NumberTolerance<TNumber> options)
+		: IsBetweenConstraintBase<TNumber, TNumber>(it, grammars, minimum, maximum, options),
+			IValueConstraint<TNumber>
+#if NET8_0_OR_GREATER
+		where TNumber : struct, INumber<TNumber>
+#else
 		where TNumber : struct, IComparable<TNumber>
-	{
-		private readonly TNumber? _maximum;
-		private readonly TNumber? _minimum;
-		private readonly NumberTolerance<TNumber> _options;
-
-		private OptionsHolder<NumberTolerance<TNumber>>? _optionsHolder;
-
-		private NumberTolerance<TNumber> CurrentOptions => _optionsHolder is null ? _options : _optionsHolder.Value;
-
-		/// <inheritdoc cref="IOptionsHolderSource{TOptions}.Holder" />
-		OptionsHolder<NumberTolerance<TNumber>> IOptionsHolderSource<NumberTolerance<TNumber>>.Holder
-			=> _optionsHolder ??= new OptionsHolder<NumberTolerance<TNumber>>(_options);
-
-		public IsBetweenConstraint(string it,
-			ExpectationGrammars grammars,
-			TNumber? minimum,
-			TNumber? maximum,
-			NumberTolerance<TNumber> options) : base(it, grammars, minimum is null || maximum is null)
-		{
-			minimum.ThrowIfNaN();
-			maximum.ThrowIfNaN();
-			if (maximum != null && minimum != null &&
-			    maximum.Value.CompareTo(minimum.Value) < 0)
-			{
-				// ReSharper disable once LocalizableElement
-				throw Tracing.WriteException(
-					new ArgumentOutOfRangeException(nameof(maximum),
-						"The maximum must be greater than or equal to the minimum."));
-			}
-
-			_minimum = minimum;
-			_maximum = maximum;
-			_options = options;
-		}
-
-		public ConstraintResult IsMetBy(TNumber actual)
-		{
-			Actual = actual;
-			if (IsIncomparable)
-			{
-				Outcome = Outcome.FailureBothWays;
-				return this;
-			}
-
-			Outcome = CurrentOptions.IsInRange(actual, _minimum, _maximum) ? Outcome.Success : Outcome.Failure;
-			return this;
-		}
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is between ", "are between "));
-			Formatter.Format(stringBuilder, _minimum);
-			stringBuilder.Append(" and ");
-			Formatter.Format(stringBuilder, _maximum);
-			stringBuilder.Append(CurrentOptions);
-		}
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-			AppendDifferenceToRange(stringBuilder, Actual, _minimum, _maximum, CurrentOptions);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is not between ", "are not between "));
-			Formatter.Format(stringBuilder, _minimum);
-			stringBuilder.Append(" and ");
-			Formatter.Format(stringBuilder, _maximum);
-			stringBuilder.Append(CurrentOptions);
-		}
-	}
-
-	private sealed class NullableIsBetweenConstraint<TNumber> : OrderingConstraint<TNumber?>,
-		IValueConstraint<TNumber?>,
-		IOptionsHolderSource<NumberTolerance<TNumber>>
-		where TNumber : struct, IComparable<TNumber>
-	{
-		private readonly TNumber? _maximum;
-		private readonly TNumber? _minimum;
-		private readonly NumberTolerance<TNumber> _options;
-
-		private OptionsHolder<NumberTolerance<TNumber>>? _optionsHolder;
-
-		private NumberTolerance<TNumber> CurrentOptions => _optionsHolder is null ? _options : _optionsHolder.Value;
-
-		/// <inheritdoc cref="IOptionsHolderSource{TOptions}.Holder" />
-		OptionsHolder<NumberTolerance<TNumber>> IOptionsHolderSource<NumberTolerance<TNumber>>.Holder
-			=> _optionsHolder ??= new OptionsHolder<NumberTolerance<TNumber>>(_options);
-
-		public NullableIsBetweenConstraint(string it,
-			ExpectationGrammars grammars,
-			TNumber? minimum,
-			TNumber? maximum,
-			NumberTolerance<TNumber> options) : base(it, grammars, minimum is null || maximum is null)
-		{
-			minimum.ThrowIfNaN();
-			maximum.ThrowIfNaN();
-			if (maximum != null && minimum != null &&
-			    maximum.Value.CompareTo(minimum.Value) < 0)
-			{
-				// ReSharper disable once LocalizableElement
-				throw Tracing.WriteException(
-					new ArgumentOutOfRangeException(nameof(maximum),
-						"The maximum must be greater than or equal to the minimum."));
-			}
-
-			_minimum = minimum;
-			_maximum = maximum;
-			_options = options;
-		}
-
-		public ConstraintResult IsMetBy(TNumber? actual)
-		{
-			Actual = actual;
-			if (IsIncomparable)
-			{
-				Outcome = Outcome.FailureBothWays;
-				return this;
-			}
-
-			Outcome = CurrentOptions.IsInRange(actual, _minimum, _maximum) ? Outcome.Success : Outcome.Failure;
-			return this;
-		}
-
-		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is between ", "are between "));
-			Formatter.Format(stringBuilder, _minimum);
-			stringBuilder.Append(" and ");
-			Formatter.Format(stringBuilder, _maximum);
-			stringBuilder.Append(CurrentOptions);
-		}
-
-		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
-			Formatter.Format(stringBuilder, Actual);
-			AppendDifferenceToRange(stringBuilder, Actual, _minimum, _maximum, CurrentOptions);
-		}
-
-		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
-		{
-			stringBuilder.Append(Grammars.Verb("is not between ", "are not between "));
-			Formatter.Format(stringBuilder, _minimum);
-			stringBuilder.Append(" and ");
-			Formatter.Format(stringBuilder, _maximum);
-			stringBuilder.Append(CurrentOptions);
-		}
-	}
 #endif
+	{
+		protected override TNumber? ActualNumber => Actual;
+
+		public ConstraintResult IsMetBy(TNumber actual) => Evaluate(actual, actual);
+	}
+
+	private sealed class NullableIsBetweenConstraint<TNumber>(
+		string it,
+		ExpectationGrammars grammars,
+		TNumber? minimum,
+		TNumber? maximum,
+		NumberTolerance<TNumber> options)
+		: IsBetweenConstraintBase<TNumber?, TNumber>(it, grammars, minimum, maximum, options),
+			IValueConstraint<TNumber?>
+#if NET8_0_OR_GREATER
+		where TNumber : struct, INumber<TNumber>
+#else
+		where TNumber : struct, IComparable<TNumber>
+#endif
+	{
+		protected override TNumber? ActualNumber => Actual;
+
+		public ConstraintResult IsMetBy(TNumber? actual) => Evaluate(actual, actual);
+	}
+
+	private abstract class IsBetweenConstraintBase<TSubject, TNumber> : OrderingConstraint<TSubject>,
+		IOptionsHolderSource<NumberTolerance<TNumber>>
+#if NET8_0_OR_GREATER
+		where TNumber : struct, INumber<TNumber>
+#else
+		where TNumber : struct, IComparable<TNumber>
+#endif
+	{
+		private readonly TNumber? _maximum;
+		private readonly TNumber? _minimum;
+		private readonly NumberTolerance<TNumber> _options;
+
+		private OptionsHolder<NumberTolerance<TNumber>>? _optionsHolder;
+
+		protected IsBetweenConstraintBase(string it,
+			ExpectationGrammars grammars,
+			TNumber? minimum,
+			TNumber? maximum,
+			NumberTolerance<TNumber> options) : base(it, grammars, minimum is null || maximum is null)
+		{
+			minimum.ThrowIfNaN();
+			maximum.ThrowIfNaN();
+			ThrowHelper.ThrowIfMaximumIsBelowMinimum(minimum, maximum);
+			_minimum = minimum;
+			_maximum = maximum;
+			_options = options;
+		}
+
+		private NumberTolerance<TNumber> CurrentOptions => _optionsHolder is null ? _options : _optionsHolder.Value;
+
+		protected abstract TNumber? ActualNumber { get; }
+
+		/// <inheritdoc cref="IOptionsHolderSource{TOptions}.Holder" />
+		OptionsHolder<NumberTolerance<TNumber>> IOptionsHolderSource<NumberTolerance<TNumber>>.Holder
+			=> _optionsHolder ??= new OptionsHolder<NumberTolerance<TNumber>>(_options);
+
+		protected IsBetweenConstraintBase<TSubject, TNumber> Evaluate(TSubject actual, TNumber? actualNumber)
+		{
+			Actual = actual;
+			if (IsIncomparable)
+			{
+				Outcome = Outcome.FailureBothWays;
+				return this;
+			}
+
+			Outcome = CurrentOptions.IsInRange(actualNumber, _minimum, _maximum) ? Outcome.Success : Outcome.Failure;
+			return this;
+		}
+
+		protected override void AppendNormalExpectation(StringBuilder stringBuilder, string? indentation = null)
+		{
+			stringBuilder.Append(Grammars.Verb("is between ", "are between "));
+			Formatter.Format(stringBuilder, _minimum);
+			stringBuilder.Append(" and ");
+			Formatter.Format(stringBuilder, _maximum);
+			stringBuilder.Append(CurrentOptions);
+		}
+
+		protected override void AppendNormalResult(StringBuilder stringBuilder, string? indentation = null)
+		{
+			stringBuilder.Append(It).Append(Grammars.SubjectVerb(It, " was ", " were "));
+			Formatter.Format(stringBuilder, Actual);
+#if NET8_0_OR_GREATER
+			AppendDifferenceToRange(stringBuilder, ActualNumber, _minimum, _maximum);
+#else
+			AppendDifferenceToRange(stringBuilder, ActualNumber, _minimum, _maximum, CurrentOptions);
+#endif
+		}
+
+		protected override void AppendNegatedExpectation(StringBuilder stringBuilder, string? indentation = null)
+		{
+			stringBuilder.Append(Grammars.Verb("is not between ", "are not between "));
+			Formatter.Format(stringBuilder, _minimum);
+			stringBuilder.Append(" and ");
+			Formatter.Format(stringBuilder, _maximum);
+			stringBuilder.Append(CurrentOptions);
+		}
+	}
 }
