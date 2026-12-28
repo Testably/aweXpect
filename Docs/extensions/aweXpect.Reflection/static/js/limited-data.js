@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "TypeHasAttribute": {
     "commits": [
       {
-        "sha": "ce2186a29d4f8a3654622501ec069426d98071cc",
-        "author": "dependabot[bot]",
-        "date": "Tue Nov 17 00:13:48 2026 \u002B0000",
-        "message": "chore: Bump Microsoft.NET.Test.Sdk from 18.11.0 to 18.12.0 (#2258)"
-      },
-      {
         "sha": "17ab26bafed9a747ab6ac050412fcdebf287f233",
         "author": "dependabot[bot]",
         "date": "Tue Nov 17 00:18:31 2026 \u002B0000",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 22:44:53 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.6 to 3.1.1 (#2310)"
+      },
+      {
+        "sha": "1117beb7b429b80303e5aac560d39409309794ba",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
+        "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
       }
     ],
     "labels": [
-      "ce2186a2",
       "17ab26ba",
       "27f14a50",
       "f8eeb7c9",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "aae0e102",
       "29da9e69",
       "a10623d0",
-      "4299f93d"
+      "4299f93d",
+      "1117beb7"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          787.2326662699381,
           563.241699899946,
           787.2180207116263,
           728.8556622823079,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           734.3226817937998,
           602.1579065322876,
           541.6841805775961,
-          554.2954353332519
+          554.2954353332519,
+          771.1789876302083
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          941.4769315083821,
           699.9812914984567,
           815.0031562951895,
           904.2626403808594,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           887.2870668411255,
           608.9168067296346,
           680.8922464506967,
-          550.7450548171997
+          550.7450548171997,
+          793.0851801554362
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "TypeIsNotStatic": {
     "commits": [
       {
-        "sha": "ce2186a29d4f8a3654622501ec069426d98071cc",
-        "author": "dependabot[bot]",
-        "date": "Tue Nov 17 00:13:48 2026 \u002B0000",
-        "message": "chore: Bump Microsoft.NET.Test.Sdk from 18.11.0 to 18.12.0 (#2258)"
-      },
-      {
         "sha": "17ab26bafed9a747ab6ac050412fcdebf287f233",
         "author": "dependabot[bot]",
         "date": "Tue Nov 17 00:18:31 2026 \u002B0000",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 22:44:53 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.6 to 3.1.1 (#2310)"
+      },
+      {
+        "sha": "1117beb7b429b80303e5aac560d39409309794ba",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
+        "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
       }
     ],
     "labels": [
-      "ce2186a2",
       "17ab26ba",
       "27f14a50",
       "f8eeb7c9",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "aae0e102",
       "29da9e69",
       "a10623d0",
-      "4299f93d"
+      "4299f93d",
+      "1117beb7"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          110.87616055011749,
           83.28741684981755,
           118.18258684022086,
           101.50236657261848,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           98.27256509462993,
           77.3667520682017,
           79.59534991582235,
-          75.32876052856446
+          75.32876052856446,
+          111.91856684855053
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          210.8187549908956,
           161.43262677533286,
           264.75631523132324,
           211.03309110005696,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           198.7732543627421,
           175.35279205640157,
           184.92491805553436,
-          162.10582478841147
+          162.10582478841147,
+          229.52973663012187
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "TypesAreSealed": {
     "commits": [
       {
-        "sha": "ce2186a29d4f8a3654622501ec069426d98071cc",
-        "author": "dependabot[bot]",
-        "date": "Tue Nov 17 00:13:48 2026 \u002B0000",
-        "message": "chore: Bump Microsoft.NET.Test.Sdk from 18.11.0 to 18.12.0 (#2258)"
-      },
-      {
         "sha": "17ab26bafed9a747ab6ac050412fcdebf287f233",
         "author": "dependabot[bot]",
         "date": "Tue Nov 17 00:18:31 2026 \u002B0000",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 22:44:53 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.6 to 3.1.1 (#2310)"
+      },
+      {
+        "sha": "1117beb7b429b80303e5aac560d39409309794ba",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
+        "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
       }
     ],
     "labels": [
-      "ce2186a2",
       "17ab26ba",
       "27f14a50",
       "f8eeb7c9",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "aae0e102",
       "29da9e69",
       "a10623d0",
-      "4299f93d"
+      "4299f93d",
+      "1117beb7"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2013.0489398411341,
           1406.1968065897624,
           1482.6042119344077,
           1804.8351776123047,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           1887.992606163025,
           1099.6086303710938,
           1422.486423083714,
-          1107.7818609873455
+          1107.7818609873455,
+          1449.7999207632881
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          1519.3359895070394,
           1082.1711365836006,
           1391.061471557617,
           1443.0469772338868,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           1468.5347518920898,
           1059.296569697062,
           1195.6503918965657,
-          1012.8342699686687
+          1012.8342699686687,
+          1347.388366018023
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1762,7 +1762,6 @@ window.BENCHMARK_DATA = {
         "unit": "b",
         "data": [
           1953,
-          1953,
           1952,
           1953,
           1864,
@@ -1810,7 +1809,8 @@ window.BENCHMARK_DATA = {
           1864,
           1952,
           1864,
-          1864
+          1864,
+          1952
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1825,12 +1825,6 @@ window.BENCHMARK_DATA = {
   },
   "MethodsAreAsync": {
     "commits": [
-      {
-        "sha": "ce2186a29d4f8a3654622501ec069426d98071cc",
-        "author": "dependabot[bot]",
-        "date": "Tue Nov 17 00:13:48 2026 \u002B0000",
-        "message": "chore: Bump Microsoft.NET.Test.Sdk from 18.11.0 to 18.12.0 (#2258)"
-      },
       {
         "sha": "17ab26bafed9a747ab6ac050412fcdebf287f233",
         "author": "dependabot[bot]",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 22:44:53 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.6 to 3.1.1 (#2310)"
+      },
+      {
+        "sha": "1117beb7b429b80303e5aac560d39409309794ba",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
+        "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
       }
     ],
     "labels": [
-      "ce2186a2",
       "17ab26ba",
       "27f14a50",
       "f8eeb7c9",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "aae0e102",
       "29da9e69",
       "a10623d0",
-      "4299f93d"
+      "4299f93d",
+      "1117beb7"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2974.2957697550455,
           2141.7490712483723,
           2270.3395421164378,
           2770.814973977896,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           2740.4662192208425,
           1705.8051352183024,
           2145.618663787842,
-          1610.0872717539469
+          1610.0872717539469,
+          2185.3955200195314
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          3928.562005724226,
           3081.64146396092,
           3487.0175947461807,
           3773.1301961626327,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           3810.5142457144602,
           2683.3263870239257,
           3047.923215230306,
-          2474.293198805589
+          2474.293198805589,
+          3385.710350581578
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          3980,
           3981,
           3977,
           3980,
@@ -2418,6 +2417,7 @@ window.BENCHMARK_DATA = {
           3981,
           3977,
           3981,
+          3977,
           3977
         ],
         "borderColor": "#FF671B",
@@ -2433,12 +2433,6 @@ window.BENCHMARK_DATA = {
   },
   "TypeNullability": {
     "commits": [
-      {
-        "sha": "ce2186a29d4f8a3654622501ec069426d98071cc",
-        "author": "dependabot[bot]",
-        "date": "Tue Nov 17 00:13:48 2026 \u002B0000",
-        "message": "chore: Bump Microsoft.NET.Test.Sdk from 18.11.0 to 18.12.0 (#2258)"
-      },
       {
         "sha": "17ab26bafed9a747ab6ac050412fcdebf287f233",
         "author": "dependabot[bot]",
@@ -2732,10 +2726,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 22:44:53 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.6 to 3.1.1 (#2310)"
+      },
+      {
+        "sha": "1117beb7b429b80303e5aac560d39409309794ba",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
+        "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
       }
     ],
     "labels": [
-      "ce2186a2",
       "17ab26ba",
       "27f14a50",
       "f8eeb7c9",
@@ -2784,14 +2783,14 @@ window.BENCHMARK_DATA = {
       "aae0e102",
       "29da9e69",
       "a10623d0",
-      "4299f93d"
+      "4299f93d",
+      "1117beb7"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          384.18116452143744,
           269.73641735712687,
           361.24750049908954,
           380.6843703133719,
@@ -2840,7 +2839,8 @@ window.BENCHMARK_DATA = {
           379.29051465254565,
           269.72607381003246,
           296.0638762201582,
-          256.5836013158162
+          256.5836013158162,
+          362.93848040898644
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2916,7 +2916,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          2268.8003639808067,
           1692.1962135021504,
           2064.4339707692466,
           2299.6754776000976,
@@ -2965,7 +2964,8 @@ window.BENCHMARK_DATA = {
           2338.003385925293,
           1543.917446009318,
           1735.3572830200196,
-          1461.6648728688558
+          1461.6648728688558,
+          1975.2095975240072
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3042,12 +3042,6 @@ window.BENCHMARK_DATA = {
   "TypesDoNotDependOn": {
     "commits": [
       {
-        "sha": "ce2186a29d4f8a3654622501ec069426d98071cc",
-        "author": "dependabot[bot]",
-        "date": "Tue Nov 17 00:13:48 2026 \u002B0000",
-        "message": "chore: Bump Microsoft.NET.Test.Sdk from 18.11.0 to 18.12.0 (#2258)"
-      },
-      {
         "sha": "17ab26bafed9a747ab6ac050412fcdebf287f233",
         "author": "dependabot[bot]",
         "date": "Tue Nov 17 00:18:31 2026 \u002B0000",
@@ -3340,10 +3334,15 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 22:44:53 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.6 to 3.1.1 (#2310)"
+      },
+      {
+        "sha": "1117beb7b429b80303e5aac560d39409309794ba",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
+        "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
       }
     ],
     "labels": [
-      "ce2186a2",
       "17ab26ba",
       "27f14a50",
       "f8eeb7c9",
@@ -3392,14 +3391,14 @@ window.BENCHMARK_DATA = {
       "aae0e102",
       "29da9e69",
       "a10623d0",
-      "4299f93d"
+      "4299f93d",
+      "1117beb7"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2937.5468887329102,
           2203.4557136535645,
           2235.945356515738,
           2787.403914896647,
@@ -3448,7 +3447,8 @@ window.BENCHMARK_DATA = {
           2875.848545074463,
           1684.8116036823817,
           2286.9202021280926,
-          1693.1722465515136
+          1693.1722465515136,
+          2139.8076820373535
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -3524,7 +3524,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          281551.67637416295,
           239326.41012369792,
           269707.82828776044,
           275975.69470214844,
@@ -3573,7 +3572,8 @@ window.BENCHMARK_DATA = {
           279890.7362304687,
           185159.86350911457,
           243238.2318359375,
-          192786.69695172991
+          192786.69695172991,
+          261761.4090169271
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3585,7 +3585,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          17719,
           17576,
           17528,
           17577,
@@ -3634,6 +3633,7 @@ window.BENCHMARK_DATA = {
           17577,
           17528,
           17577,
+          17528,
           17528
         ],
         "borderColor": "#FF671B",
