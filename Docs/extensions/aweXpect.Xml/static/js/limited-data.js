@@ -2,12 +2,6 @@ window.BENCHMARK_DATA = {
   "Attribute": {
     "commits": [
       {
-        "sha": "2ae7ee43512d13451a09a412177dc8a4ce09863d",
-        "author": "dependabot[bot]",
-        "date": "Mon Nov 16 23:12:31 2026 \u002B0000",
-        "message": "chore: Bump the tunit group with 5 updates (#2254)"
-      },
-      {
         "sha": "ce2186a29d4f8a3654622501ec069426d98071cc",
         "author": "dependabot[bot]",
         "date": "Tue Nov 17 00:13:48 2026 \u002B0000",
@@ -300,10 +294,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 23 08:42:00 2026 \u002B0100",
         "message": "refactor: share the number constraints across target frameworks (#2304)"
+      },
+      {
+        "sha": "4299f93dcd4aa1b3c1ef65346b9b3ea249ec2e73",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 28 22:44:53 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.6 to 3.1.1 (#2310)"
       }
     ],
     "labels": [
-      "2ae7ee43",
       "ce2186a2",
       "17ab26ba",
       "27f14a50",
@@ -352,14 +351,14 @@ window.BENCHMARK_DATA = {
       "dbd11312",
       "aae0e102",
       "29da9e69",
-      "a10623d0"
+      "a10623d0",
+      "4299f93d"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          675.1143747057233,
           569.1153814951579,
           827.351542409261,
           445.6644116083781,
@@ -408,7 +407,8 @@ window.BENCHMARK_DATA = {
           753.487783065209,
           877.2508585793631,
           572.152442741394,
-          834.3481417383466
+          834.3481417383466,
+          563.9572374979655
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -484,7 +484,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          590.7775178909302,
           666.0961611821101,
           759.4289569173541,
           356.65176649093627,
@@ -533,7 +532,8 @@ window.BENCHMARK_DATA = {
           783.7022531509399,
           841.8101528803508,
           640.6185233933585,
-          817.0339686075846
+          817.0339686075846,
+          600.6100529157198
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -610,12 +610,6 @@ window.BENCHMARK_DATA = {
   "XmlString": {
     "commits": [
       {
-        "sha": "2ae7ee43512d13451a09a412177dc8a4ce09863d",
-        "author": "dependabot[bot]",
-        "date": "Mon Nov 16 23:12:31 2026 \u002B0000",
-        "message": "chore: Bump the tunit group with 5 updates (#2254)"
-      },
-      {
         "sha": "ce2186a29d4f8a3654622501ec069426d98071cc",
         "author": "dependabot[bot]",
         "date": "Tue Nov 17 00:13:48 2026 \u002B0000",
@@ -908,10 +902,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 23 08:42:00 2026 \u002B0100",
         "message": "refactor: share the number constraints across target frameworks (#2304)"
+      },
+      {
+        "sha": "4299f93dcd4aa1b3c1ef65346b9b3ea249ec2e73",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 28 22:44:53 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.6 to 3.1.1 (#2310)"
       }
     ],
     "labels": [
-      "2ae7ee43",
       "ce2186a2",
       "17ab26ba",
       "27f14a50",
@@ -960,14 +959,14 @@ window.BENCHMARK_DATA = {
       "dbd11312",
       "aae0e102",
       "29da9e69",
-      "a10623d0"
+      "a10623d0",
+      "4299f93d"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          3988.1017278035483,
           3668.6348592122395,
           4950.709079488119,
           2410.0212560017903,
@@ -1016,7 +1015,8 @@ window.BENCHMARK_DATA = {
           4713.554245503744,
           4964.000573730469,
           4354.289299519857,
-          5774.610527583531
+          5774.610527583531,
+          3745.916893005371
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1028,7 +1028,6 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
-          24178,
           24179,
           24179,
           24179,
@@ -1077,7 +1076,8 @@ window.BENCHMARK_DATA = {
           24179,
           24178,
           24179,
-          24179
+          24179,
+          24172
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1092,7 +1092,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          4388.988656107585,
           4581.673950703939,
           5929.844842529297,
           2823.146270206996,
@@ -1141,7 +1140,8 @@ window.BENCHMARK_DATA = {
           5617.616674695696,
           5605.619934590658,
           4888.509991455078,
-          6515.350289408366
+          6515.350289408366,
+          4727.6016184488935
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1218,12 +1218,6 @@ window.BENCHMARK_DATA = {
   "ElementMatches": {
     "commits": [
       {
-        "sha": "2ae7ee43512d13451a09a412177dc8a4ce09863d",
-        "author": "dependabot[bot]",
-        "date": "Mon Nov 16 23:12:31 2026 \u002B0000",
-        "message": "chore: Bump the tunit group with 5 updates (#2254)"
-      },
-      {
         "sha": "ce2186a29d4f8a3654622501ec069426d98071cc",
         "author": "dependabot[bot]",
         "date": "Tue Nov 17 00:13:48 2026 \u002B0000",
@@ -1516,10 +1510,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 23 08:42:00 2026 \u002B0100",
         "message": "refactor: share the number constraints across target frameworks (#2304)"
+      },
+      {
+        "sha": "4299f93dcd4aa1b3c1ef65346b9b3ea249ec2e73",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 28 22:44:53 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.6 to 3.1.1 (#2310)"
       }
     ],
     "labels": [
-      "2ae7ee43",
       "ce2186a2",
       "17ab26ba",
       "27f14a50",
@@ -1568,14 +1567,14 @@ window.BENCHMARK_DATA = {
       "dbd11312",
       "aae0e102",
       "29da9e69",
-      "a10623d0"
+      "a10623d0",
+      "4299f93d"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          2169.1837631225585,
           2350.6729265848794,
           2927.9446901957194,
           1476.0396695454915,
@@ -1624,7 +1623,8 @@ window.BENCHMARK_DATA = {
           2616.2315603402944,
           2817.909351348877,
           2253.164902496338,
-          3176.126550801595
+          3176.126550801595,
+          2150.3210287094116
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -1638,7 +1638,6 @@ window.BENCHMARK_DATA = {
         "data": [
           12654,
           12654,
-          12654,
           12728,
           12728,
           12654,
@@ -1680,6 +1679,7 @@ window.BENCHMARK_DATA = {
           12728,
           12654,
           12728,
+          12654,
           12654,
           12654,
           12654,
@@ -1700,7 +1700,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          2960.661494700114,
           3101.77290725708,
           3916.469506127494,
           1897.3640403747559,
@@ -1749,7 +1748,8 @@ window.BENCHMARK_DATA = {
           3612.8152303059896,
           3922.8972696940104,
           2864.240247599284,
-          4082.198334757487
+          4082.198334757487,
+          2792.1707590738934
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -1826,12 +1826,6 @@ window.BENCHMARK_DATA = {
   "ElementOrder": {
     "commits": [
       {
-        "sha": "2ae7ee43512d13451a09a412177dc8a4ce09863d",
-        "author": "dependabot[bot]",
-        "date": "Mon Nov 16 23:12:31 2026 \u002B0000",
-        "message": "chore: Bump the tunit group with 5 updates (#2254)"
-      },
-      {
         "sha": "ce2186a29d4f8a3654622501ec069426d98071cc",
         "author": "dependabot[bot]",
         "date": "Tue Nov 17 00:13:48 2026 \u002B0000",
@@ -2124,10 +2118,15 @@ window.BENCHMARK_DATA = {
         "author": "Valentin Breu\u00DF",
         "date": "Wed Dec 23 08:42:00 2026 \u002B0100",
         "message": "refactor: share the number constraints across target frameworks (#2304)"
+      },
+      {
+        "sha": "4299f93dcd4aa1b3c1ef65346b9b3ea249ec2e73",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 28 22:44:53 2026 \u002B0000",
+        "message": "chore: Bump softprops/action-gh-release from 3.0.6 to 3.1.1 (#2310)"
       }
     ],
     "labels": [
-      "2ae7ee43",
       "ce2186a2",
       "17ab26ba",
       "27f14a50",
@@ -2176,14 +2175,14 @@ window.BENCHMARK_DATA = {
       "dbd11312",
       "aae0e102",
       "29da9e69",
-      "a10623d0"
+      "a10623d0",
+      "4299f93d"
     ],
     "datasets": [
       {
         "label": "aweXpect time",
         "unit": "ns",
         "data": [
-          11225.8003213065,
           10878.861615862164,
           13981.511352539062,
           7317.715763854981,
@@ -2232,7 +2231,8 @@ window.BENCHMARK_DATA = {
           13822.809164937336,
           14458.550983683268,
           10915.823408944267,
-          14621.340028127035
+          14621.340028127035,
+          10650.010984148297
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2246,7 +2246,6 @@ window.BENCHMARK_DATA = {
         "data": [
           25367,
           25367,
-          25367,
           25440,
           25440,
           25367,
@@ -2288,6 +2287,7 @@ window.BENCHMARK_DATA = {
           25440,
           25367,
           25440,
+          25367,
           25367,
           25367,
           25367,
@@ -2308,7 +2308,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions time",
         "unit": "ns",
         "data": [
-          266174.2096354167,
           217493.41477748327,
           334666.9275948661,
           163348.84044596355,
@@ -2357,7 +2356,8 @@ window.BENCHMARK_DATA = {
           284301.67054966517,
           388507.1452799479,
           225095.36819893974,
-          337686.505078125
+          337686.505078125,
+          221292.634765625
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -2369,7 +2369,6 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
-          546622,
           546549,
           546601,
           546630,
@@ -2418,7 +2417,8 @@ window.BENCHMARK_DATA = {
           546550,
           546622,
           546549,
-          546602
+          546602,
+          546549
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
