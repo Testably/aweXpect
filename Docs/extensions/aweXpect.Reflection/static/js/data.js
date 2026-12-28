@@ -2028,6 +2028,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 22:44:53 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.6 to 3.1.1 (#2310)"
+      },
+      {
+        "sha": "1117beb7b429b80303e5aac560d39409309794ba",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
+        "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
       }
     ],
     "labels": [
@@ -2368,7 +2374,8 @@ window.BENCHMARK_DATA = {
       "aae0e102",
       "29da9e69",
       "a10623d0",
-      "4299f93d"
+      "4299f93d",
+      "1117beb7"
     ],
     "datasets": [
       {
@@ -2712,7 +2719,8 @@ window.BENCHMARK_DATA = {
           734.3226817937998,
           602.1579065322876,
           541.6841805775961,
-          554.2954353332519
+          554.2954353332519,
+          771.1789876302083
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2936,6 +2944,7 @@ window.BENCHMARK_DATA = {
           368,
           368,
           368,
+          544,
           544,
           544,
           544,
@@ -3413,7 +3422,8 @@ window.BENCHMARK_DATA = {
           887.2870668411255,
           608.9168067296346,
           680.8922464506967,
-          550.7450548171997
+          550.7450548171997,
+          793.0851801554362
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3425,6 +3435,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1248,
           1248,
           1248,
           1248,
@@ -5804,6 +5815,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 22:44:53 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.6 to 3.1.1 (#2310)"
+      },
+      {
+        "sha": "1117beb7b429b80303e5aac560d39409309794ba",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
+        "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
       }
     ],
     "labels": [
@@ -6144,7 +6161,8 @@ window.BENCHMARK_DATA = {
       "aae0e102",
       "29da9e69",
       "a10623d0",
-      "4299f93d"
+      "4299f93d",
+      "1117beb7"
     ],
     "datasets": [
       {
@@ -6488,7 +6506,8 @@ window.BENCHMARK_DATA = {
           98.27256509462993,
           77.3667520682017,
           79.59534991582235,
-          75.32876052856446
+          75.32876052856446,
+          111.91856684855053
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6635,6 +6654,7 @@ window.BENCHMARK_DATA = {
           296,
           296,
           296,
+          168,
           168,
           168,
           168,
@@ -7189,7 +7209,8 @@ window.BENCHMARK_DATA = {
           198.7732543627421,
           175.35279205640157,
           184.92491805553436,
-          162.10582478841147
+          162.10582478841147,
+          229.52973663012187
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -7201,6 +7222,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1032,
           1032,
           1032,
           1032,
@@ -9580,6 +9602,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 22:44:53 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.6 to 3.1.1 (#2310)"
+      },
+      {
+        "sha": "1117beb7b429b80303e5aac560d39409309794ba",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
+        "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
       }
     ],
     "labels": [
@@ -9920,7 +9948,8 @@ window.BENCHMARK_DATA = {
       "aae0e102",
       "29da9e69",
       "a10623d0",
-      "4299f93d"
+      "4299f93d",
+      "1117beb7"
     ],
     "datasets": [
       {
@@ -10264,7 +10293,8 @@ window.BENCHMARK_DATA = {
           1887.992606163025,
           1099.6086303710938,
           1422.486423083714,
-          1107.7818609873455
+          1107.7818609873455,
+          1449.7999207632881
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -10459,6 +10489,7 @@ window.BENCHMARK_DATA = {
           1808,
           1808,
           1808,
+          1856,
           1856,
           1856,
           1856,
@@ -10965,7 +10996,8 @@ window.BENCHMARK_DATA = {
           1468.5347518920898,
           1059.296569697062,
           1195.6503918965657,
-          1012.8342699686687
+          1012.8342699686687,
+          1347.388366018023
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -11314,7 +11346,8 @@ window.BENCHMARK_DATA = {
           1864,
           1952,
           1864,
-          1864
+          1864,
+          1952
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -13296,6 +13329,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 22:44:53 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.6 to 3.1.1 (#2310)"
+      },
+      {
+        "sha": "1117beb7b429b80303e5aac560d39409309794ba",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
+        "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
       }
     ],
     "labels": [
@@ -13626,7 +13665,8 @@ window.BENCHMARK_DATA = {
       "aae0e102",
       "29da9e69",
       "a10623d0",
-      "4299f93d"
+      "4299f93d",
+      "1117beb7"
     ],
     "datasets": [
       {
@@ -13960,7 +14000,8 @@ window.BENCHMARK_DATA = {
           2740.4662192208425,
           1705.8051352183024,
           2145.618663787842,
-          1610.0872717539469
+          1610.0872717539469,
+          2185.3955200195314
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -14145,6 +14186,7 @@ window.BENCHMARK_DATA = {
           3104,
           3104,
           3104,
+          3152,
           3152,
           3152,
           3152,
@@ -14641,7 +14683,8 @@ window.BENCHMARK_DATA = {
           3810.5142457144602,
           2683.3263870239257,
           3047.923215230306,
-          2474.293198805589
+          2474.293198805589,
+          3385.710350581578
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -14980,6 +15023,7 @@ window.BENCHMARK_DATA = {
           3981,
           3977,
           3981,
+          3977,
           3977
         ],
         "borderColor": "#FF671B",
@@ -16962,6 +17006,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 22:44:53 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.6 to 3.1.1 (#2310)"
+      },
+      {
+        "sha": "1117beb7b429b80303e5aac560d39409309794ba",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
+        "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
       }
     ],
     "labels": [
@@ -17292,7 +17342,8 @@ window.BENCHMARK_DATA = {
       "aae0e102",
       "29da9e69",
       "a10623d0",
-      "4299f93d"
+      "4299f93d",
+      "1117beb7"
     ],
     "datasets": [
       {
@@ -17626,7 +17677,8 @@ window.BENCHMARK_DATA = {
           379.29051465254565,
           269.72607381003246,
           296.0638762201582,
-          256.5836013158162
+          256.5836013158162,
+          362.93848040898644
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -17763,6 +17815,7 @@ window.BENCHMARK_DATA = {
           696,
           696,
           696,
+          568,
           568,
           568,
           568,
@@ -18307,7 +18360,8 @@ window.BENCHMARK_DATA = {
           2338.003385925293,
           1543.917446009318,
           1735.3572830200196,
-          1461.6648728688558
+          1461.6648728688558,
+          1975.2095975240072
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -18319,6 +18373,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          3288,
           3288,
           3288,
           3288,
@@ -20628,6 +20683,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 22:44:53 2026 \u002B0000",
         "message": "chore: Bump softprops/action-gh-release from 3.0.6 to 3.1.1 (#2310)"
+      },
+      {
+        "sha": "1117beb7b429b80303e5aac560d39409309794ba",
+        "author": "dependabot[bot]",
+        "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
+        "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
       }
     ],
     "labels": [
@@ -20958,7 +21019,8 @@ window.BENCHMARK_DATA = {
       "aae0e102",
       "29da9e69",
       "a10623d0",
-      "4299f93d"
+      "4299f93d",
+      "1117beb7"
     ],
     "datasets": [
       {
@@ -21292,7 +21354,8 @@ window.BENCHMARK_DATA = {
           2875.848545074463,
           1684.8116036823817,
           2286.9202021280926,
-          1693.1722465515136
+          1693.1722465515136,
+          2139.8076820373535
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -21573,6 +21636,7 @@ window.BENCHMARK_DATA = {
           2752,
           2752,
           2752,
+          2760,
           2760,
           2760,
           2760,
@@ -21973,7 +22037,8 @@ window.BENCHMARK_DATA = {
           279890.7362304687,
           185159.86350911457,
           243238.2318359375,
-          192786.69695172991
+          192786.69695172991,
+          261761.4090169271
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -22312,6 +22377,7 @@ window.BENCHMARK_DATA = {
           17577,
           17528,
           17577,
+          17528,
           17528
         ],
         "borderColor": "#FF671B",
