@@ -19,7 +19,7 @@ public partial class HappyCaseBenchmarks
 			.HasRequestUri("https://music.example.com/tracks/1"));
 
 	[Benchmark]
-	public AndConstraint<ObjectAssertions> RequestMessage_FluentAssertions()
+	public AndConstraint<UriAssertions> RequestMessage_FluentAssertions()
 	{
 		_response.RequestMessage.Should().NotBeNull();
 		_response.RequestMessage!.Method.Should().Be(HttpMethod.Get);
