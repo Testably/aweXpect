@@ -2040,6 +2040,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 29 11:02:05 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2311)"
+      },
+      {
+        "sha": "0224232ccf18959c7e4fcc51389f395ed730a9a2",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 29 13:45:33 2026 \u002B0000",
+        "message": "chore: Bump FluentAssertions from 8.11.0 to 8.12.1 (#2309)"
       }
     ],
     "labels": [
@@ -2382,7 +2388,8 @@ window.BENCHMARK_DATA = {
       "a10623d0",
       "4299f93d",
       "1117beb7",
-      "52fc9d06"
+      "52fc9d06",
+      "0224232c"
     ],
     "datasets": [
       {
@@ -2728,7 +2735,8 @@ window.BENCHMARK_DATA = {
           541.6841805775961,
           554.2954353332519,
           771.1789876302083,
-          752.9366173063006
+          752.9366173063006,
+          733.8635639349619
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2952,6 +2960,7 @@ window.BENCHMARK_DATA = {
           368,
           368,
           368,
+          544,
           544,
           544,
           544,
@@ -3433,7 +3442,8 @@ window.BENCHMARK_DATA = {
           680.8922464506967,
           550.7450548171997,
           793.0851801554362,
-          895.9337770598275
+          895.9337770598275,
+          749.360398610433
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3445,6 +3455,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1248,
           1248,
           1248,
           1248,
@@ -5838,6 +5849,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 29 11:02:05 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2311)"
+      },
+      {
+        "sha": "0224232ccf18959c7e4fcc51389f395ed730a9a2",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 29 13:45:33 2026 \u002B0000",
+        "message": "chore: Bump FluentAssertions from 8.11.0 to 8.12.1 (#2309)"
       }
     ],
     "labels": [
@@ -6180,7 +6197,8 @@ window.BENCHMARK_DATA = {
       "a10623d0",
       "4299f93d",
       "1117beb7",
-      "52fc9d06"
+      "52fc9d06",
+      "0224232c"
     ],
     "datasets": [
       {
@@ -6526,7 +6544,8 @@ window.BENCHMARK_DATA = {
           79.59534991582235,
           75.32876052856446,
           111.91856684855053,
-          114.0015857299169
+          114.0015857299169,
+          106.14740120569864
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6673,6 +6692,7 @@ window.BENCHMARK_DATA = {
           296,
           296,
           296,
+          168,
           168,
           168,
           168,
@@ -7231,7 +7251,8 @@ window.BENCHMARK_DATA = {
           184.92491805553436,
           162.10582478841147,
           229.52973663012187,
-          195.49318737643105
+          195.49318737643105,
+          199.67795945916856
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -7243,6 +7264,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          1032,
           1032,
           1032,
           1032,
@@ -9636,6 +9658,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 29 11:02:05 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2311)"
+      },
+      {
+        "sha": "0224232ccf18959c7e4fcc51389f395ed730a9a2",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 29 13:45:33 2026 \u002B0000",
+        "message": "chore: Bump FluentAssertions from 8.11.0 to 8.12.1 (#2309)"
       }
     ],
     "labels": [
@@ -9978,7 +10006,8 @@ window.BENCHMARK_DATA = {
       "a10623d0",
       "4299f93d",
       "1117beb7",
-      "52fc9d06"
+      "52fc9d06",
+      "0224232c"
     ],
     "datasets": [
       {
@@ -10324,7 +10353,8 @@ window.BENCHMARK_DATA = {
           1422.486423083714,
           1107.7818609873455,
           1449.7999207632881,
-          1834.6613371712822
+          1834.6613371712822,
+          1373.0874641963414
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -10519,6 +10549,7 @@ window.BENCHMARK_DATA = {
           1808,
           1808,
           1808,
+          1856,
           1856,
           1856,
           1856,
@@ -11029,7 +11060,8 @@ window.BENCHMARK_DATA = {
           1195.6503918965657,
           1012.8342699686687,
           1347.388366018023,
-          1503.1933980669294
+          1503.1933980669294,
+          1235.3757928212483
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -11380,7 +11412,8 @@ window.BENCHMARK_DATA = {
           1864,
           1864,
           1952,
-          1953
+          1953,
+          1864
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -13374,6 +13407,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 29 11:02:05 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2311)"
+      },
+      {
+        "sha": "0224232ccf18959c7e4fcc51389f395ed730a9a2",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 29 13:45:33 2026 \u002B0000",
+        "message": "chore: Bump FluentAssertions from 8.11.0 to 8.12.1 (#2309)"
       }
     ],
     "labels": [
@@ -13706,7 +13745,8 @@ window.BENCHMARK_DATA = {
       "a10623d0",
       "4299f93d",
       "1117beb7",
-      "52fc9d06"
+      "52fc9d06",
+      "0224232c"
     ],
     "datasets": [
       {
@@ -14042,7 +14082,8 @@ window.BENCHMARK_DATA = {
           2145.618663787842,
           1610.0872717539469,
           2185.3955200195314,
-          2792.3506786639873
+          2792.3506786639873,
+          2118.7345390319824
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -14227,6 +14268,7 @@ window.BENCHMARK_DATA = {
           3104,
           3104,
           3104,
+          3152,
           3152,
           3152,
           3152,
@@ -14727,7 +14769,8 @@ window.BENCHMARK_DATA = {
           3047.923215230306,
           2474.293198805589,
           3385.710350581578,
-          3794.6694652012416
+          3794.6694652012416,
+          3215.962770021879
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -15068,7 +15111,8 @@ window.BENCHMARK_DATA = {
           3981,
           3977,
           3977,
-          3981
+          3981,
+          3977
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -17062,6 +17106,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 29 11:02:05 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2311)"
+      },
+      {
+        "sha": "0224232ccf18959c7e4fcc51389f395ed730a9a2",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 29 13:45:33 2026 \u002B0000",
+        "message": "chore: Bump FluentAssertions from 8.11.0 to 8.12.1 (#2309)"
       }
     ],
     "labels": [
@@ -17394,7 +17444,8 @@ window.BENCHMARK_DATA = {
       "a10623d0",
       "4299f93d",
       "1117beb7",
-      "52fc9d06"
+      "52fc9d06",
+      "0224232c"
     ],
     "datasets": [
       {
@@ -17730,7 +17781,8 @@ window.BENCHMARK_DATA = {
           296.0638762201582,
           256.5836013158162,
           362.93848040898644,
-          381.7286643641336
+          381.7286643641336,
+          328.57439781824746
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -17867,6 +17919,7 @@ window.BENCHMARK_DATA = {
           696,
           696,
           696,
+          568,
           568,
           568,
           568,
@@ -18415,7 +18468,8 @@ window.BENCHMARK_DATA = {
           1735.3572830200196,
           1461.6648728688558,
           1975.2095975240072,
-          2264.747006049523
+          2264.747006049523,
+          1826.928993097941
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -18427,6 +18481,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          3288,
           3288,
           3288,
           3288,
@@ -20750,6 +20805,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Tue Dec 29 11:02:05 2026 \u002B0000",
         "message": "chore: Bump the tunit group with 4 updates (#2311)"
+      },
+      {
+        "sha": "0224232ccf18959c7e4fcc51389f395ed730a9a2",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 29 13:45:33 2026 \u002B0000",
+        "message": "chore: Bump FluentAssertions from 8.11.0 to 8.12.1 (#2309)"
       }
     ],
     "labels": [
@@ -21082,7 +21143,8 @@ window.BENCHMARK_DATA = {
       "a10623d0",
       "4299f93d",
       "1117beb7",
-      "52fc9d06"
+      "52fc9d06",
+      "0224232c"
     ],
     "datasets": [
       {
@@ -21418,7 +21480,8 @@ window.BENCHMARK_DATA = {
           2286.9202021280926,
           1693.1722465515136,
           2139.8076820373535,
-          2839.456111363002
+          2839.456111363002,
+          2085.667626953125
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -21699,6 +21762,7 @@ window.BENCHMARK_DATA = {
           2752,
           2752,
           2752,
+          2760,
           2760,
           2760,
           2760,
@@ -22103,7 +22167,8 @@ window.BENCHMARK_DATA = {
           243238.2318359375,
           192786.69695172991,
           261761.4090169271,
-          281335.62447684153
+          281335.62447684153,
+          252423.7125
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -22444,7 +22509,8 @@ window.BENCHMARK_DATA = {
           17577,
           17528,
           17528,
-          17577
+          17577,
+          17528
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
