@@ -2028,6 +2028,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
         "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
+      },
+      {
+        "sha": "52fc9d06fb145923413a649b773279f67f3d9058",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 29 11:02:05 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2311)"
       }
     ],
     "labels": [
@@ -2368,7 +2374,8 @@ window.BENCHMARK_DATA = {
       "29da9e69",
       "a10623d0",
       "4299f93d",
-      "1117beb7"
+      "1117beb7",
+      "52fc9d06"
     ],
     "datasets": [
       {
@@ -2712,7 +2719,8 @@ window.BENCHMARK_DATA = {
           1705.7111528836763,
           1693.7906487328667,
           1372.993945058187,
-          2167.672945022583
+          2167.672945022583,
+          1210.3330748421806
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -2858,6 +2866,7 @@ window.BENCHMARK_DATA = {
           1264,
           1264,
           1264,
+          1136,
           1136,
           1136,
           1136,
@@ -3413,7 +3422,8 @@ window.BENCHMARK_DATA = {
           11765.751025390626,
           11425.545707702637,
           9950.371388753256,
-          15924.156744820732
+          15924.156744820732,
+          7420.639417521159
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -3425,6 +3435,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          26144,
           26144,
           26144,
           26144,
@@ -5804,6 +5815,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
         "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
+      },
+      {
+        "sha": "52fc9d06fb145923413a649b773279f67f3d9058",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 29 11:02:05 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2311)"
       }
     ],
     "labels": [
@@ -6144,7 +6161,8 @@ window.BENCHMARK_DATA = {
       "29da9e69",
       "a10623d0",
       "4299f93d",
-      "1117beb7"
+      "1117beb7",
+      "52fc9d06"
     ],
     "datasets": [
       {
@@ -6488,7 +6506,8 @@ window.BENCHMARK_DATA = {
           1361.202321733747,
           1357.483723273644,
           1059.1157035827637,
-          1771.6806159973144
+          1771.6806159973144,
+          992.721232005528
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -6634,6 +6653,7 @@ window.BENCHMARK_DATA = {
           1240,
           1240,
           1240,
+          1112,
           1112,
           1112,
           1112,
@@ -7189,7 +7209,8 @@ window.BENCHMARK_DATA = {
           10614.583417619977,
           10351.428264872233,
           8953.827247111003,
-          14573.996911366781
+          14573.996911366781,
+          6771.858474731445
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -7201,6 +7222,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          25312,
           25312,
           25312,
           25312,
@@ -9520,6 +9542,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
         "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
+      },
+      {
+        "sha": "52fc9d06fb145923413a649b773279f67f3d9058",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 29 11:02:05 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2311)"
       }
     ],
     "labels": [
@@ -9850,7 +9878,8 @@ window.BENCHMARK_DATA = {
       "29da9e69",
       "a10623d0",
       "4299f93d",
-      "1117beb7"
+      "1117beb7",
+      "52fc9d06"
     ],
     "datasets": [
       {
@@ -10184,7 +10213,8 @@ window.BENCHMARK_DATA = {
           4133.303717041015,
           4221.905194963728,
           3162.1812321799143,
-          5685.4743377685545
+          5685.4743377685545,
+          3185.5384268079483
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -10367,6 +10397,7 @@ window.BENCHMARK_DATA = {
           3720,
           3720,
           3720,
+          3704,
           3704,
           3704,
           3704,
@@ -10865,7 +10896,8 @@ window.BENCHMARK_DATA = {
           29876.04613821847,
           30913.183619907923,
           25479.872619628906,
-          47257.28837076823
+          47257.28837076823,
+          19877.076253255207
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -11204,6 +11236,7 @@ window.BENCHMARK_DATA = {
           61926,
           61926,
           61925,
+          61926,
           61926
         ],
         "borderColor": "#FF671B",
@@ -13186,6 +13219,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
         "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
+      },
+      {
+        "sha": "52fc9d06fb145923413a649b773279f67f3d9058",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 29 11:02:05 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2311)"
       }
     ],
     "labels": [
@@ -13516,7 +13555,8 @@ window.BENCHMARK_DATA = {
       "29da9e69",
       "a10623d0",
       "4299f93d",
-      "1117beb7"
+      "1117beb7",
+      "52fc9d06"
     ],
     "datasets": [
       {
@@ -13850,7 +13890,8 @@ window.BENCHMARK_DATA = {
           7796.832278442383,
           7575.710226876395,
           6381.342054639544,
-          9552.9990134606
+          9552.9990134606,
+          5469.593844822475
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -13986,6 +14027,7 @@ window.BENCHMARK_DATA = {
           7064,
           7064,
           7064,
+          6936,
           6936,
           6936,
           6936,
@@ -14531,7 +14573,8 @@ window.BENCHMARK_DATA = {
           216579.2047607422,
           209363.40018717447,
           171602.32532677284,
-          318167.303125
+          318167.303125,
+          143466.53159877233
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -14870,6 +14913,7 @@ window.BENCHMARK_DATA = {
           521594,
           521594,
           521542,
+          521594,
           521594
         ],
         "borderColor": "#FF671B",
@@ -16852,6 +16896,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
         "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
+      },
+      {
+        "sha": "52fc9d06fb145923413a649b773279f67f3d9058",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 29 11:02:05 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2311)"
       }
     ],
     "labels": [
@@ -17182,7 +17232,8 @@ window.BENCHMARK_DATA = {
       "29da9e69",
       "a10623d0",
       "4299f93d",
-      "1117beb7"
+      "1117beb7",
+      "52fc9d06"
     ],
     "datasets": [
       {
@@ -17516,7 +17567,8 @@ window.BENCHMARK_DATA = {
           2404.0741772969563,
           2361.678568013509,
           2091.3532984806943,
-          3088.4180142084756
+          3088.4180142084756,
+          1731.2172562917074
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -17702,6 +17754,7 @@ window.BENCHMARK_DATA = {
           1288,
           1288,
           1288,
+          1296,
           1296,
           1296,
           1296,
@@ -18197,7 +18250,8 @@ window.BENCHMARK_DATA = {
           1666.1857292811076,
           1790.2150381724039,
           1527.1490979512532,
-          2131.198828288487
+          2131.198828288487,
+          1164.145072555542
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -18209,6 +18263,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          2624,
           2624,
           2624,
           2624,
@@ -20518,6 +20573,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
         "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
+      },
+      {
+        "sha": "52fc9d06fb145923413a649b773279f67f3d9058",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 29 11:02:05 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2311)"
       }
     ],
     "labels": [
@@ -20848,7 +20909,8 @@ window.BENCHMARK_DATA = {
       "29da9e69",
       "a10623d0",
       "4299f93d",
-      "1117beb7"
+      "1117beb7",
+      "52fc9d06"
     ],
     "datasets": [
       {
@@ -21182,7 +21244,8 @@ window.BENCHMARK_DATA = {
           2290.735281117757,
           2211.948468271891,
           1697.264536412557,
-          3018.9728507995605
+          3018.9728507995605,
+          1615.9136812845866
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -21365,6 +21428,7 @@ window.BENCHMARK_DATA = {
           2856,
           2856,
           2856,
+          2904,
           2904,
           2904,
           2904,
@@ -21863,7 +21927,8 @@ window.BENCHMARK_DATA = {
           1574.5444986979167,
           1440.0168643951415,
           1588.228409830729,
-          1902.9609572092693
+          1902.9609572092693,
+          987.8976694742838
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -21875,6 +21940,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          6224,
           6224,
           6224,
           6224,
@@ -23482,6 +23548,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
         "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
+      },
+      {
+        "sha": "52fc9d06fb145923413a649b773279f67f3d9058",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 29 11:02:05 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2311)"
       }
     ],
     "labels": [
@@ -23695,7 +23767,8 @@ window.BENCHMARK_DATA = {
       "29da9e69",
       "a10623d0",
       "4299f93d",
-      "1117beb7"
+      "1117beb7",
+      "52fc9d06"
     ],
     "datasets": [
       {
@@ -23912,7 +23985,8 @@ window.BENCHMARK_DATA = {
           1864.1378152211507,
           1779.026106007894,
           1413.8565399987358,
-          2457.442183939616
+          2457.442183939616,
+          1340.6129183451335
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -23978,6 +24052,7 @@ window.BENCHMARK_DATA = {
           3024,
           3024,
           3024,
+          3072,
           3072,
           3072,
           3072,
@@ -24359,7 +24434,8 @@ window.BENCHMARK_DATA = {
           954.633817354838,
           935.0460734734169,
           1061.541124343872,
-          1205.3642681121826
+          1205.3642681121826,
+          631.3597253799438
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -24371,6 +24447,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          5152,
           5152,
           5152,
           5152,
@@ -25861,6 +25938,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
         "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
+      },
+      {
+        "sha": "52fc9d06fb145923413a649b773279f67f3d9058",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 29 11:02:05 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2311)"
       }
     ],
     "labels": [
@@ -26074,7 +26157,8 @@ window.BENCHMARK_DATA = {
       "29da9e69",
       "a10623d0",
       "4299f93d",
-      "1117beb7"
+      "1117beb7",
+      "52fc9d06"
     ],
     "datasets": [
       {
@@ -26291,7 +26375,8 @@ window.BENCHMARK_DATA = {
           2471.586627451579,
           2489.57262878418,
           2084.9656960623606,
-          3249.1949292500813
+          3249.1949292500813,
+          1780.0803197714
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -26341,6 +26426,7 @@ window.BENCHMARK_DATA = {
           3744,
           3744,
           3744,
+          3872,
           3872,
           3872,
           3872,
@@ -26738,7 +26824,8 @@ window.BENCHMARK_DATA = {
           1131.3628269195556,
           1113.575677871704,
           1315.693152109782,
-          1424.0089075724284
+          1424.0089075724284,
+          708.028047493526
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -26750,6 +26837,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          5960,
           5960,
           5960,
           5960,
@@ -27898,6 +27986,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
         "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
+      },
+      {
+        "sha": "52fc9d06fb145923413a649b773279f67f3d9058",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 29 11:02:05 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2311)"
       }
     ],
     "labels": [
@@ -28054,7 +28148,8 @@ window.BENCHMARK_DATA = {
       "29da9e69",
       "a10623d0",
       "4299f93d",
-      "1117beb7"
+      "1117beb7",
+      "52fc9d06"
     ],
     "datasets": [
       {
@@ -28214,7 +28309,8 @@ window.BENCHMARK_DATA = {
           136824.80011858259,
           138366.39455003006,
           113177.36493389423,
-          176813.97832380023
+          176813.97832380023,
+          101372.5853922526
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -28226,6 +28322,7 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
+          67664,
           67664,
           67664,
           67664,
@@ -28547,7 +28644,8 @@ window.BENCHMARK_DATA = {
           161863.51135253906,
           161840.98629324776,
           135979.96481119792,
-          204379.0556722005
+          204379.0556722005,
+          112646.41723632812
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -28712,7 +28810,8 @@ window.BENCHMARK_DATA = {
           266950,
           266950,
           266882,
-          266950
+          266950,
+          266936
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -29650,6 +29749,12 @@ window.BENCHMARK_DATA = {
         "author": "dependabot[bot]",
         "date": "Mon Dec 28 23:14:43 2026 \u002B0000",
         "message": "chore: Bump Microsoft.Bcl.TimeProvider from 11.0.0 to 11.0.1 (#2312)"
+      },
+      {
+        "sha": "52fc9d06fb145923413a649b773279f67f3d9058",
+        "author": "dependabot[bot]",
+        "date": "Tue Dec 29 11:02:05 2026 \u002B0000",
+        "message": "chore: Bump the tunit group with 4 updates (#2311)"
       }
     ],
     "labels": [
@@ -29806,7 +29911,8 @@ window.BENCHMARK_DATA = {
       "29da9e69",
       "a10623d0",
       "4299f93d",
-      "1117beb7"
+      "1117beb7",
+      "52fc9d06"
     ],
     "datasets": [
       {
@@ -29966,7 +30072,8 @@ window.BENCHMARK_DATA = {
           2164.5758440653485,
           2193.5748687157266,
           1594.180155436198,
-          2829.1108304341633
+          2829.1108304341633,
+          1563.9452780314855
         ],
         "borderColor": "#63A2AC",
         "backgroundColor": "#63A2AC",
@@ -29978,6 +30085,7 @@ window.BENCHMARK_DATA = {
         "label": "aweXpect memory",
         "unit": "b",
         "data": [
+          2400,
           2400,
           2400,
           2400,
@@ -30299,7 +30407,8 @@ window.BENCHMARK_DATA = {
           1592.6545511245727,
           1619.912254079183,
           1487.8984760284425,
-          1935.1954318455287
+          1935.1954318455287,
+          1076.588365282331
         ],
         "borderColor": "#FF671B",
         "backgroundColor": "#FF671B",
@@ -30311,6 +30420,7 @@ window.BENCHMARK_DATA = {
         "label": "FluentAssertions memory",
         "unit": "b",
         "data": [
+          4656,
           4656,
           4656,
           4656,
